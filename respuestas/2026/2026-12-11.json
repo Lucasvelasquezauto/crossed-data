@@ -1,0 +1,53 @@
+{
+ "fecha": "2026-12-11",
+ "horizontales": [
+  "Terciopelo",
+  "Erial",
+  "Anís",
+  "Cr",
+  "Montas",
+  "Nacimiento",
+  "Idus",
+  "Croan",
+  "Corazón",
+  "Se",
+  "Pilosa",
+  "Zas",
+  "Caduco",
+  "Mías",
+  "Salas",
+  "Otorgadera"
+ ],
+ "verticales": [
+  "Tecnicismo",
+  "Errado",
+  "Tía",
+  "Ir",
+  "Curazao",
+  "Camisas",
+  "Sr",
+  "Molí",
+  "Coz",
+  "Nicolasa",
+  "Paternidad",
+  "Enano",
+  "Pule",
+  "Listas",
+  "Car",
+  "Os",
+  "Onerosa"
+ ],
+ "cuadricula": [
+  "..........",
+  ".....#....",
+  "..#......#",
+  "..........",
+  "....#.....",
+  ".......#..",
+  ".#......#.",
+  "...#......",
+  "....#.....",
+  ".........."
+ ],
+ "verificado": true
+}

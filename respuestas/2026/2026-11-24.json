@@ -1,0 +1,52 @@
+{
+ "fecha": "2026-11-24",
+ "horizontales": [
+  "Arrollador",
+  "Loe",
+  "Paulo",
+  "Comprender",
+  "América",
+  "Ne",
+  "Decano",
+  "Ubicar",
+  "Pri",
+  "Love",
+  "Unión",
+  "Sandunga",
+  "As",
+  "Ro",
+  "Lead",
+  "Samarcanda"
+ ],
+ "verticales": [
+  "Alcahuetas",
+  "Room",
+  "BV",
+  "Sa",
+  "Remedios",
+  "Preclara",
+  "Lorica",
+  "Nor",
+  "Duracell",
+  "Aúnan",
+  "Nula",
+  "Dad",
+  "Opinen",
+  "Open",
+  "Rogad",
+  "Refinada"
+ ],
+ "cuadricula": [
+  "..........",
+  "...#.....#",
+  "..........",
+  ".......#..",
+  ".#......#.",
+  "......#...",
+  "....#.....",
+  ".#........",
+  "..#..#....",
+  ".........."
+ ],
+ "verificado": true
+}

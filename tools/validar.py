@@ -44,7 +44,7 @@ def largo(p):
     return len(re.sub(r"[^A-Za-zñÑ]", "", "".join(c for c in s if unicodedata.category(c) != "Mn" or c == "\u0303")))
 
 
-def main(work):
+def main(work, drive=None):
     work = Path(work)
     todo = {}
     todo.update(leer(work / "oct.txt", "oct", OCT))
@@ -53,11 +53,14 @@ def main(work):
     malos = 0
     for fecha in sorted(todo):
         h, v = map(palabras, todo[fecha])
-        if fecha not in PAGINAS:
+        if fecha in PAGINAS:
+            libro, k = PAGINAS[fecha]
+            crop = work / "recortes" / libro / f"p{k:02d}_crucigrama.png"
+        elif drive and (Path(drive) / f"{fecha}.png").exists():
+            crop = Path(drive) / f"{fecha}.png"
+        else:
             print(fecha, "sin cuadrícula (solo respuestas):", len(h), "H", len(v), "V")
             continue
-        libro, k = PAGINAS[fecha]
-        crop = work / "recortes" / libro / f"p{k:02d}_crucigrama.png"
         eh, ev = longitudes(celdas_negras(Image.open(crop).convert("RGB")))
         lh, lv = [largo(p) for p in h], [largo(p) for p in v]
         ok = lh == eh and lv == ev
@@ -79,4 +82,4 @@ def main(work):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)

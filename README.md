@@ -37,7 +37,11 @@ Direcciones directas (reemplazar la fecha):
 - Se conservan los acentos y las abreviaturas como las imprime el autor. `Sai Baba`, `Santa Fe` y `San Bruno` son una sola respuesta.
 - `cuadricula`: 10 filas de arriba abajo; `#` casilla negra, `.` blanca.
 - `verificado: true` significa que la cantidad y la longitud de las palabras coinciden exactamente con las de la cuadrícula, lo que descarta casi cualquier error de lectura (no detecta una letra cambiada por otra).
-- `verificado: false` (solo 2026-09-30): hay respuestas pero no cuadrícula en estos libros.
+- `verificado: false`: todavía no hay respuestas (`horizontales` y `verticales` en `null`) o no se pudieron contrastar con la cuadrícula.
+
+## Crucigramas de enero a septiembre de 2026
+
+Los 137 crucigramas del 14 de enero al 30 de septiembre vienen de las ediciones diarias de ADN (FlipHTML5), recortados y guardados por el dueño de la app en su Google Drive, y se copiaron aquí tal cual (solo se pasaron a 16 grises). Como esos recortes no incluyen la franja de respuestas, sus JSON traen `horizontales` y `verticales` en `null` (con `cuadricula`) hasta que se recuperen las respuestas de la edición del día siguiente.
 
 ## De dónde salen las respuestas
 

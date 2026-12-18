@@ -1,8 +1,45 @@
 {
  "fecha": "2026-06-02",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Gimoteador",
+  "Uno",
+  "Errada",
+  "Atrevido",
+  "Crimen",
+  "RTI",
+  "Hi",
+  "Izar",
+  "Sr",
+  "Agar",
+  "Masas",
+  "Farés",
+  "Mago",
+  "In",
+  "Solera",
+  "ITT",
+  "Adoran",
+  "Aerogramas"
+ ],
+ "verticales": [
+  "Guachafita",
+  "Intrigante",
+  "Morí",
+  "Ar",
+  "Ir",
+  "Emires",
+  "Tévez",
+  "Song",
+  "Erinas",
+  "Lar",
+  "Dra",
+  "Ramera",
+  "Road",
+  "Moras",
+  "OD",
+  "Tragada",
+  "Racismo",
+  "As"
+ ],
  "cuadricula": [
   "..........",
   "...#......",
@@ -14,5 +51,6 @@
   "..#......#",
   "...#......",
   ".........."
- ]
+ ],
+ "verificado": true
 }

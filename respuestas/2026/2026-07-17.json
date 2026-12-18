@@ -1,8 +1,44 @@
 {
  "fecha": "2026-07-17",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Indelicada",
+  "Neira",
+  "Peri",
+  "Masacre",
+  "Am",
+  "OTI",
+  "Rencor",
+  "Mía",
+  "Core",
+  "Lucí",
+  "Coria",
+  "Voluntad",
+  "Separa",
+  "Dei",
+  "Dad",
+  "Payaso",
+  "Anón",
+  "Celos"
+ ],
+ "verticales": [
+  "Inmotivada",
+  "Neat",
+  "Corán",
+  "Disimulado",
+  "Era",
+  "Pulí",
+  "Lacra",
+  "Pen",
+  "Re",
+  "Casta",
+  "Ciencia",
+  "Ye",
+  "Ar",
+  "Cordial",
+  "Demoro",
+  "Eso",
+  "Aparecidos"
+ ],
  "cuadricula": [
   "..........",
   ".....#....",
@@ -14,5 +50,6 @@
   "......#...",
   "...#......",
   "....#....."
- ]
+ ],
+ "verificado": true
 }

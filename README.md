@@ -41,7 +41,12 @@ Direcciones directas (reemplazar la fecha):
 
 ## Crucigramas de enero a septiembre de 2026
 
-Los 137 crucigramas del 14 de enero al 30 de septiembre vienen de las ediciones diarias de ADN (FlipHTML5), recortados y guardados por el dueño de la app en su Google Drive, y se copiaron aquí tal cual (solo se pasaron a 16 grises). Como esos recortes no incluyen la franja de respuestas, sus JSON traen `horizontales` y `verticales` en `null` (con `cuadricula`) hasta que se recuperen las respuestas de la edición del día siguiente.
+Los 137 crucigramas del 14 de enero al 30 de septiembre vienen de las ediciones diarias de ADN (FlipHTML5), recortados y guardados por el dueño de la app en su Google Drive, y se copiaron aquí tal cual (solo se pasaron a 16 grises). Esos recortes no incluyen las respuestas, así que se sacaron de la franja de la edición diaria siguiente (`tools/extraer_diarias.py`):
+
+- La mayoría de las franjas las transcribió un modelo pequeño (Claude Haiku) y las repasó Claude a mano cuando no cuadraban. Todas se contrastaron con la cuadrícula del día al que pertenecen (`tools/validar.py`, `resolver_diarias`): la fecha se decide por la cuadrícula, no por el calendario, así que los festivos no confunden.
+- Una revisión a ojo de una muestra salió limpia, pero la validación por longitud no detecta una letra cambiada por otra.
+- Quedan sin respuestas los días cuya edición siguiente no se encontró en FlipHTML5 o no tiene recorte en el Drive; sus JSON traen `horizontales` y `verticales` en `null`.
+- Dos fechas (2026-01-29 y 2026-05-15) traen `verificado: false` y una `nota`: una palabra impresa no coincide en longitud con la cuadrícula (probable errata de la edición).
 
 ## De dónde salen las respuestas
 

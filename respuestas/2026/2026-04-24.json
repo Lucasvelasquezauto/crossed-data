@@ -1,8 +1,44 @@
 {
  "fecha": "2026-04-24",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Formalismo",
+  "Ábrego",
+  "Aar",
+  "Rn",
+  "Detalle",
+  "Felipe V",
+  "Ej",
+  "Ario",
+  "After",
+  "Rancho",
+  "Ir",
+  "Drástico",
+  "Oreen",
+  "Isis",
+  "Ron",
+  "Doctos",
+  "Aloe",
+  "Asesa"
+ ],
+ "verticales": [
+  "Fanfarrona",
+  "Obrera",
+  "Rol",
+  "Rr",
+  "Lindero",
+  "Mediocre",
+  "Pega",
+  "Hand",
+  "Loteros",
+  "Oa",
+  "Ave",
+  "Tics",
+  "Sal",
+  "Triste",
+  "Maleficios",
+  "Oreja",
+  "Ossa"
+ ],
  "cuadricula": [
   "..........",
   "......#...",
@@ -14,5 +50,6 @@
   ".....#....",
   "...#......",
   "....#....."
- ]
+ ],
+ "verificado": true
 }

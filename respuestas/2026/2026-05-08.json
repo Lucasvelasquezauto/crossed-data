@@ -1,8 +1,46 @@
 {
  "fecha": "2026-05-08",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Embriaguez",
+  "Alteran",
+  "No",
+  "Voice",
+  "Nd",
+  "Infl",
+  "Azote",
+  "Dictadura",
+  "Aar",
+  "Abba",
+  "Og",
+  "Let",
+  "Our",
+  "Sopetrán",
+  "Odiseas",
+  "Ya",
+  "Son",
+  "Season"
+ ],
+ "verticales": [
+  "Envidiosos",
+  "Maorí",
+  "Godo",
+  "Brinca",
+  "Pin",
+  "Recitales",
+  "Ité",
+  "Aretes",
+  "Al",
+  "Ad",
+  "Trae",
+  "Ganzúa",
+  "Asa",
+  "Borbón",
+  "En",
+  "Tabú",
+  "Yo",
+  "Zote",
+  "Arman"
+ ],
  "cuadricula": [
   "..........",
   ".......#..",
@@ -14,5 +52,6 @@
   "........#.",
   ".......#..",
   "...#......"
- ]
+ ],
+ "verificado": true
 }

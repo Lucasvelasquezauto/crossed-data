@@ -1,8 +1,46 @@
 {
  "fecha": "2026-04-30",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Abnegación",
+  "Cuero",
+  "Idee",
+  "Tito",
+  "Pulso",
+  "Ut",
+  "Trade",
+  "Artista",
+  "To",
+  "Lees",
+  "Gordo",
+  "Amo",
+  "Irme",
+  "Detonas",
+  "Es",
+  "Aar",
+  "Cr",
+  "Ram",
+  "Drosómetro"
+ ],
+ "verticales": [
+  "Actualidad",
+  "Buitre",
+  "Ear",
+  "Net",
+  "Teatro",
+  "Erotismo",
+  "Go",
+  "Sr",
+  "Onco",
+  "Pato",
+  "Arm",
+  "Ciudades",
+  "Idle",
+  "Rm",
+  "Rt",
+  "Oes",
+  "Torear",
+  "Neologismo"
+ ],
  "cuadricula": [
   "..........",
   ".....#....",
@@ -14,5 +52,6 @@
   ".......#..",
   "...#..#...",
   ".........."
- ]
+ ],
+ "verificado": true
 }

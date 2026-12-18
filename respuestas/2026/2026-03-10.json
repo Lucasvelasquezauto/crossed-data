@@ -1,8 +1,46 @@
 {
  "fecha": "2026-03-10",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Espejismos",
+  "Alumnos",
+  "Io",
+  "Tc",
+  "Adentra",
+  "Ríe",
+  "IG",
+  "Itt",
+  "Envidiosa",
+  "Profetas",
+  "Ie",
+  "Inicuas",
+  "Tbo",
+  "Cm",
+  "Eli",
+  "Bohemio",
+  "Lu",
+  "Shaw",
+  "Saldo"
+ ],
+ "verticales": [
+  "Estrépitos",
+  "Hibérnicos",
+  "Np",
+  "Evo",
+  "Oma",
+  "Ame",
+  "Ifi",
+  "We",
+  "Judi Dench",
+  "Ilegítimos",
+  "San",
+  "Cao",
+  "Ba",
+  "Tissue",
+  "Atrio",
+  "Alud",
+  "Soat",
+  "Asilo"
+ ],
  "cuadricula": [
   "..........",
   ".......#..",
@@ -14,5 +52,6 @@
   "...#..#...",
   ".......#..",
   "....#....."
- ]
+ ],
+ "verificado": true
 }

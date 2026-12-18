@@ -1,8 +1,46 @@
 {
  "fecha": "2026-08-18",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Comadrería",
+  "Acomedidos",
+  "St",
+  "Amad",
+  "NT",
+  "Quino",
+  "Rima",
+  "Ubi",
+  "Cínico",
+  "Ir",
+  "Ero",
+  "Mol",
+  "Venganza",
+  "Coa",
+  "Gore",
+  "Narcisismo",
+  "Ase",
+  "Aldeas"
+ ],
+ "verticales": [
+  "Casquivana",
+  "Octubre",
+  "As",
+  "Mo",
+  "Il",
+  "Nare",
+  "Aman",
+  "Coge",
+  "Democracia",
+  "RDA",
+  "Ion",
+  "SL",
+  "Nadie",
+  "Diez",
+  "RD",
+  "Mimarse",
+  "Iónico",
+  "Oma",
+  "Astrólogos"
+ ],
  "cuadricula": [
   "..........",
   "..........",
@@ -14,5 +52,6 @@
   ".#...#....",
   "..........",
   "...#......"
- ]
+ ],
+ "verificado": true
 }

@@ -1,8 +1,47 @@
 {
  "fecha": "2026-07-30",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Vendehúmos",
+  "Omar",
+  "Aviso",
+  "Led",
+  "Ba",
+  "Eat",
+  "Traición",
+  "Es",
+  "Caleta",
+  "Robad",
+  "Rest",
+  "Ina",
+  "Esa",
+  "PU",
+  "Damocles",
+  "Na",
+  "Die",
+  "Ira",
+  "Amenazados"
+ ],
+ "verticales": [
+  "Volteriana",
+  "Emerson",
+  "Am",
+  "Nada",
+  "Bad",
+  "Dr",
+  "Jca",
+  "ADN",
+  "Academia",
+  "Hábil",
+  "Soez",
+  "UV",
+  "Careo",
+  "Miente",
+  "Lid",
+  "Osa",
+  "Áspero",
+  "Soto",
+  "Tusas"
+ ],
  "cuadricula": [
   "..........",
   "....#.....",
@@ -14,5 +53,6 @@
   ".#........",
   "..#...#...",
   ".........."
- ]
+ ],
+ "verificado": true
 }

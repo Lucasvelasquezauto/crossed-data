@@ -1,8 +1,45 @@
 {
  "fecha": "2026-04-23",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Desdichada",
+  "Else",
+  "Havoc",
+  "Fe",
+  "Agitado",
+  "Iva",
+  "Ano",
+  "Om",
+  "Negativa",
+  "Ingratitud",
+  "At",
+  "Aérea",
+  "India",
+  "Ja",
+  "Oe",
+  "Morocha",
+  "Novela",
+  "Oms"
+ ],
+ "verticales": [
+  "Definición",
+  "Eleven",
+  "Neo",
+  "Ss",
+  "Dagga",
+  "Dea",
+  "Artime",
+  "Gata",
+  "Loa",
+  "Chinita",
+  "Ra",
+  "Hatoviejo",
+  "Ava",
+  "Atraco",
+  "Dodo",
+  "Ue",
+  "Hm",
+  "Acomodadas"
+ ],
  "cuadricula": [
   "..........",
   "....#.....",
@@ -14,5 +51,6 @@
   ".....#..#.",
   "..#.......",
   "......#..."
- ]
+ ],
+ "verificado": true
 }

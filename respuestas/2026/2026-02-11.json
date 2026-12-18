@@ -1,8 +1,44 @@
 {
  "fecha": "2026-02-11",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Dactilares",
+  "Ica",
+  "Allano",
+  "Fijará",
+  "Ben",
+  "Imán",
+  "Nadar",
+  "Cu",
+  "Usen",
+  "Se",
+  "Utilizar",
+  "Paradoja",
+  "Torre",
+  "Sabe",
+  "Ale",
+  "Nn",
+  "Oda",
+  "Disparates"
+ ],
+ "verticales": [
+  "Dificultad",
+  "Acimut",
+  "Olí",
+  "Caja",
+  "Ipres",
+  "Anular",
+  "Rai",
+  "Sirena",
+  "Llaneza",
+  "Rn",
+  "Al",
+  "Añade",
+  "Rand",
+  "Robot",
+  "Eneas",
+  "Jade",
+  "Sobretasas"
+ ],
  "cuadricula": [
   "..........",
   "...#......",
@@ -14,5 +50,6 @@
   ".....#....",
   "...#..#...",
   ".........."
- ]
+ ],
+ "verificado": true
 }

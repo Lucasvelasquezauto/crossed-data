@@ -1,8 +1,47 @@
 {
  "fecha": "2026-08-11",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Competente",
+  "Oferta",
+  "Tee",
+  "NIT",
+  "Anegan",
+  "Scan",
+  "Trote",
+  "Ul",
+  "Ese",
+  "Cr",
+  "Monopolios",
+  "AFA",
+  "OO",
+  "Subí",
+  "Rosca",
+  "Malthus",
+  "In",
+  "Boato",
+  "Edad"
+ ],
+ "verticales": [
+  "Consumismo",
+  "Oficio",
+  "Tau",
+  "Meta",
+  "Albán",
+  "Pr",
+  "Neófito",
+  "Eta",
+  "Spa",
+  "Hb",
+  "Tanteo",
+  "Ru",
+  "Er",
+  "Loose",
+  "Negocios",
+  "Teatro",
+  "CIA",
+  "Ente",
+  "Stand"
+ ],
  "cuadricula": [
   "..........",
   "......#...",
@@ -14,5 +53,6 @@
   "....#.....",
   ".......#..",
   ".....#...."
- ]
+ ],
+ "verificado": true
 }

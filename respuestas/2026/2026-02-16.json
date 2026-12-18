@@ -1,8 +1,45 @@
 {
  "fecha": "2026-02-16",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Evacuación",
+  "Safo",
+  "Ducha",
+  "Criminal",
+  "Lanús",
+  "Date",
+  "As",
+  "Ruin",
+  "Rr",
+  "Historia",
+  "Inés",
+  "Isos",
+  "Termal",
+  "Ata",
+  "Uniones",
+  "Ol",
+  "Dar",
+  "Asigno"
+ ],
+ "verticales": [
+  "Esclavitud",
+  "Varas",
+  "Nena",
+  "Afín",
+  "Herir",
+  "Comunismo",
+  "Isis",
+  "Ana",
+  "Adn",
+  "Utiles",
+  "Cuadros",
+  "Si",
+  "Alci",
+  "Roa",
+  "Oh",
+  "Tristón",
+  "Nájera",
+  "Alo"
+ ],
  "cuadricula": [
   "..........",
   "....#.....",
@@ -14,5 +51,6 @@
   "......#...",
   ".......#..",
   "...#......"
- ]
+ ],
+ "verificado": true
 }

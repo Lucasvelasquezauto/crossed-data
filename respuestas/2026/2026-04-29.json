@@ -1,8 +1,43 @@
 {
  "fecha": "2026-04-29",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Cambalache",
+  "Rcn",
+  "Pipa",
+  "Uh",
+  "Pacatos",
+  "Cabaret",
+  "Mo",
+  "Intuición",
+  "Gt",
+  "Tc",
+  "Mina",
+  "Rajáis",
+  "Ami",
+  "Emotivos",
+  "Mimo",
+  "Acida",
+  "Atesoradas"
+ ],
+ "verticales": [
+  "Crucigrama",
+  "Achanta",
+  "Is",
+  "Mn",
+  "Tb",
+  "Jeme",
+  "Pautamos",
+  "Aparicio",
+  "Cecil",
+  "Star",
+  "Apatía",
+  "Ica",
+  "Cat",
+  "Divino",
+  "Omnímoda",
+  "Esso",
+  "Masas"
+ ],
  "cuadricula": [
   "..........",
   "...#....#.",
@@ -14,5 +49,6 @@
   ".#........",
   "....#.....",
   ".........."
- ]
+ ],
+ "verificado": true
 }

@@ -1,8 +1,43 @@
 {
  "fecha": "2026-02-17",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Halagadora",
+  "Ideario",
+  "Om",
+  "Parra",
+  "Momo",
+  "Old",
+  "Chepas",
+  "Cio-Cio San",
+  "Rd",
+  "Trae",
+  "Ce",
+  "Conminen",
+  "Seas",
+  "Icasa",
+  "Ios",
+  "Agás",
+  "Antepasado"
+ ],
+ "verticales": [
+  "Hipocresía",
+  "Adalid",
+  "Eón",
+  "Lerdo",
+  "Cast",
+  "Aar",
+  "Ceos",
+  "Gracián",
+  "Ap",
+  "Ai",
+  "Hormiga",
+  "Domesticas",
+  "Opa",
+  "Nasa",
+  "Romances",
+  "Amos",
+  "Enano"
+ ],
  "cuadricula": [
   "..........",
   ".......#..",
@@ -14,5 +49,6 @@
   "....#.....",
   "...#....#.",
   ".........."
- ]
+ ],
+ "verificado": true
 }

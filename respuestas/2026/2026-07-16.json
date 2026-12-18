@@ -1,8 +1,43 @@
 {
  "fecha": "2026-07-16",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Cacoquimia",
+  "Rabo",
+  "Plomo",
+  "Sumisión",
+  "Trino",
+  "Toco",
+  "Uro",
+  "Llama",
+  "Minado",
+  "Inn",
+  "BD",
+  "Barbosa",
+  "Rodador",
+  "It",
+  "Oto",
+  "Etna",
+  "Satisfagan"
+ ],
+ "verticales": [
+  "Costumbres",
+  "Aburrido",
+  "Camión",
+  "Dot",
+  "Orín",
+  "Abatí",
+  "Soldados",
+  "UPI",
+  "Loro",
+  "Ilota",
+  "Brea",
+  "Monomio",
+  "TG",
+  "IM",
+  "Cansina",
+  "Aojo",
+  "Natán"
+ ],
  "cuadricula": [
   "..........",
   "....#.....",
@@ -14,5 +49,6 @@
   ".......#..",
   ".#...#....",
   ".........."
- ]
+ ],
+ "verificado": true
 }

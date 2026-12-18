@@ -1,8 +1,45 @@
 {
  "fecha": "2026-05-04",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Disciplina",
+  "Ideal",
+  "Ino",
+  "Vo",
+  "Asustar",
+  "Elecciones",
+  "Roce",
+  "And",
+  "Ulm",
+  "Jail",
+  "Ají",
+  "Fuerza",
+  "Duda",
+  "Er",
+  "Zd",
+  "Agorafobia",
+  "Dorada",
+  "Eps"
+ ],
+ "verticales": [
+  "Diversidad",
+  "Ídolo",
+  "Jugo",
+  "Se",
+  "Ecuador",
+  "Cárcel",
+  "Ara",
+  "Cali",
+  "Fm",
+  "Ad",
+  "Tía",
+  "UEFA",
+  "Lisonjero",
+  "Inundar",
+  "Be",
+  "Nose",
+  "Pizzi",
+  "Asiladas"
+ ],
  "cuadricula": [
   "..........",
   ".....#...#",
@@ -14,5 +51,6 @@
   "....#..#..",
   "..........",
   "......#..."
- ]
+ ],
+ "verificado": true
 }

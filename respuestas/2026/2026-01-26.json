@@ -1,8 +1,44 @@
 {
  "fecha": "2026-01-26",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Hermetismo",
+  "Averno",
+  "Ulm",
+  "Bembé",
+  "Ob",
+  "Ill",
+  "Nascar",
+  "Legítima",
+  "Dignidad",
+  "Usa",
+  "Caviar",
+  "Radio",
+  "Ion",
+  "Iron",
+  "Casta",
+  "Absalón",
+  "Is"
+ ],
+ "verticales": [
+  "Habladuría",
+  "Leve",
+  "Brasi",
+  "Remilgados",
+  "Mrb",
+  "En",
+  "Ina",
+  "Enérgico",
+  "To",
+  "Aida",
+  "Co",
+  "Octavian",
+  "Subsidios",
+  "Ml",
+  "Am",
+  "Anti",
+  "Reanimo",
+  "As"
+ ],
  "cuadricula": [
   "..........",
   "......#...",
@@ -14,5 +50,6 @@
   ".....#...#",
   "....#.....",
   ".......#.."
- ]
+ ],
+ "verificado": true
 }

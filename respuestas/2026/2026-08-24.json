@@ -1,8 +1,44 @@
 {
  "fecha": "2026-08-24",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Traicionar",
+  "Earning",
+  "Ba",
+  "SP",
+  "Venales",
+  "Tapir",
+  "Maja",
+  "Acosta",
+  "Can",
+  "Mediocres",
+  "Base",
+  "CAR",
+  "Sleeping",
+  "Ta",
+  "EPS",
+  "Aar",
+  "Ocasión",
+  "OO"
+ ],
+ "verticales": [
+  "Testamento",
+  "Rapaces",
+  "Ac",
+  "Ar",
+  "Podas",
+  "Invisibles",
+  "Cierto",
+  "Epi",
+  "Inn",
+  "Acceso",
+  "Mago",
+  "Rap",
+  "Laceria",
+  "Abejas",
+  "Nao",
+  "Rasan",
+  "Ogro"
+ ],
  "cuadricula": [
   "..........",
   ".......#..",
@@ -14,5 +50,6 @@
   ".#........",
   "..#...#...",
   ".......#.."
- ]
+ ],
+ "verificado": true
 }

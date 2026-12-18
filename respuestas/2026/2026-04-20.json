@@ -1,8 +1,46 @@
 {
  "fecha": "2026-04-20",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Ultratumba",
+  "Nariz",
+  "Sail",
+  "Varí",
+  "Lanza",
+  "Galerna",
+  "Opalina",
+  "Nc",
+  "Ros",
+  "Ng",
+  "Oto",
+  "Ne",
+  "Ocurrir",
+  "Isfahán",
+  "Na",
+  "Oía",
+  "Aj",
+  "Boj",
+  "Saborearse"
+ ],
+ "verticales": [
+  "Unicornios",
+  "Lar",
+  "Poesía",
+  "Tragas",
+  "Fab",
+  "Rival",
+  "Oa",
+  "Az",
+  "Linchar",
+  "Lenguaje",
+  "Usará",
+  "Rn",
+  "Mann",
+  "Or",
+  "Br",
+  "Bizantinos",
+  "Ala",
+  "Coraje"
+ ],
  "cuadricula": [
   "..........",
   ".....#....",
@@ -14,5 +52,6 @@
   ".......#..",
   "...#..#...",
   ".........."
- ]
+ ],
+ "verificado": true
 }

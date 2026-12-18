@@ -1,8 +1,44 @@
 {
  "fecha": "2026-03-06",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Descompone",
+  "Empate",
+  "Pa",
+  "Spam",
+  "Nieta",
+  "El",
+  "Andaluz",
+  "Negreen",
+  "Ra",
+  "Genialidad",
+  "Lesa",
+  "Lose",
+  "Clay",
+  "Set",
+  "Oscares",
+  "Zo",
+  "Sao",
+  "Avidas"
+ ],
+ "verticales": [
+  "Desengaños",
+  "Emplees",
+  "Sa",
+  "Spa",
+  "Gnecco",
+  "Camarilla",
+  "Ot",
+  "Nea",
+  "Ara",
+  "Mendeléyev",
+  "Sinaí",
+  "Si",
+  "Opel",
+  "Dos",
+  "Naturaleza",
+  "Daza",
+  "Tos"
+ ],
  "cuadricula": [
   "..........",
   "......#..#",
@@ -14,5 +50,6 @@
   ".#....#...",
   ".......#..",
   "...#......"
- ]
+ ],
+ "verificado": true
 }

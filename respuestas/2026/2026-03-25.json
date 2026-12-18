@@ -1,8 +1,43 @@
 {
  "fecha": "2026-03-25",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Documental",
+  "Enanos",
+  "Aru",
+  "Cenit",
+  "Poli",
+  "Colocará",
+  "Dolores",
+  "Po",
+  "Ese",
+  "Ultima",
+  "Noal",
+  "Acude",
+  "Riscos",
+  "Ii",
+  "Oa",
+  "Zico",
+  "Afortunado"
+ ],
+ "verticales": [
+  "Decadencia",
+  "Oneroso",
+  "If",
+  "Canaleas",
+  "Unico",
+  "Loor",
+  "Motora",
+  "Cat",
+  "Es",
+  "Lemas",
+  "Posición",
+  "Coat",
+  "Turca",
+  "Arl",
+  "Old",
+  "Id",
+  "Luis Puenzo"
+ ],
  "cuadricula": [
   "..........",
   "......#...",
@@ -14,5 +49,6 @@
   ".#......#.",
   "..#..#....",
   ".........."
- ]
+ ],
+ "verificado": true
 }

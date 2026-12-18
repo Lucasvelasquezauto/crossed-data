@@ -1,8 +1,46 @@
 {
  "fecha": "2026-05-21",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Compulsión",
+  "Amor",
+  "Turno",
+  "Sb",
+  "Ce",
+  "Beat",
+  "Quiches",
+  "Fa",
+  "Niagara",
+  "Ignorancia",
+  "Vea",
+  "Acá",
+  "Dl",
+  "Antón",
+  "Ir",
+  "Angustia",
+  "Ais",
+  "Obesas"
+ ],
+ "verticales": [
+  "Casquivana",
+  "Ombú",
+  "Gen",
+  "Mo",
+  "Innatas",
+  "Precio",
+  "On",
+  "Charango",
+  "Lt",
+  "Cage",
+  "Ub",
+  "Subsanarse",
+  "Iré",
+  "Cr",
+  "Its",
+  "Diáfano",
+  "la",
+  "Nota",
+  "Alias"
+ ],
  "cuadricula": [
   "..........",
   "....#.....",
@@ -14,5 +52,6 @@
   ".....#..#.",
   ".#........",
   "...#......"
- ]
+ ],
+ "verificado": true
 }

@@ -1,8 +1,45 @@
 {
  "fecha": "2026-05-22",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Tolerancia",
+  "Alevosía",
+  "Linaje",
+  "Leí",
+  "Age",
+  "Asa",
+  "Sm",
+  "Nasa",
+  "Óbito",
+  "Tr",
+  "Morosas",
+  "Ociar",
+  "Romí",
+  "Tiernas",
+  "Bd",
+  "Ge",
+  "Cogua",
+  "Susana",
+  "Old"
+ ],
+ "verticales": [
+  "Talentosas",
+  "Oligarca",
+  "Lenas",
+  "Inés",
+  "Eva",
+  "Amarga",
+  "Roja",
+  "Ore",
+  "Asesor",
+  "Ica",
+  "Ni",
+  "Aborto",
+  "Cal",
+  "Iso",
+  "Go",
+  "Estambul",
+  "Animosidad"
+ ],
  "cuadricula": [
   "..........",
   "........#.",
@@ -14,5 +51,6 @@
   ".......#..",
   ".#..#.....",
   "......#..."
- ]
+ ],
+ "verificado": true
 }

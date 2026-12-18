@@ -1,8 +1,43 @@
 {
  "fecha": "2026-07-28",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Obscenidad",
+  "Receso",
+  "Abe",
+  "Tl",
+  "Apiadas",
+  "Ola",
+  "Entone",
+  "Desacuerdo",
+  "Trazo",
+  "Naos",
+  "Nalgada",
+  "Na",
+  "Cs",
+  "Odisea",
+  "Enoc",
+  "Ada",
+  "Ala",
+  "Restar"
+ ],
+ "verticales": [
+  "Ortodoncia",
+  "Bellezas",
+  "Sc",
+  "Lasa",
+  "Ea",
+  "Cea",
+  "Argón",
+  "Espectador",
+  "Unión",
+  "Dice",
+  "Atenas",
+  "Dadora",
+  "Eat",
+  "Abandonada",
+  "Deseosa",
+  "Ar"
+ ],
  "cuadricula": [
   "..........",
   "......#...",
@@ -14,5 +49,6 @@
   "..#......#",
   ".#....#...",
   "...#......"
- ]
+ ],
+ "verificado": true
 }

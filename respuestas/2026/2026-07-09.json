@@ -1,8 +1,44 @@
 {
  "fecha": "2026-07-09",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Humoristas",
+  "Iré",
+  "Agarre",
+  "Sr",
+  "Senna",
+  "Tapo",
+  "Odeón",
+  "Acelere",
+  "Ma",
+  "Materazzi",
+  "Adán",
+  "ATT",
+  "Nuca",
+  "Cofia",
+  "Apadrinado",
+  "SOS",
+  "Magros"
+ ],
+ "verticales": [
+  "Histaminas",
+  "Urraca",
+  "Upo",
+  "Me",
+  "Petacas",
+  "Soledad",
+  "Rae",
+  "Era",
+  "RM",
+  "Ignorancia",
+  "Sandez",
+  "ONG",
+  "Trae",
+  "Zafar",
+  "Ar",
+  "Omitido",
+  "Serna",
+  "Taos"
+ ],
  "cuadricula": [
   "..........",
   "...#......",
@@ -14,5 +50,6 @@
   "....#.....",
   "..........",
   "...#......"
- ]
+ ],
+ "verificado": true
 }

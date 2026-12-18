@@ -1,8 +1,46 @@
 {
  "fecha": "2026-03-09",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Calificado",
+  "Amenazaban",
+  "GC",
+  "Anida",
+  "Arial",
+  "Cg",
+  "Sospechas",
+  "Ta",
+  "Atraías",
+  "Eaco",
+  "Lío",
+  "Obreras",
+  "GN",
+  "Fi",
+  "Sg",
+  "Eros",
+  "Esa",
+  "Ordeno"
+ ],
+ "verticales": [
+  "Catástrofe",
+  "Am",
+  "Roa",
+  "Bis",
+  "Legis",
+  "Or",
+  "Incapaces",
+  "Fa",
+  "Letargo",
+  "Iza",
+  "Crea",
+  "Cancha",
+  "Sed",
+  "Abigail",
+  "Re",
+  "Dad",
+  "Saigón",
+  "Onán",
+  "Sonso"
+ ],
  "cuadricula": [
   "..........",
   "..........",
@@ -14,5 +52,6 @@
   ".......#..",
   "..#..#....",
   "...#......"
- ]
+ ],
+ "verificado": true
 }

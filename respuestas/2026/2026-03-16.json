@@ -1,8 +1,43 @@
 {
  "fecha": "2026-03-16",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Padrastros",
+  "Efectúa",
+  "Do",
+  "Sin",
+  "Emmaus",
+  "Invisible",
+  "Team",
+  "Roída",
+  "Mercí",
+  "Re",
+  "Si",
+  "Marengo",
+  "Toa",
+  "Míster",
+  "Anchoa",
+  "Are",
+  "Confines"
+ ],
+ "verticales": [
+  "Pesimistas",
+  "Afinación",
+  "Denver",
+  "Acc",
+  "Cr",
+  "Item",
+  "Ho",
+  "Ates",
+  "Mamón",
+  "Sumir",
+  "Fair",
+  "Tambores",
+  "Alientan",
+  "Deudo",
+  "Gere",
+  "Sos",
+  "Amores"
+ ],
  "cuadricula": [
   "..........",
   ".......#..",
@@ -14,5 +49,6 @@
   "...#......",
   "......#...",
   ".#........"
- ]
+ ],
+ "verificado": true
 }

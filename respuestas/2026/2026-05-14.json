@@ -1,8 +1,43 @@
 {
  "fecha": "2026-05-14",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Celebridad",
+  "Odiseas",
+  "Ci",
+  "NN",
+  "Ansiosa",
+  "Tac",
+  "Gustos",
+  "Rudo",
+  "Pre",
+  "Moderado",
+  "Adivine",
+  "Ar",
+  "Cacao",
+  "Roba",
+  "Innoble",
+  "Asaí",
+  "Cielo"
+ ],
+ "verticales": [
+  "Contumacia",
+  "Ande",
+  "Oda",
+  "Li",
+  "Codicia",
+  "Esa",
+  "Devani",
+  "Ben Gurión",
+  "Rasuran",
+  "Co",
+  "Isis",
+  "Derbi",
+  "Oteo",
+  "Ole",
+  "Rosca",
+  "Abel",
+  "Diáspora"
+ ],
  "cuadricula": [
   "..........",
   ".......#..",
@@ -14,5 +49,6 @@
   ".....#....",
   ".#.......#",
   "....#....."
- ]
+ ],
+ "verificado": true
 }

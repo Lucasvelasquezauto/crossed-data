@@ -1,8 +1,46 @@
 {
  "fecha": "2026-06-30",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Catástrofe",
+  "Cava",
+  "Neura",
+  "Civil",
+  "Uta",
+  "Ho",
+  "Main",
+  "GP",
+  "Injusticia",
+  "Ata",
+  "Doll",
+  "Uve",
+  "Reacia",
+  "Lícita",
+  "ADN",
+  "Acelere",
+  "Ac",
+  "Soso",
+  "Ojeda"
+ ],
+ "verticales": [
+  "Cachirules",
+  "Avión",
+  "Viro",
+  "VAT",
+  "Jaeces",
+  "Acimut",
+  "Ilo",
+  "Lasarte",
+  "TN",
+  "It",
+  "Eaco",
+  "Reunida",
+  "AJ",
+  "Out",
+  "Coca",
+  "Fragilidad",
+  "Ea",
+  "Palanca"
+ ],
  "cuadricula": [
   "..........",
   "....#.....",
@@ -14,5 +52,6 @@
   "......#...",
   ".......#..",
   "....#....."
- ]
+ ],
+ "verificado": true
 }

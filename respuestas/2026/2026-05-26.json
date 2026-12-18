@@ -1,8 +1,46 @@
 {
  "fecha": "2026-05-26",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Alcahuetas",
+  "Tolú",
+  "Plebe",
+  "Toletes",
+  "Sc",
+  "Or",
+  "Magenta",
+  "Mambrú",
+  "Oes",
+  "Asea",
+  "Iron",
+  "Tri",
+  "Inca",
+  "Irisado",
+  "Ir",
+  "Cadete",
+  "Son",
+  "Oso",
+  "Alguno"
+ ],
+ "verticales": [
+  "Automático",
+  "Lloras",
+  "Ras",
+  "Col",
+  "Metido",
+  "Atembarse",
+  "Tar",
+  "Iata",
+  "Upegui",
+  "Del",
+  "Else",
+  "Río",
+  "Te",
+  "Noon",
+  "Su",
+  "Abstención",
+  "Secas",
+  "Arno"
+ ],
  "cuadricula": [
   "..........",
   "....#.....",
@@ -14,5 +52,6 @@
   ".......#..",
   "......#...",
   "...#......"
- ]
+ ],
+ "verificado": true
 }

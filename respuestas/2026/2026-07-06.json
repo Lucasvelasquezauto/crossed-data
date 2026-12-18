@@ -1,8 +1,46 @@
 {
  "fecha": "2026-07-06",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Incumplida",
+  "Muere",
+  "Irán",
+  "Peor",
+  "Smart",
+  "Ov",
+  "Asaí",
+  "Ko",
+  "Tom Canty",
+  "Eat",
+  "Oboe",
+  "Net",
+  "Rasgos",
+  "Carnal",
+  "Us",
+  "Espíritu",
+  "Ass",
+  "Alisar"
+ ],
+ "verticales": [
+  "Impotencia",
+  "Nuevo",
+  "Ea",
+  "Ceo",
+  "Metres",
+  "Urraca",
+  "Sn",
+  "Me",
+  "Sátrapa",
+  "San",
+  "Lila",
+  "Límites",
+  "Ir",
+  "Ira",
+  "Yoguis",
+  "Dark",
+  "Bosta",
+  "Antojos",
+  "Ur"
+ ],
  "cuadricula": [
   "..........",
   ".....#....",
@@ -14,5 +52,6 @@
   "......#..#",
   ".#........",
   "...#......"
- ]
+ ],
+ "verificado": true
 }

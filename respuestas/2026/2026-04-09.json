@@ -1,8 +1,44 @@
 {
  "fecha": "2026-04-09",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Arquetipos",
+  "Leafs",
+  "Maye",
+  "Empapa",
+  "Ver",
+  "No",
+  "Negro",
+  "Barranca",
+  "Ali",
+  "Aéreas",
+  "Disensión",
+  "Og",
+  "Liza",
+  "Ta",
+  "Rae",
+  "Avezar",
+  "Arrasadora"
+ ],
+ "verticales": [
+  "Alentadora",
+  "Remo",
+  "Ligar",
+  "Qap",
+  "Bis",
+  "Er",
+  "Ufana",
+  "Ea",
+  "Esperanzas",
+  "Agresiva",
+  "Im",
+  "Delirar",
+  "Pavoneo",
+  "Zo",
+  "Oye",
+  "Cantar",
+  "Serias",
+  "Ara"
+ ],
  "cuadricula": [
   "..........",
   ".....#....",
@@ -14,5 +50,6 @@
   "..#....#..",
   "...#......",
   ".........."
- ]
+ ],
+ "verificado": true
 }

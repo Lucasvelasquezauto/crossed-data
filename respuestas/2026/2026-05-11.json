@@ -1,8 +1,46 @@
 {
  "fecha": "2026-05-11",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Tratadista",
+  "Regules",
+  "Ra",
+  "Anestesia",
+  "Id",
+  "Pet",
+  "Nms",
+  "Coherencia",
+  "Ino",
+  "Ariete",
+  "Bros",
+  "Tal",
+  "Neto",
+  "La",
+  "De",
+  "Epi",
+  "Fulgor",
+  "Salomé",
+  "Era"
+ ],
+ "verticales": [
+  "Traiciones",
+  "Rendón",
+  "Epa",
+  "Age",
+  "Hostil",
+  "Tuste",
+  "Oo",
+  "Alterar",
+  "Fm",
+  "Deeper Blue",
+  "Iss",
+  "Ni",
+  "Al",
+  "Incel",
+  "Ge",
+  "Tramitador",
+  "Aa",
+  "Saetera"
+ ],
  "cuadricula": [
   "..........",
   ".......#..",
@@ -14,5 +52,6 @@
   "....#..#..",
   "...#......",
   "......#..."
- ]
+ ],
+ "verificado": true
 }

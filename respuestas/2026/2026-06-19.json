@@ -1,8 +1,44 @@
 {
  "fecha": "2026-06-19",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Hambriento",
+  "Oberón",
+  "Pío",
+  "Nanay",
+  "Date",
+  "Es",
+  "Vacilar",
+  "Sutiles",
+  "Na",
+  "Ro",
+  "Lover",
+  "Ilusiones",
+  "Dos",
+  "Osos",
+  "Asalta",
+  "Toy",
+  "Descastada"
+ ],
+ "verticales": [
+  "Honestidad",
+  "Usaba",
+  "Lose",
+  "Men",
+  "Trusas",
+  "Bravíos",
+  "Cl",
+  "Royal",
+  "Iota",
+  "In",
+  "Celosas",
+  "Disonó",
+  "NOAL",
+  "Vesta",
+  "Titanes",
+  "OD",
+  "Operar",
+  "Aya"
+ ],
  "cuadricula": [
   "..........",
   "......#...",
@@ -14,5 +50,6 @@
   "...#....#.",
   "......#...",
   ".........."
- ]
+ ],
+ "verificado": true
 }

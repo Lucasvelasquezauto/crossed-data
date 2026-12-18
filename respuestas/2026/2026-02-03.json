@@ -1,8 +1,45 @@
 {
  "fecha": "2026-02-03",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Cornucopia",
+  "Unirse",
+  "Rol",
+  "Ico",
+  "Ebro",
+  "Deja",
+  "Sapea",
+  "Anacardos",
+  "Do",
+  "Sur",
+  "Sob",
+  "Helénica",
+  "Sueca",
+  "Otis",
+  "Arre",
+  "Proas",
+  "Suárez",
+  "Ass"
+ ],
+ "verticales": [
+  "Cuidadosas",
+  "Onceno",
+  "Uru",
+  "Rioja",
+  "Hera",
+  "Rn",
+  "Acrecer",
+  "Use",
+  "Aula",
+  "Cebarse",
+  "Pz",
+  "Red",
+  "Nor",
+  "Propósitos",
+  "Io",
+  "Asocias",
+  "Alas",
+  "Bassa"
+ ],
  "cuadricula": [
   "..........",
   "......#...",
@@ -14,5 +51,6 @@
   ".....#....",
   "....#.....",
   "......#..."
- ]
+ ],
+ "verificado": true
 }

@@ -10,7 +10,8 @@ from pathlib import Path
 from PIL import Image
 
 from huecos import celdas_negras
-from validar import PAGINAS, leer, OCT, NOV, DIC, palabras
+import validar
+from validar import PAGINAS, leer, OCT, NOV, DIC, palabras, resolver_diarias
 
 
 def main(work, repo, drive=None):
@@ -20,6 +21,20 @@ def main(work, repo, drive=None):
     todo.update(leer(work / "oct.txt", "oct", OCT))
     todo.update(leer(work / "nov.txt", "nov", NOV))
     todo.update(leer(work / "dic.txt", "dic", DIC))
+    casi = {}
+    if drive:
+        # ediciones diarias de ADN (enero-septiembre): primero las lecturas hechas a mano (rehacer), luego las demás
+        validar.CASI.clear()
+        for nombre in ("diarias.txt", "rehacer.txt"):
+            if (work / nombre).exists():
+                ok, _ = resolver_diarias(work / nombre, drive)
+                for f, hv in ok.items():
+                    if f not in todo or nombre == "rehacer.txt" and f not in leer(work / "oct.txt", "oct", OCT):
+                        todo.setdefault(f, hv) if nombre == "diarias.txt" else todo.__setitem__(f, hv)
+        for f, hv in validar.CASI.items():
+            if f not in todo:
+                todo[f] = hv
+                casi[f] = "Una palabra no coincide en longitud con la cuadrícula (posible errata impresa o lectura dudosa)."
     del_drive = sorted(p.stem for p in drive.glob("20??-??-??.png")) if drive else []
     fechas = {}
     for fecha in sorted(set(todo) | set(PAGINAS) | set(del_drive)):
@@ -43,11 +58,13 @@ def main(work, repo, drive=None):
         if fecha in todo or "imagen" in entrada:
             h, v = map(palabras, todo[fecha]) if fecha in todo else (None, None)
             datos = {"fecha": fecha, "horizontales": h, "verticales": v}
-            if "imagen" in entrada and h is not None:
+            if "imagen" in entrada and h is not None and fecha not in casi:
                 datos["cuadricula"] = cuadricula  # '#' casilla negra, '.' casilla blanca; filas de arriba a abajo
                 datos["verificado"] = True        # las longitudes de las palabras coinciden con la cuadrícula
             else:
                 datos["verificado"] = False
+                if fecha in casi:
+                    datos["nota"] = casi[fecha]
                 if "imagen" in entrada:
                     datos["cuadricula"] = cuadricula
             destino = repo / "respuestas" / anio / f"{fecha}.json"

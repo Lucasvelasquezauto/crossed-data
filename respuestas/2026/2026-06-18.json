@@ -1,8 +1,45 @@
 {
  "fecha": "2026-06-18",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Indelicada",
+  "Duelo",
+  "Unir",
+  "Odd",
+  "Tardar",
+  "Cool",
+  "Cielo",
+  "Os",
+  "Ostos",
+  "Patatús",
+  "MA",
+  "OU",
+  "Recia",
+  "Yesterday",
+  "As",
+  "Decaído",
+  "Sour",
+  "Adora"
+ ],
+ "verticales": [
+  "Idolopeyas",
+  "Nudosa",
+  "Eso",
+  "Dedo",
+  "Tos",
+  "El",
+  "Coautor",
+  "Lot",
+  "St",
+  "ED",
+  "Actuaria",
+  "Curiosidad",
+  "Andes",
+  "Caco",
+  "Dial",
+  "Meyer",
+  "Arrobar",
+  "Da"
+ ],
  "cuadricula": [
   "..........",
   ".....#....",
@@ -14,5 +51,6 @@
   ".........#",
   "..#.......",
   "....#....."
- ]
+ ],
+ "verificado": true
 }

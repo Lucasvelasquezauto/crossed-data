@@ -1,8 +1,46 @@
 {
  "fecha": "2026-02-23",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Desarrollo",
+  "Isere",
+  "Loor",
+  "Cc",
+  "Eco",
+  "Gro",
+  "Kan",
+  "Ultra",
+  "Tragedia",
+  "Uncir",
+  "Ardí",
+  "Rienda",
+  "Sin",
+  "Po",
+  "Golpead",
+  "Besos",
+  "No",
+  "Near",
+  "Ligar"
+ ],
+ "verticales": [
+  "Dick Turpin",
+  "Escarnio",
+  "Se",
+  "Nace",
+  "Ba",
+  "Are",
+  "Ginger",
+  "Recuerdos",
+  "Old",
+  "Lola",
+  "Ol",
+  "Tía",
+  "Psi",
+  "Lograrse",
+  "Lora",
+  "Diana",
+  "Oro",
+  "Lindor"
+ ],
  "cuadricula": [
   "..........",
   ".....#....",
@@ -14,5 +52,6 @@
   "..#.......",
   ".#.....#..",
   "....#....."
- ]
+ ],
+ "verificado": true
 }

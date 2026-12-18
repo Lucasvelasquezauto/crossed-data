@@ -1,8 +1,46 @@
 {
  "fecha": "2026-02-18",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Retrovisor",
+  "Obrera",
+  "Ale",
+  "Ce",
+  "Split",
+  "Angustia",
+  "Bauer",
+  "Earn",
+  "Liar",
+  "Ocio",
+  "AF",
+  "Dichoso",
+  "Moore",
+  "Sb",
+  "Chiste",
+  "Her",
+  "Ais",
+  "Atrapa"
+ ],
+ "verticales": [
+  "Rosa blanca",
+  "Be",
+  "Naif",
+  "Hi",
+  "Tregua",
+  "Mís",
+  "Recuerdos",
+  "Or",
+  "Sr",
+  "Iota",
+  "Vast",
+  "Terco",
+  "Pinche",
+  "Salario",
+  "Ha",
+  "Olí",
+  "Pessoa",
+  "Ester",
+  "Obra"
+ ],
  "cuadricula": [
   "..........",
   "......#...",
@@ -14,5 +52,6 @@
   ".#.....#..",
   "......#...",
   "...#......"
- ]
+ ],
+ "verificado": true
 }

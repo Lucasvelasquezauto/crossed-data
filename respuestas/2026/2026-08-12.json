@@ -1,8 +1,48 @@
 {
  "fecha": "2026-08-12",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Enemigo",
+  "PP",
+  "Necesarias",
+  "Cu",
+  "Contuso",
+  "Utah",
+  "Go",
+  "Te",
+  "Erguir",
+  "AO",
+  "Na",
+  "Diestra",
+  "No",
+  "Natas",
+  "Roa",
+  "Sábila",
+  "Onces",
+  "Ideo",
+  "Suicida",
+  "SS"
+ ],
+ "verticales": [
+  "Encuentros",
+  "Neutra",
+  "ONU",
+  "Ce",
+  "Ag",
+  "Nací",
+  "Mechudo",
+  "Ce",
+  "Iso",
+  "II",
+  "ISS",
+  "Gangrena",
+  "Orto",
+  "Sabia",
+  "IU",
+  "Ditta",
+  "Pastorales",
+  "PSOE",
+  "Asaos"
+ ],
  "cuadricula": [
   ".......#..",
   "..........",
@@ -14,5 +54,6 @@
   "...#......",
   ".....#....",
   ".......#.."
- ]
+ ],
+ "verificado": true
 }

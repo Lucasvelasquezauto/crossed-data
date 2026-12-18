@@ -1,8 +1,45 @@
 {
  "fecha": "2026-06-05",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Estrategia",
+  "Xerox",
+  "Mi",
+  "Pro",
+  "Enorme",
+  "Avío",
+  "Troce",
+  "Reelegí",
+  "Sr",
+  "TS",
+  "Groom",
+  "Atención",
+  "Don",
+  "Gl",
+  "Dos",
+  "Ocasionado",
+  "Radar",
+  "Usos"
+ ],
+ "verticales": [
+  "Exportador",
+  "Series",
+  "Oca",
+  "Trove",
+  "Dann",
+  "Ro",
+  "Algo",
+  "SA",
+  "Axe",
+  "Erigir",
+  "Negocio",
+  "Emoción",
+  "NU",
+  "Giro",
+  "Mesas",
+  "Mrs",
+  "Todo",
+  "Ajetreados"
+ ],
  "cuadricula": [
   "..........",
   ".....#..#.",
@@ -14,5 +51,6 @@
   "...#..#...",
   "..........",
   ".....#...."
- ]
+ ],
+ "verificado": true
 }

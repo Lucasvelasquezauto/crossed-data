@@ -1,8 +1,47 @@
 {
  "fecha": "2026-04-22",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Homosexual",
+  "Ilesos",
+  "Vil",
+  "Pido",
+  "Parda",
+  "Evo",
+  "Bel",
+  "An",
+  "Palabras",
+  "Lo",
+  "Avaro",
+  "Tribunales",
+  "Aun",
+  "Zr",
+  "Vo",
+  "Mi",
+  "Agasajo",
+  "Onice",
+  "Eros"
+ ],
+ "verticales": [
+  "Hipopótamo",
+  "Oliva",
+  "Ruin",
+  "Medellín",
+  "Oso",
+  "Boa",
+  "Ac",
+  "So",
+  "Bb",
+  "Urge",
+  "Esperanza",
+  "Álava",
+  "Se",
+  "Uvr",
+  "Salvar",
+  "Aida",
+  "Reojo",
+  "Llantos",
+  "Os"
+ ],
  "cuadricula": [
   "..........",
   "......#...",
@@ -14,5 +53,6 @@
   "...#..#..#",
   "..#.......",
   ".....#...."
- ]
+ ],
+ "verificado": true
 }

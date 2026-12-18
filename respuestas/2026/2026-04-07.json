@@ -1,8 +1,44 @@
 {
  "fecha": "2026-04-07",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Diletantes",
+  "Colono",
+  "Roe",
+  "Ntc",
+  "Ravena",
+  "Cruzo",
+  "Et",
+  "Huracanado",
+  "Rase",
+  "Rg",
+  "Rn",
+  "Aa",
+  "Pecado",
+  "Paganini",
+  "Lanza",
+  "Leoz",
+  "Enroscarse"
+ ],
+ "verticales": [
+  "Don Cheadle",
+  "Intrusa",
+  "An",
+  "Locura",
+  "Pnr",
+  "El",
+  "Zarpazo",
+  "Corot",
+  "Egas",
+  "Acá",
+  "Arca",
+  "Venganza",
+  "Treta",
+  "Dior",
+  "Eón",
+  "Drones",
+  "Season",
+  "Ile"
+ ],
  "cuadricula": [
   "..........",
   "......#...",
@@ -14,5 +50,6 @@
   ".#........",
   ".....#....",
   ".........."
- ]
+ ],
+ "verificado": true
 }

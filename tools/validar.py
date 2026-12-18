@@ -35,6 +35,56 @@ def leer(archivo, libro, fechas):
     return out
 
 
+CASI = {}  # fecha -> (h, v) con una sola palabra de longitud distinta a la cuadrícula
+
+
+def resolver_diarias(archivo, drive):
+    """Líneas `eAAAA-MM-DD|H|V` (franja de la edición E = respuestas del crucigrama anterior a E).
+    La fecha del crucigrama se decide por la cuadrícula: entre los recortes del Drive de los 6 días previos a E,
+    el que tenga las mismas longitudes de palabra. Devuelve (resultado, sin_pareja)."""
+    import datetime as dt
+    from PIL import Image
+    from huecos import celdas_negras, longitudes
+    drive = Path(drive)
+    cache = {}
+
+    def lon(fecha):
+        if fecha not in cache:
+            f = drive / f"{fecha}.png"
+            cache[fecha] = longitudes(celdas_negras(Image.open(f).convert("RGB"))) if f.exists() else None
+        return cache[fecha]
+
+    ok, sin = {}, []
+    for linea in Path(archivo).read_text(encoding="utf-8").splitlines():
+        if not linea.strip():
+            continue
+        clave, h, v = linea.split("|")
+        e = dt.date.fromisoformat(clave[1:])
+        lh, lv = [largo(p) for p in palabras(h)], [largo(p) for p in palabras(v)]
+        buenos = []
+        for atras in range(1, 7):
+            d = (e - dt.timedelta(days=atras)).isoformat()
+            if lon(d) == (lh, lv):
+                buenos.append(d)
+        if len(buenos) == 1:
+            ok[buenos[0]] = (h, v)
+        else:
+            # casi: mismas cantidades y una sola palabra con longitud distinta (posible errata impresa o lectura dudosa)
+            casi_ = []
+            for atras in range(1, 7):
+                d = (e - dt.timedelta(days=atras)).isoformat()
+                esp = lon(d)
+                if esp and len(esp[0]) == len(lh) and len(esp[1]) == len(lv):
+                    dif = sum(x != y for x, y in zip(esp[0], lh)) + sum(x != y for x, y in zip(esp[1], lv))
+                    if dif == 1:
+                        casi_.append(d)
+            if len(casi_) == 1 and not buenos:
+                CASI[casi_[0]] = (h, v)
+            else:
+                sin.append((clave, buenos))
+    return ok, sin
+
+
 def palabras(texto):
     return [p.strip() for p in texto.split(".") if p.strip()]
 

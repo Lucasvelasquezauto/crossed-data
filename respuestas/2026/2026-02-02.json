@@ -1,8 +1,47 @@
 {
  "fecha": "2026-02-02",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Causalidad",
+  "Absolver",
+  "Brand",
+  "Char",
+  "Aa",
+  "Raw",
+  "Fía",
+  "Libertad",
+  "Uppsala",
+  "Te",
+  "Er",
+  "Ass",
+  "Eón",
+  "Less",
+  "Eps",
+  "Año",
+  "Ariari",
+  "Saldo",
+  "Gula"
+ ],
+ "verticales": [
+  "Cabañuelas",
+  "Abra",
+  "Preña",
+  "Usa",
+  "LP",
+  "Sol",
+  "Sonrisas",
+  "Aldabas",
+  "Ao",
+  "Lv",
+  "Welser",
+  "Reí",
+  "Ra",
+  "Pig",
+  "Draft",
+  "Esaú",
+  "Hiato",
+  "Rl",
+  "Decadencia"
+ ],
  "cuadricula": [
   "..........",
   "........#.",
@@ -14,5 +53,6 @@
   "....#...#.",
   "...#......",
   ".....#...."
- ]
+ ],
+ "verificado": true
 }

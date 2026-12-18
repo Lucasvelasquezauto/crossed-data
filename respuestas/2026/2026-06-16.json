@@ -1,8 +1,43 @@
 {
  "fecha": "2026-06-16",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Brillantes",
+  "Utrillo",
+  "Ne",
+  "Rían",
+  "Piden",
+  "Notarios",
+  "Críticos",
+  "Re",
+  "Ira",
+  "Pet",
+  "Anapo",
+  "Jala",
+  "Cavilleri",
+  "Icia",
+  "Efeso",
+  "Aid",
+  "Tiesas"
+ ],
+ "verticales": [
+  "Burocracia",
+  "RTI",
+  "Renací",
+  "Iraní",
+  "Diva",
+  "Linotipia",
+  "LL",
+  "Tirol",
+  "Alpaca",
+  "Leí",
+  "Orión",
+  "Jefe",
+  "Dispares",
+  "Eneo",
+  "Elisa",
+  "Sensata",
+  "Os"
+ ],
  "cuadricula": [
   "..........",
   ".......#..",
@@ -14,5 +49,6 @@
   ".........#",
   "....#.....",
   "...#......"
- ]
+ ],
+ "verificado": true
 }

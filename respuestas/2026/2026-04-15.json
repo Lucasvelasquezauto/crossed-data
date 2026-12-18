@@ -1,8 +1,45 @@
 {
  "fecha": "2026-04-15",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Obsesiones",
+  "Brava",
+  "Beca",
+  "Silencio",
+  "Te",
+  "Neo",
+  "ADN",
+  "Agotada",
+  "Oz",
+  "Cabo",
+  "Doré",
+  "Estomago",
+  "Lar",
+  "Osases",
+  "Opone",
+  "Diré",
+  "Sena",
+  "Bassa"
+ ],
+ "verticales": [
+  "Obstáculos",
+  "Briega",
+  "Ape",
+  "Sal",
+  "Oberón",
+  "Eventos",
+  "Na",
+  "Sanea",
+  "Toe",
+  "Codeos",
+  "Obi",
+  "Armada",
+  "Neón",
+  "Oasis",
+  "Ce",
+  "Dodgers",
+  "Sagaz",
+  "Osea"
+ ],
  "cuadricula": [
   "..........",
   ".....#....",
@@ -14,5 +51,6 @@
   "...#......",
   ".....#....",
   "....#....."
- ]
+ ],
+ "verificado": true
 }

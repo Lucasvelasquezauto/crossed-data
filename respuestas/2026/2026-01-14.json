@@ -1,8 +1,44 @@
 {
  "fecha": "2026-01-14",
- "horizontales": null,
- "verticales": null,
- "verificado": false,
+ "horizontales": [
+  "Maquillaje",
+  "Enuncia",
+  "Lu",
+  "Naif",
+  "Borde",
+  "Rotación",
+  "Idílicos",
+  "Rend",
+  "Io",
+  "Oo",
+  "Ocasiones",
+  "Sal",
+  "Antrax",
+  "On",
+  "It",
+  "Eire",
+  "Salvas",
+  "Ear"
+ ],
+ "verticales": [
+  "Mentirosos",
+  "Ana",
+  "Decana",
+  "Quirinal",
+  "Unfolds",
+  "Iv",
+  "Ic",
+  "Ti",
+  "Iata",
+  "Libación",
+  "Laocoonte",
+  "Sir",
+  "Erie",
+  "Judo",
+  "Osara",
+  "Elenco",
+  "Rex"
+ ],
  "cuadricula": [
   "..........",
   ".......#..",
@@ -14,5 +50,6 @@
   "...#......",
   "..#..#....",
   "......#..."
- ]
+ ],
+ "verificado": true
 }

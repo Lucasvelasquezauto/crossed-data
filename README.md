@@ -92,6 +92,8 @@ Requisitos: Python con `numpy`, `Pillow` y `playwright`, más Google Chrome inst
 - `alternativas` y `conflictos`: donde una fila y una columna aún discrepan (errores de transcripción, 22 crucigramas, 3 casillas como máximo), se guarda la letra de la palabra más fiable en `solucion` y la otra aquí como letra también válida.
 - `index.json` (versión 2) añade `datos` y `conRespuestas` a cada entrada.
 
+Después de generar, `python tools/corregir_palabras.py . --aplicar` corrige confusiones de una letra (g/q, g/p, i/j, i/l) usando el propio corpus.
+
 Para regenerarlos: `powershell -File tools/ocr_pistas.ps1 -dir crucigramas/2026 -out CARPETA_TXT` y luego `python tools/datos.py CARPETA_TXT .`
 
 ### Revisión de las pistas

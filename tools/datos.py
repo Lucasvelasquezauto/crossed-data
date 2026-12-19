@@ -174,6 +174,8 @@ def limpiar(pista):
     pista = re.sub(r"<<\s*|\u00ab\s*", "\u00ab", pista); pista = re.sub(r"\s*>>|\s*\u00bb", "\u00bb", pista)   # comillas
     pista = re.sub(r"[A-Za-z]?\d{1,2}\]\s*\.?\s*-?\s*", " ", pista)   # restos de marcadores como t5].-
     pista = re.sub(r"(?<=[a-z\u00e1\u00e9\u00ed\u00f3\u00fa]),(?=[a-z\u00e1\u00e9\u00ed\u00f3\u00fa])", "", pista)
+    pista = re.sub(r"\bi([A-Z\u00c1\u00c9\u00cd\u00d3\u00da\u00d1][^!.]{0,40}!)", "\u00a1\\1", pista)   # «¡» leído como "i"
+    pista = re.sub(r"([!?])\.(?=\s|$)", r"\1", pista)
     pista = re.sub(r"\bA1\b", "Al", pista).replace("@", "a").replace("_", "")
     pista = re.sub(r"\b([A-Z\u00c1\u00c9\u00cd\u00d3\u00da]),([a-z\u00e1\u00e9\u00ed\u00f3\u00fa]{3,})", r"\1\2", pista)
     pista = re.sub(r"(?<=[a-z\u00e1\u00e9\u00ed\u00f3\u00fa])9(?=[a-z\u00e1\u00e9\u00ed\u00f3\u00fa])", "g", pista)

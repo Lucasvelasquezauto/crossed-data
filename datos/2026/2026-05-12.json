@@ -1,0 +1,123 @@
+{
+ "fecha": "2026-05-12",
+ "cuadricula": [
+  "..........",
+  ".....#...#",
+  "...#...#..",
+  "........#.",
+  "..#..#....",
+  ".#....#...",
+  "........#.",
+  ".....#....",
+  "....#.....",
+  "..#......."
+ ],
+ "horizontales": [
+  [
+   "Corrientes de conductores y redes."
+  ],
+  [
+   "Interés elevado señalado.",
+   "Es y en inglés."
+  ],
+  [
+   "Ventaja.",
+   "Cañón en inglés.",
+   "Hijo de cucha."
+  ],
+  [
+   "Ella, como la soledad, es un acto puramente interior, decía el escritor surrealista italiano Massimo Bontempelli, quien nació un día como hoy de 1878."
+  ],
+  [
+   "Final alcohólico.",
+   "Quejido de antes, al revés.",
+   "Parecer en inglés."
+  ],
+  [
+   "Desagradable puerto de Israel.",
+   "Santo en portugués."
+  ],
+  [
+   "Punce."
+  ],
+  [
+   "Capital y ciudad más poblada del estado gringo de Idaho.",
+   "Volante del Barcelona y la Selección española."
+  ],
+  [
+   "Admirada.",
+   "Apellido de soltera de Mona, la mamá de Homero Simpson, quien se supone nació un día como hoy de 1956."
+  ],
+  [
+   "Bueno de Uribe.",
+   "Riesgosa tentación."
+  ]
+ ],
+ "verticales": [
+  [
+   "Cruel y despiadado."
+  ],
+  [
+   "Almirante genovés (1466-1560) que sirvió a España.",
+   "Papá que es papa al revés."
+  ],
+  [
+   "La matica de mafafa, de cabeza.",
+   "Viva."
+  ],
+  [
+   "Río ruso.",
+   "Para la enfermera, escritora y estadística británica Florence Nightingale, quien nació un día como hoy de 1920, el éxito depende de que ellas no existan."
+  ],
+  [
+   "Gozarse."
+  ],
+  [
+   "Primer nombre de do.",
+   "Extraterrestre.",
+   "Señor de cabeza."
+  ],
+  [
+   "Pretensiones.",
+   "Morada del frío."
+  ],
+  [
+   "Indio.",
+   "Chiflase."
+  ],
+  [
+   "Nosotros.",
+   "iVamos!.",
+   "Rosita para lavar."
+  ],
+  [
+   "Cándido protagonista de la ópera Elixir de amor, de Gaetano Donizetti, estrenada un día como hoy de 1832."
+  ]
+ ],
+ "solucion": [
+  "IDEOLOGIAS",
+  "MORBO#AND#",
+  "PRO#GUN#NN",
+  "LIBERTAD#E",
+  "AA#XA#SEEM",
+  "C#ACRE#SAO",
+  "ANGUSTIE#R",
+  "BOISE#GAVI",
+  "LELA#OLSEN",
+  "EL#SEÑUELO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".....N...."
+ ],
+ "conflictos": 1
+}

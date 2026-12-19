@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-02-24",
+ "cuadricula": [
+  "..........",
+  "....#.....",
+  "..........",
+  ".#.....#..",
+  ".....#....",
+  "..#...#...",
+  ".#......#.",
+  ".......#..",
+  "...#......",
+  "..#......."
+ ],
+ "horizontales": [
+  [
+   "Flexibles."
+  ],
+  [
+   "Yerno de Ismael.",
+   "Encuentro."
+  ],
+  [
+   "Para el escritor, fotógrafo, filósofo y pintor polaco, Stanistaw Ignacy Witkiewicz, quien nació un día como hoy de 1885, así son las verdades contenidas en las mentiras."
+  ],
+  [
+   "Punto capital, de cabeza.",
+   "oicenceT."
+  ],
+  [
+   "Instrumentos para afinar orquestas.",
+   "Lago unido con canal con el río Hudson."
+  ],
+  [
+   "Preposición.",
+   "Un cajero.",
+   "Barco de Vela, al revés."
+  ],
+  [
+   "Aposta."
+  ],
+  [
+   "Tipos que viven por encima de la ley, revés.",
+   "Doctor."
+  ],
+  [
+   "Posesivo.",
+   "Impertinentes."
+  ],
+  [
+   "Alcohol en sufijo.",
+   "Cruel máquina para romper el cuello del condenado a muerte utilizada por la dictadura franquista para ejecutar al anarquista Manuel Sabaté un día como hoy de 1950."
+  ]
+ ],
+ "verticales": [
+  [
+   "Para la feminista, filósofa, judía y gringa Judith Butler, quien nació un día como hoy de 1956, es inevitablemente un lugar de lucha política."
+  ],
+  [
+   "Eslabón.",
+   "Berilio.",
+   "Mentira en inglés y revés."
+  ],
+  [
+   "Enajenación.",
+   "«Sobre» en prefijo y nombre."
+  ],
+  [
+   "Es como quedo cuando de qué callada manera se me adentra usted sonriendo como si fuera la primavera según el cantautor cubano Pablo Milanés, quien nació un día como hoy de 1943."
+  ],
+  [
+   "Ceñida."
+  ],
+  [
+   "Hunde.",
+   "Río en inglés y revés."
+  ],
+  [
+   "Cabra montés.",
+   "Leer en inglés y revés."
+  ],
+  [
+   "Parra de Sarmiento.",
+   "Atormenta.",
+   "Voz que mejora el pendejo."
+  ],
+  [
+   "Palo espinoso.",
+   "Punto en inglés."
+  ],
+  [
+   "Asegurarse."
+  ]
+ ],
+ "solucion": [
+  "PERMISIVAS",
+  "ESAU#UBICO",
+  "REPRIMIDAS",
+  "I#TINEC#CT",
+  "OBOES#ERIE",
+  "DE#NCR#OAN",
+  "I#ADREDE#E",
+  "SENOIVA#DR",
+  "MIA#TIESOS",
+  "OL#GARROTE"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

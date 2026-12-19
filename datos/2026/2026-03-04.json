@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-03-04",
+ "cuadricula": [
+  "..........",
+  "....#..#..",
+  "..........",
+  "..#......#",
+  ".#........",
+  "......#...",
+  "....#.....",
+  "...#....#.",
+  ".....#....",
+  ".......#.."
+ ],
+ "horizontales": [
+  [
+   "Aquellas cortes que fallan sobre todo y aquellas que fallan con todo el que les hace la corte."
+  ],
+  [
+   "Guardián de los vientos.",
+   "Unidos sueltos.",
+   "Río italiano y polonio."
+  ],
+  [
+   "Consecuencias."
+  ],
+  [
+   "Estroncio.",
+   "Príncipe, hijo de Príamo, encargado de la defensa de Troya que fue muerto por Aquiles."
+  ],
+  [
+   "Desfiguradas."
+  ],
+  [
+   "Para el periodista, historiador, escritor polaco Ryszard Kapuscinski, quien nació un día como hoy de 1932, cuando se descubrió que la información era un negocio, ella dejó de ser importante.",
+   "La Alemania que se acabó."
+  ],
+  [
+   "Camerunes, medalla de oro en Sidney 2000, que jugó en los mejores clubes de fútbol del mundo.",
+   "Hueso de la cadera."
+  ],
+  [
+   "Ente para el control ambiental, al revés.",
+   "Ordinario."
+  ],
+  [
+   "Cojo.",
+   "Río suizo."
+  ],
+  [
+   "Sacar.",
+   "El archivo."
+  ]
+ ],
+ "verticales": [
+  [
+   "Retroceder nunca, rendirse jamás."
+  ],
+  [
+   "Intranquilizar.",
+   "Curso."
+  ],
+  [
+   "Moda.",
+   "Fresco."
+  ],
+  [
+   "Cortado.",
+   "Señor."
+  ],
+  [
+   "Escritor español (1916-2002) premio Nobel en 1989.",
+   "Hijo en inglés."
+  ],
+  [
+   "Para el novelista, ensayista, dramaturgo y filósofo francés, premio Nobel en 1957, Albert Camus, quien un día como hoy de 1942, publicó su primera novela, El extranjero, es el único problema filosófico que realmente existe."
+  ],
+  [
+   "Participación.",
+   "Legendario rey de Bretaña, quien al dividir en vida el reino entre sus hijas desató, obviamente, una tragedia."
+  ],
+  [
+   "Aya de Bustos."
+  ],
+  [
+   "Cuidado.",
+   "Radio."
+  ],
+  [
+   "Pedida de mano.",
+   "Despropósito."
+  ]
+ ],
+ "solucion": [
+  "PROMISCUAS",
+  "EOLO#UU#PO",
+  "REACCIONES",
+  "SR#HECTOR#",
+  "E#PALIADAS",
+  "VERDAD#RDA",
+  "ETOO#ILION",
+  "RAC#SOEZ#D",
+  "APAÑO#AARE",
+  "RAZONAR#AZ"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "...N......",
+  ".........."
+ ],
+ "conflictos": 1
+}

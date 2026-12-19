@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-07-31",
+ "cuadricula": [
+  "..........",
+  "....#.....",
+  "..#.......",
+  ".........#",
+  ".......#..",
+  ".#....#...",
+  "...#....#.",
+  ".........#",
+  "....#.....",
+  "..#......."
+ ],
+ "horizontales": [
+  [
+   "Apropiados que no son apropiados."
+  ],
+  [
+   "Pienso en paca.",
+   "Llamada a la independencia."
+  ],
+  [
+   "Cuna de Abraham.",
+   "Tratas."
+  ],
+  [
+   "Prendidos pero no alumbrados."
+  ],
+  [
+   "Apellido materno del mandamás de Panamá, Omar Torrijos , quien murió, un día como hoy de 1981, en un presunto accidente aéreo cuya verdad se sabrá en la eternidad.",
+   "Juega en Santa Fe."
+  ],
+  [
+   "Letra griega.",
+   "Culebra de la ONU."
+  ],
+  [
+   "Viejo amigo.",
+   "Sindicato industrial."
+  ],
+  [
+   "Privilegio."
+  ],
+  [
+   "Un cincuenta y cincuenta.",
+   "Capital de Vietnam, al revés."
+  ],
+  [
+   "Osama Torres.",
+   "Dispuesto para coronar."
+  ]
+ ],
+ "verticales": [
+  [
+   "ES \"Flaco, ojeroso, cansado y sin ilusiones, muere mi cuerpo, mi casa, no tengo pasiones\"."
+  ],
+  [
+   "Para el Premio Nobel de Literatura, el francés Romain Rolland (1866-1944), es todo aquel que hace lo que puede.",
+   "Salida en inglés."
+  ],
+  [
+   "Prendido.",
+   "Ocañero campeón con Millonarios en 1988."
+  ],
+  [
+   "Defensa del Tottenham, campeón en Catar 2022.",
+   "Sufijo de ordinales."
+  ],
+  [
+   "El diablo de cabeza."
+  ],
+  [
+   "Para el filósofo y enciclopedista francés, Denis Diderot, quien murió un día como hoy de 1784, ella está menos lejos de la verdad que el prejuicio."
+  ],
+  [
+   "Pista.",
+   "Según el novelista francés Victor Hugo (1802-1885), es la evidencia invisible."
+  ],
+  [
+   "Joya.",
+   "La bella y la bestia de Shrek."
+  ],
+  [
+   "Bebida para el amasijo al revés.",
+   "Ayudan a Venezuela, al revés."
+  ],
+  [
+   "Pedida de mano.",
+   "Error detectado.",
+   "Holmio."
+  ]
+ ],
+ "solucion": [
+  "CHORRIADOS",
+  "HENO#GRITO",
+  "UR#MANEJAS",
+  "COPETONES#",
+  "HERRERA#AS",
+  "U#IOTA#FMI",
+  "MEN#ANDI#C",
+  "EXCEPCION#",
+  "CIEN#IONAH",
+  "OT#AMASADO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

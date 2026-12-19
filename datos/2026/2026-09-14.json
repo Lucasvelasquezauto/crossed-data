@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-09-14",
+ "cuadricula": [
+  "..........",
+  "....#.....",
+  ".....#..#.",
+  ".......#..",
+  ".#........",
+  "..#...#...",
+  "........#.",
+  ".....#....",
+  ".......#..",
+  "...#......"
+ ],
+ "horizontales": [
+  [
+   "Papel que se cuelga."
+  ],
+  [
+   "Lago de Norte América.",
+   "Primer Primer Ministro indio."
+  ],
+  [
+   "Importancia.",
+   "Nuestro continente."
+  ],
+  [
+   "Para el escritor uruguayo Mario Benedetti, quien nació un día como hoy de 1920, es el único vicio que se alimenta de virtudes y vive gracias a ellas.",
+   "Radio."
+  ],
+  [
+   "Suponer."
+  ],
+  [
+   "Hacia en inglés.",
+   "Advertí al contrario.",
+   "Aire en inglés."
+  ],
+  [
+   "Pueriles."
+  ],
+  [
+   "Disfrazad.",
+   "\"Recurso humano\"."
+  ],
+  [
+   "Responde.",
+   "Nota."
+  ],
+  [
+   "Santo en portugués.",
+   "Laguna para jugar fútbol en México."
+  ]
+ ],
+ "verticales": [
+  [
+   "El militar y estadista británico Arthur Wellesley, más conocido por su título, Duque de Wellington, quien murió un día como hoy de 1852, decla que siempre lo hemos sido, somos y espero que siempre lo seamos, por nuestros enemigos."
+  ],
+  [
+   "País maltratado por la FIFA y los gringos.",
+   "Anotación al revés."
+  ],
+  [
+   "Jaime, volante bogotano de Chile 62, campeón con Santa Fe en 1958 y 1960.",
+   "La galleta."
+  ],
+  [
+   "Para el poeta italiano Dante Alighieri, quien murió un día como hoy de 1321, no hay mayor dolor que recordarla en tiempos de miseria."
+  ],
+  [
+   "Campeones."
+  ],
+  [
+   "Hijo de Cucha.",
+   "Fe en inglés.",
+   "Calcio."
+  ],
+  [
+   "Dueño de lo que no es de Dios.",
+   "Invitación a seguir."
+  ],
+  [
+   "En ese lugar, al revés.",
+   "Facilidad en inglés."
+  ],
+  [
+   "«Agente» en sufijo.",
+   "Canal italiano.",
+   "Adorno con forma de Huevo."
+  ],
+  [
+   "Amenazas del cielo que son esperanzas para el Niño."
+  ]
+ ],
+ "solucion": [
+  "DISFUNCION",
+  "ERIE#NEHRU",
+  "TALLA#SA#B",
+  "ENVIDIA#RA",
+  "S#ACARREAR",
+  "TO#ILO#AIR",
+  "ANODINOS#O",
+  "DORAD#PEON",
+  "OBEDECE#VE",
+  "SAO#SANTOS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

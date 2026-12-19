@@ -1,0 +1,122 @@
+{
+ "fecha": "2026-03-10",
+ "cuadricula": [
+  "..........",
+  ".......#..",
+  "..#.......",
+  "...#..#...",
+  ".........#",
+  "........#.",
+  "..#.......",
+  "...#..#...",
+  ".......#..",
+  "....#....."
+ ],
+ "horizontales": [
+  [
+   "Para Frida Kahlo (1907-1954) lo son la belleza y la fealdad porque todos terminan viendo nuestro interior."
+  ],
+  [
+   "\"Buenos los que sueñan, malos los que se duermen\", de cabeza.",
+   "Amante de Zeus."
+  ],
+  [
+   "Tecnecio.",
+   "Estudia."
+  ],
+  [
+   "Ridiculiza.",
+   "Inés García.",
+   "Multinacional telefónica."
+  ],
+  [
+   "Para el escritor español Leandro Fernández de Moratín, quien nació un día como hoy de 1760, ella crece a la sombra del éxito."
+  ],
+  [
+   "Para el escritor, músico, ingeniero, etc., francés Boris Vian, quien nació un día como hoy de 1920, todos ellos cometen el mismo error: tener razón y por eso los descuartizan."
+  ],
+  [
+   "Irma Enciso.",
+   "Bajas de combates."
+  ],
+  [
+   "Revista de historietas española (1917-1998).",
+   "Curio.",
+   "Dios Padre en la Cruz."
+  ],
+  [
+   "Displicent9, al revés.",
+   "oicetuL."
+  ],
+  [
+   "Inglés premio Nobel en 1925 y premio Oscar en 1938.",
+   "Liquidación."
+  ]
+ ],
+ "verticales": [
+  [
+   "Bombos y platillos."
+  ],
+  [
+   "Irlandeses de antes, al revés."
+  ],
+  [
+   "oinutpeN.",
+   "Duración de las cosas eternas.",
+   "Un café."
+  ],
+  [
+   "Aprecie al revés.",
+   "Fue un ente para hacer industria.",
+   "Nosotros en inglés y revés."
+  ],
+  [
+   "Isabel I de Inglaterra en Shakespeare enamorado, película de 1998, ganadora de siete premios Oscar."
+  ],
+  [
+   "Arbitrarios."
+  ],
+  [
+   "Distinguido por la Iglesia.",
+   "Actor cubano al revés.",
+   "Bario."
+  ],
+  [
+   "Pañuelo de papel en inglés."
+  ],
+  [
+   "Recibo de la iglesia, al revés.",
+   "Falla de Montaña."
+  ],
+  [
+   "Seguro que es más caro no tener.",
+   "Amparo de Vivas."
+  ]
+ ],
+ "solucion": [
+  "ESPEJISMOS",
+  "SONMULA#IO",
+  "TC#ADENTRA",
+  "RIE#IG#ITT",
+  "ENVIDIOSA#",
+  "PROFETAS#A",
+  "IE#INICUAS",
+  "TBO#CM#ELI",
+  "OIMEHOB#UL",
+  "SHAW#SALDO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

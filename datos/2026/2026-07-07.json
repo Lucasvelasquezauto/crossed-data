@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-07-07",
+ "cuadricula": [
+  "..........",
+  ".....#....",
+  "....#...#.",
+  ".#........",
+  ".......#..",
+  "..#...#...",
+  "....#.....",
+  "..........",
+  "..#.......",
+  "...#......"
+ ],
+ "horizontales": [
+  [
+   "Ciencia que trata de la naturaleza y condiciones del suelo, en su relación con las plantas."
+  ],
+  [
+   "Triste y necesario.",
+   "Cuadrilátero."
+  ],
+  [
+   "Fe en inglés.",
+   "Estudie al contrario."
+  ],
+  [
+   "Para el crítico y ensayista gringo Howard Rheingold, quien nació un día como hoy de 1947, es un recurso limitado, fundamental para aprender, pensar, decidir, etc., que malgastamos como la pólvora en gallinazos."
+  ],
+  [
+   "Patrono de la Compañía de Jesús.",
+   "Vera Casas."
+  ],
+  [
+   "Estados sueltos.",
+   "Tío matón.",
+   "Me acordé del petulante eliminado."
+  ],
+  [
+   "Alemán premio Nobel de Literatura en 1929, al revés.",
+   "Deseo de si, al revés."
+  ],
+  [
+   "Huellas de la historia."
+  ],
+  [
+   "Ibarra Alzate.",
+   "Equivocará."
+  ],
+  [
+   "<<Variación» en prefijo.",
+   "Dolores Morales."
+  ]
+ ],
+ "verticales": [
+  [
+   "Exito sin esfuerzo."
+  ],
+  [
+   "No hacerse el pendejo con Venezuela.",
+   "Exclusivo."
+  ],
+  [
+   "Tiran en el agua.",
+   "Era anterior."
+  ],
+  [
+   "Para el escritor inglés, creador de Sherlock Holmes, Arthur Conan Doyle, quien murió un día como hoy de 1930, de todos ellos, los de nuestros antiguos amores son los peores."
+  ],
+  [
+   "«Alcohol» en sufijo.",
+   "Servicio ganador de cabeza.",
+   "Río catalán."
+  ],
+  [
+   "Levantarse."
+  ],
+  [
+   "Brasilero campeón en Suecia 1958 que jugó en Millonarios (1965-1967).",
+   "Combinación."
+  ],
+  [
+   "Tonto, lelo.",
+   "Hacerlo con burro es un error, al revés."
+  ],
+  [
+   "Indio.",
+   "Argentino campeón con Santa Fe en 1971."
+  ],
+  [
+   "Diligentes."
+  ]
+ ],
+ "solucion": [
+  "EDAFOLOGIA",
+  "FATAL#RING",
+  "IRON#AEL#E",
+  "C#ATENCION",
+  "IGNACIO#VC",
+  "EE#SAM#REI",
+  "NNAM#ALAJO",
+  "CICATRICES",
+  "IA#SESGARA",
+  "ALO#REATOS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

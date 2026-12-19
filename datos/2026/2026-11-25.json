@@ -1,0 +1,119 @@
+{
+ "fecha": "2026-11-25",
+ "cuadricula": [
+  "..........",
+  "........#.",
+  "....#.....",
+  "...#..#...",
+  ".........#",
+  ".#........",
+  "....#.....",
+  "..#.....#.",
+  ".....#....",
+  ".........."
+ ],
+ "horizontales": [
+  [
+   "La divina providencia."
+  ],
+  [
+   "Conveniente."
+  ],
+  [
+   "Luiz Inácio da Esquerda.",
+   "Escritor ruso (1809-1852), ahora ucraniano, autor de Taras Bulba, Almas muertas, etc."
+  ],
+  [
+   "Sujeta.",
+   "Cuna del caldeo Abraham.",
+   "Máxima velocidad."
+  ],
+  [
+   "Para el industrial, empresario y filántropo gringo oriundo de Escocia, Andrew Carnegie, quien nació un día como hoy de 1835, es en lo que el capitalismo convierte un lujo cualquiera."
+  ],
+  [
+   "Nudos de las corbatas."
+  ],
+  [
+   "Atrás en inglés.",
+   "Alma de Allende."
+  ],
+  [
+   "Notifíquese, publíquese y ejecútese.",
+   "Anotación elevada, de cabeza."
+  ],
+  [
+   "Amarillo subido.",
+   "Juan Antonio, pintor valenciano que se volvió bogotano (1921-2003)."
+  ],
+  [
+   "Bochornosos."
+  ]
+ ],
+ "verticales": [
+  [
+   "Un trapo viejo y un tipo ridículo y despreciable."
+  ],
+  [
+   "Confiese.",
+   "Señal octogonal de cabeza."
+  ],
+  [
+   "Crema, para la cabeza.",
+   "Luis Rojas."
+  ],
+  [
+   "Sufijo para formar la cualidad de un adjetivo.",
+   "Fracasado."
+  ],
+  [
+   "Testamento que el Padre terminó cuando el Hijo se cambió de religión.",
+   "Esgrime.",
+   "Apuesta en inglés y revés."
+  ],
+  [
+   "Según el poeta, novelista y dramaturgo español Lope de Vega, quien nació un día como hoy de 1562, son los oradores y las palabras más efectivas que existen en el mundo."
+  ],
+  [
+   "Tocado.",
+   "Para Joaquín Sabina es lo único que tiene el pobre."
+  ],
+  [
+   "Padres del psicoanálisis."
+  ],
+  [
+   "Contexto al contrario.",
+   "Nota."
+  ],
+  [
+   "Muñeca en inglés.",
+   "Matador chileno."
+  ]
+ ],
+ "solucion": [
+  "CASUALIDAD",
+  "ACERTADO#O",
+  "LULA#GOGOL",
+  "ASE#UR#MIL",
+  "NECESIDAD#",
+  "D#TRAMITES",
+  "REAR#ANIMA",
+  "AR#ATSEC#L",
+  "JALDE#RODA",
+  "OPROBIOSOS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

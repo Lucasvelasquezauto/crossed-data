@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-02-11",
+ "cuadricula": [
+  "..........",
+  "...#......",
+  "......#...",
+  "....#.....",
+  "..#....#..",
+  "........#.",
+  ".#........",
+  ".....#....",
+  "...#..#...",
+  ".........."
+ ],
+ "horizontales": [
+  [
+   "Impresiones personalizadas."
+  ],
+  [
+   "Sufijo para diminutivas y afectivas.",
+   "Registro."
+  ],
+  [
+   "Resolverá.",
+   "Nombre que es «hijo» en hebrero, al revés."
+  ],
+  [
+   "Piedra con gracia.",
+   "Sobrepasar."
+  ],
+  [
+   "Cobre.",
+   "Traten.",
+   "Selenio."
+  ],
+  [
+   "Recurrir."
+  ],
+  [
+   "El escritor inglés Patrick Leigh Fermor, quien nació un día como hoy de 1915, decía que ella es la que reconcilia todas las contradicciones."
+  ],
+  [
+   "Amparo de Guerra.",
+   "Entiende de cabeza."
+  ],
+  [
+   "Tipo de cerveza.",
+   "Otra víctima.",
+   "Apología."
+  ],
+  [
+   "(Los) serie de grabados realizados por Francisco de Goya con visiones oníricas, violencia, sexo y críticas al poder establecido."
+  ]
+ ],
+ "verticales": [
+  [
+   "Según el filósofo y científico francés René Descartes, quien murió un día como hoy de 1650, la que se examine hay que dividirla en tantas partes como sea posible para su mejor solución."
+  ],
+  [
+   "Angulo para localizar estrellas.",
+   "Sospeché."
+  ],
+  [
+   "Tambor.",
+   "Ciudad belga en la que los alemanes usaron, en 1915, gas venenoso como arma química."
+  ],
+  [
+   "Reducir."
+  ],
+  [
+   "Canal italiano, al revés.",
+   "Mujer escamosa."
+  ],
+  [
+   "Sinceridad.",
+   "nódaR."
+  ],
+  [
+   "Aluminio.",
+   "Ave de ganadería."
+  ],
+  [
+   "Moneda de Sudáfrica.",
+   "Voz, que con el significado de servidumbre, fue utilizada por primera vez en el drama R.U.R del checo Karel Capek, un día como hoy de 1938."
+  ],
+  [
+   "Padre del pueblo romano.",
+   "Piedra dura para herramientas primitivas."
+  ],
+  [
+   "Recargos de los cargos."
+  ]
+ ],
+ "solucion": [
+  "DACTILARES",
+  "ICA#ALLANO",
+  "FIJARA#NEB",
+  "IMAN#NADAR",
+  "CU#USEN#SE",
+  "UTILIZAR#T",
+  "L#PARADOJA",
+  "TORRE#EBAS",
+  "ALE#NN#ODA",
+  "DISPARATES"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "......Ñ...",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 1
+}

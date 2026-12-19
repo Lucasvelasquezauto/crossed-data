@@ -1,0 +1,119 @@
+{
+ "fecha": "2026-07-28",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  "..#.......",
+  "...#......",
+  "..........",
+  ".....#....",
+  ".......#..",
+  "..#......#",
+  ".#....#...",
+  "...#......"
+ ],
+ "horizontales": [
+  [
+   "Para los fachos es cualquier movimiento de liberación interior."
+  ],
+  [
+   "Detención voluntaria.",
+   "Papá de Homero Simpson."
+  ],
+  [
+   "Talio.",
+   "Ablandas."
+  ],
+  [
+   "Aparición repentina.",
+   "Fortalezca."
+  ],
+  [
+   "Para el filósofo, sociólogo y teórico de la ciencia austriaco y después inglés, Karl Raimund Popper, quien nació un día como hoy de 1902, el aumento del conocimiento depende por completo de su existencia."
+  ],
+  [
+   "Plumazo al revés.",
+   "Barcos de Colón."
+  ],
+  [
+   "Arepa que se prepara sobando mucho.",
+   "Sodio."
+  ],
+  [
+   "Cesio.",
+   "Poema épico de hace 2500 años, atribuido a Homero, que es de película."
+  ],
+  [
+   "Hijo de Caín.",
+   "Sufijo que tienen los golpes y las medidas."
+  ],
+  [
+   "Dios extremo.",
+   "Faltar."
+  ]
+ ],
+ "verticales": [
+  [
+   "Arreglo de la mordida."
+  ],
+  [
+   "Tratamientos gratuitos para *ñoras y ordinarios."
+  ],
+  [
+   "Escandio.",
+   "Cansada de cabeza. iAnimo!.",
+   "Dizque es un hueso de la cadera."
+  ],
+  [
+   "Gas abundante en la atmósfera.",
+   "Para el artista y ajedrecista francés con reconocida influencia en al arte pop."
+  ],
+  [
+   "Marcel Duchamp, quien nació un día como hoy de 1887, contra toda opinión, es él y no el pintor quien hace su obra."
+  ],
+  [
+   "Magdalena samaria al revés.",
+   "Piensa."
+  ],
+  [
+   "Suramericana que Bogotá se ganó sin que hubiese hecho un buen papel."
+  ],
+  [
+   "Libradora.",
+   "Comer en inglés."
+  ],
+  [
+   "Perezosa y descuidada."
+  ],
+  [
+   "Empeñada.",
+   "«Comuníquese, publíquese y cúmplase» de De la Espriella."
+  ]
+ ],
+ "solucion": [
+  "OBSCENIDAD",
+  "RECESO#ABE",
+  "TL#APIADAS",
+  "OLA#ENTONE",
+  "DESACUERDO",
+  "OZART#NAOS",
+  "NALGADA#NA",
+  "CS#ODISEA#",
+  "I#ENOC#ADA",
+  "ALA#RESTAR"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

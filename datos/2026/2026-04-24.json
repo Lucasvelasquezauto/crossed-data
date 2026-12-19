@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-04-24",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  "..#.......",
+  ".......#..",
+  "....#.....",
+  "......#..#",
+  ".#........",
+  ".....#....",
+  "...#......",
+  "....#....."
+ ],
+ "horizontales": [
+  [
+   "Regla milimétrica y precisa."
+  ],
+  [
+   "Mercedes, heroína cucuteña fusilada por hacerle un uniforme a Bolívar.",
+   "Río suizo."
+  ],
+  [
+   "nódaR.",
+   "Para el escritor de ciencia ficción chino y gringo Ken Liu, quien nació hace 50 años, es lo que por su naturaleza la sombra no tiene."
+  ],
+  [
+   "Primer rey Borbón de España, llamado el Animoso, quien comenzó a gobernar un día como hoy de 1701, cuando llepó a Madrid.",
+   "Evita Jurado."
+  ],
+  [
+   "Sufijo de oficios.",
+   "Después en ingles y revés."
+  ],
+  [
+   "Casa para abrirse y defender.",
+   "Apostar al contrario."
+  ],
+  [
+   "Concluyente."
+  ],
+  [
+   "Purifiquen.",
+   "Diosa egipcia de la fecundidad."
+  ],
+  [
+   "Santa Fe que también alegra, al revés.",
+   "Cultivados."
+  ],
+  [
+   "Sábila.",
+   "Dizque adquiere cordura."
+  ]
+ ],
+ "verticales": [
+  [
+   "Altanera, preciosa y orgullosa que pasa luciendo su real majestad, pasa, camina, nos mira sin vernos jamás."
+  ],
+  [
+   "Clase de trabajos manuales.",
+   "Función."
+  ],
+  [
+   "Rosa Rey.",
+   "Término común."
+  ],
+  [
+   "Para el filósofo y psicólogo argentino José Ingenieros, quien nació un día como hoy de 1877, es el quien no cultiva rosas por temor a las espinas, porque, explica él, no hay perfección sin dificultades."
+  ],
+  [
+   "Fija de cabeza.",
+   "Mano en inglés."
+  ],
+  [
+   "Son la esperanza de los gordos.",
+   "Olga Arias."
+  ],
+  [
+   "María del milagro.",
+   "Contracciones."
+  ],
+  [
+   "Gracia.",
+   "Insuficiente."
+  ],
+  [
+   "Rezos para encomendar al contrario."
+  ],
+  [
+   "Lo que para la mujer cuando se enamora.",
+   "Apellido de Rey Vallenato."
+  ]
+ ],
+ "solucion": [
+  "FORMALISMO",
+  "ABREGO#AAR",
+  "NR#DETALLE",
+  "FELIPEV#EJ",
+  "ARIO#RETFA",
+  "RANCHO#RI#",
+  "R#DRASTICO",
+  "OREEN#ISIS",
+  "NOR#DOCTOS",
+  "ALOE#ASESA"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

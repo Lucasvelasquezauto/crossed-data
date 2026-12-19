@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-06-02",
+ "cuadricula": [
+  "..........",
+  "...#......",
+  "........#.",
+  "......#...",
+  "..#....#..",
+  "....#.....",
+  ".....#....",
+  "..#......#",
+  "...#......",
+  ".........."
+ ],
+ "horizontales": [
+  [
+   "Llorente de Bobadilla."
+  ],
+  [
+   "Individuo de cualquier especie.",
+   "Despistada."
+  ],
+  [
+   "Progresista."
+  ],
+  [
+   "Jamás penséis que una guerra, por necesaria o justificada que parezca, deja de serlo, decía el escritor gringo Ernest Hemingway (1899-1961).",
+   "Fue una programadora y productora de Televisión."
+  ],
+  [
+   "Hola de gringo.",
+   "Suspender.",
+   "oicnortsE."
+  ],
+  [
+   "Princesa egipcia mamá de Ismael.",
+   "Nosotros en política, al revés."
+  ],
+  [
+   "Hijo de Judá y su nuera Tamar, ascendiente de Jesús.",
+   "Rey de Reyes."
+  ],
+  [
+   "Indio.",
+   "Carácter tradicional de las cosas, usos, costumbres, etc."
+  ],
+  [
+   "Empresa gringa que cuando se dedicaba a las comunicaciones, financió la revolución de Franco en España y el golpe de estado a Allende, de cabeza.",
+   "Rezan al revés."
+  ],
+  [
+   "Cartas que se pliegan como sobre, para enviarlas por correo aéreo."
+  ]
+ ],
+ "verticales": [
+  [
+   "Bulla Espinosa."
+  ],
+  [
+   "Misterioso."
+  ],
+  [
+   "Desaparecí.",
+   "«Hágale» militar.",
+   "Iridio."
+  ],
+  [
+   "Esclavos de los harenes."
+  ],
+  [
+   "Crack argentino campeón con Boca, Corinthians, Manchester United, Manchester City, Juventus y Shanghai Shenhua de China.",
+   "Canción en inglés."
+  ],
+  [
+   "Dizque son unas pinzas de cirugía.",
+   "Hogar."
+  ],
+  [
+   "Doctora de papel al revés.",
+   "Vendedora de besos."
+  ],
+  [
+   "Carretera en inglés y revés.",
+   "Sarracenas, convives y bayas, al contrario."
+  ],
+  [
+   "Osama Díaz.",
+   "Bruta, ciega, sordomuda, torpe, traste y testaruda."
+  ],
+  [
+   "Odio de colores.",
+   "Juega en Santa Fe"
+  ]
+ ],
+ "solucion": [
+  "GIMOTEADOR",
+  "UNO#ERRADA",
+  "ATREVIDO#C",
+  "CRIMEN#RTI",
+  "HI#IZAR#RS",
+  "AGAR#SASAM",
+  "FARES#MAGO",
+  "IN#SOLERA#",
+  "TTI#NARODA",
+  "AEROGRAMAS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

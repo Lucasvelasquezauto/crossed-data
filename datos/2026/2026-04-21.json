@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-04-21",
+ "cuadricula": [
+  "..........",
+  ".....#....",
+  "..........",
+  "..#.....#.",
+  ".#....#...",
+  ".....#....",
+  "........#.",
+  ".#..#.....",
+  ".......#..",
+  ".....#...."
+ ],
+ "horizontales": [
+  [
+   "Partido peleado."
+  ],
+  [
+   "Cantante y compositora bogotana.",
+   "Río de Asia y Europa."
+  ],
+  [
+   "Llorente de Bobadilla."
+  ],
+  [
+   "Cobalto.",
+   "Contiende."
+  ],
+  [
+   "Cadena bogotana de almacenes de ropa, que es sólo en inglés.",
+   "Memoria del computador."
+  ],
+  [
+   "Borrar en inglés.",
+   "Isabel de Baviera, La Emperatriz de Netflix."
+  ],
+  [
+   "Para el escritor, orador y humorista gringo Samuel Langhorne Clemens, conocido como Mark Twain, quien murió un día como hoy de 1910, es la mejor protección contra la tentación."
+  ],
+  [
+   "oilaT.",
+   "Solución de sistemas."
+  ],
+  [
+   "Comparaciones con el mejor.",
+   "Buenahora de Paz."
+  ],
+  [
+   "Municipio de Boyacá.",
+   "Accedes."
+  ]
+ ],
+ "verticales": [
+  [
+   "Virtud de todas las virtudes."
+  ],
+  [
+   "Oclusión intestinal.",
+   "Letra griepa que adormece.",
+   "Nota que puede ser de pecho."
+  ],
+  [
+   "Hijo en ingles.",
+   "Puerto de España patas arriba."
+  ],
+  [
+   "Para el poeta, dramaturgo e historiador francés, Jean-Baptiste Racine, quien murió un día como hoy de 1699, lo son quienes se fían al porvenir."
+  ],
+  [
+   "Ingeniero alemán, pionero de la motocicleta, el motor de combustión interna, el carburador, el automóvil, padre de la compañía Mercedes Benz.",
+   "Tipo de compañía."
+  ],
+  [
+   "Comprar en inglés.",
+   "Doctora de papel."
+  ],
+  [
+   "Nulo en inglés.",
+   "Final, sin importancia, del recto."
+  ],
+  [
+   "Forjarías."
+  ],
+  [
+   "Canal de la televisión italiana, al revés.",
+   "Juega en Santa Fe.",
+   "Ojo en inglés."
+  ],
+  [
+   "Pesimistas exitosos."
+  ]
+ ],
+ "solucion": [
+  "DISIDENCIA",
+  "ILONA#URAL",
+  "SENSIBLERA",
+  "CO#EMULA#R",
+  "R#ONLY#RAM",
+  "ERASE#SISI",
+  "COBARDIA#S",
+  "I#LT#RESET",
+  "ODIOSAS#YA",
+  "NOBSA#OYES"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

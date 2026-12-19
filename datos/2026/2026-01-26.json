@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-01-26",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  ".....#..#.",
+  "...#......",
+  ".#........",
+  "........#.",
+  "...#......",
+  ".....#...#",
+  "....#.....",
+  ".......#.."
+ ],
+ "horizontales": [
+  [
+   "Reserva de los seguros."
+  ],
+  [
+   "Morada de la pena.",
+   "Cuna de Einstein."
+  ],
+  [
+   "Sinónimo de pachanga, ritual de origen africano caracterizado por el toque de tambores.",
+   "Río ruso."
+  ],
+  [
+   "Enfermo en inglés y revés.",
+   "Categoría gringa de carreras que tiene su origen en los carros comunes que los contrabandistas de licor envenenaban\" para hacerlos más rápidos, sin modificar su aspecto, porque ajá, al revés."
+  ],
+  [
+   "Propia."
+  ],
+  [
+   "Pueblo miserable, yo os compadezco; ialgún día la tendréis!, dijo Policarpa Salavarrieta, quien nació un día como hoy de 1795, camino a la inmortalidad."
+  ],
+  [
+   "Vale.",
+   "Huevas que despiertan el hambre."
+  ],
+  [
+   "Medio al aire.",
+   "Carga eléctrica."
+  ],
+  [
+   "Fe en inglés.",
+   "Aleja Manotas de Bustillo."
+  ],
+  [
+   "Fraticida hijo de David.",
+   "Es inglés."
+  ]
+ ],
+ "verticales": [
+  [
+   "Cargo del opositor."
+  ],
+  [
+   "Sutil de cabeza.",
+   "Luca Leal de Corleone, al revés."
+  ],
+  [
+   "Tipos de movimientos estudiados."
+  ],
+  [
+   "Morbo sin vocales.",
+   "Preposición.",
+   "Sufijo de gentilicios."
+  ],
+  [
+   "Así como ser terrible disimula la fealdad, ser así disimula la vejez, decía el escritor francés Eugéne Sue, quien nació un día como hoy de 1804."
+  ],
+  [
+   "Hacia en inglés.",
+   "Princesa etíope que se volvió ópera.",
+   "Cobalto."
+  ],
+  [
+   "Protagonista de la ópera El Caballero de la Rosa, estrenada un día como hoy de 191 1, de Richard Strauss."
+  ],
+  [
+   "Manos de plata."
+  ],
+  [
+   "Mililitro.",
+   "Americio.",
+   "Contrario al derecho."
+  ],
+  [
+   "Saco de la olla, al revés.",
+   "Juega en Santa Fe."
+  ]
+ ],
+ "solucion": [
+  "HERMETISMO",
+  "AVERNO#ULM",
+  "BEMBE#OB#I",
+  "LLI#RACSAN",
+  "A#LEGITIMA",
+  "DIGNIDAD#E",
+  "USA#CAVIAR",
+  "RADIO#ION#",
+  "IRON#CASTA",
+  "ABSALON#IS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

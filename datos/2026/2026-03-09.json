@@ -1,0 +1,122 @@
+{
+ "fecha": "2026-03-09",
+ "cuadricula": [
+  "..........",
+  "..........",
+  ".#..#.....",
+  ".....#..#.",
+  ".........#",
+  "..#.......",
+  ".#....#...",
+  ".......#..",
+  "..#..#....",
+  "...#......"
+ ],
+ "horizontales": [
+  [
+   "Juzgado superior."
+  ],
+  [
+   "Advertían."
+  ],
+  [
+   "Gloria Cuartas.",
+   "Arraiga."
+  ],
+  [
+   "Tipo de letra popular.",
+   "Clara Guerra."
+  ],
+  [
+   "Para el escritor, diplomático, periodista y político revolucionario francés Honoré Gabriel Riquetti, conde de Mirabeau, quien nació un día como hoy de 1749, son las barreras de precaución que el amor elimina."
+  ],
+  [
+   "Tantalio.",
+   "Tirabas."
+  ],
+  [
+   "Justo de rey de Egina que ahora es juez de los infiernos, al revés.",
+   "Uno con problemas."
+  ],
+  [
+   "Recursos humanos.",
+   "Germán Navas."
+  ],
+  [
+   "Letra griega.",
+   "Santiago García.",
+   "Dios atinado."
+  ],
+  [
+   "Mujer de pelea.",
+   "Concreto."
+  ]
+ ],
+ "verticales": [
+  [
+   "Siempre es producto de la indiferencia."
+  ],
+  [
+   "Americio.",
+   "Sabanalarguero volante del Once Caldas.",
+   "Número de aplausos."
+  ],
+  [
+   "Papá de las minervas.",
+   "O en inglés."
+  ],
+  [
+   "\"Sólo cuando sea posible emplear mujeres así en cargos importantes, habremos derrotado el machismo\"."
+  ],
+  [
+   "Una nota.",
+   "Para el periodista y político inglés William Cobbett, quien nació un día como hoy de 1 763, es lo que produce en la gente un sistema extendido de impuestos y una gran deuda nacional."
+  ],
+  [
+   "Suspende.",
+   "Forma."
+  ],
+  [
+   "Maña.",
+   "Ganas."
+  ],
+  [
+   "Supuesta hija mayor de Nabucodonosor, protagonista de la ópera Nabucco de Giuseppe Verdi, estrenada en un día como hoy de 1842 en La Scala de Milán.",
+   "Una nota."
+  ],
+  [
+   "Papi en inglés.",
+   "Fue la capital de Vietnam del Sur."
+  ],
+  [
+   "Inventor del solitario.",
+   "Simple y mentecato."
+  ]
+ ],
+ "solucion": [
+  "CALIFICADO",
+  "AMENAZABAN",
+  "T#GC#ANIDA",
+  "ARIAL#CG#N",
+  "SOSPECHAS#",
+  "TA#ATRAIAS",
+  "R#OCAE#LIO",
+  "OBRERAS#GN",
+  "FI#SG#EROS",
+  "ESA#ORDENO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

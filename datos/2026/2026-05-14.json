@@ -1,0 +1,119 @@
+{
+ "fecha": "2026-05-14",
+ "cuadricula": [
+  "..........",
+  ".......#..",
+  "..#.......",
+  "...#......",
+  ".#....#...",
+  "........#.",
+  ".......#..",
+  ".....#....",
+  ".#.......#",
+  "....#....."
+ ],
+ "horizontales": [
+  [
+   "Crédito que se paga por anticipado."
+  ],
+  [
+   "Empresas con acciones costosas.",
+   "Centésimo primero."
+  ],
+  [
+   "Hijo de cucha.",
+   "Hambrienta y sedienta."
+  ],
+  [
+   "Examen con escáner.",
+   "Para el poeta gringo Edgar Allan Poe (1809-1849) corromperlos hace parte de la industria de los dólares."
+  ],
+  [
+   "Ordinario de cabeza. <<Anterioridad»",
+   "en prefijo, al revés."
+  ],
+  [
+   "Para el médico, revolucionario, político, etc., argentino y sobre todo cubano, Ernesto \"Che\" Guevara, quien nació un día como hoy de 1928, así se muestra el miedoso y quien nos va a traicionar."
+  ],
+  [
+   "Sienta.",
+   "«Hágale» militar."
+  ],
+  [
+   "Sólido, líquido y gaseoso.",
+   "Tumba."
+  ],
+  [
+   "Indigno."
+  ],
+  [
+   "Palmera con fruto rebuscado.",
+   "¿Qué pasa en la Tierra que él es cada vez más chico?, pregunta Fito Páez."
+  ]
+ ],
+ "verticales": [
+  [
+   "Terquedad del equivocado."
+  ],
+  [
+   "El que cruza Bolívar y riega dos océanos, dice el Himno, al revés.",
+   "Apología."
+  ],
+  [
+   "Litio.",
+   "Enfermedad autoinmune del alma."
+  ],
+  [
+   "Mujer de cuyo nombre no quiero acordarme.",
+   "Goleador argentino, campeón con Santa Fe en 1966."
+  ],
+  [
+   "Líder sionista, sindicalista y estadista, quien un día como hoy de 1948 proclamó la existencia del Estado de Israel, convirtiéndose en su primer Primer Ministro."
+  ],
+  [
+   "Pelan.",
+   "otlaboC."
+  ],
+  [
+   "Diosa egipcia.",
+   "Clásico en español."
+  ],
+  [
+   "Avizoro.",
+   "Bravo de Plazas."
+  ],
+  [
+   "Circulo vicioso, revés.",
+   "Primer hermano menor, primer chupa."
+  ],
+  [
+   "Dispersión de un pueblo."
+  ]
+ ],
+ "solucion": [
+  "CELEBRIDAD",
+  "ODISEAS#CI",
+  "NN#ANSIOSA",
+  "TAC#GUSTOS",
+  "U#ODUR#ERP",
+  "MODERADO#O",
+  "ADIVINE#AR",
+  "CACAO#ROBA",
+  "I#INNOBLE#",
+  "ASAI#CIELO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

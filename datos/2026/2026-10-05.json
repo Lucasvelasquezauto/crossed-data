@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-10-05",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  "........#.",
+  "..#.......",
+  ".#...#....",
+  "...#.....#",
+  ".......#..",
+  ".....#....",
+  "..#.......",
+  "....#....."
+ ],
+ "horizontales": [
+  [
+   "Libros útiles que no dicen nada."
+  ],
+  [
+   "Programa de actualización.",
+   "«Reciente» en sufijo."
+  ],
+  [
+   "Para el escritor , artista y director de cine inglés Clive Barker, quien nació un día como hoy de 1952, es la peor pesadilla de todas."
+  ],
+  [
+   "Sigue.",
+   "Planta tan bonita como peligrosa, la más tóxica de Europa."
+  ],
+  [
+   "«Igual>> en prefijo.",
+   "Ganar en inglés."
+  ],
+  [
+   "Hogar.",
+   "Prenda de baile."
+  ],
+  [
+   "Cómodas.",
+   "Molibdeno."
+  ],
+  [
+   "Indemniza.",
+   "Mincha."
+  ],
+  [
+   "Milímetro.",
+   "Cuando uno muere, una biblioteca de quema dice el escritor francés Bernard Werber."
+  ],
+  [
+   "Propasarse.",
+   "\"Cuando suceden bien las cosas que dependen de muchos\""
+  ]
+ ],
+ "verticales": [
+  [
+   "Obediencia ciega."
+  ],
+  [
+   "Especulación.",
+   "Segundo presidente de los EE:UU."
+  ],
+  [
+   "Mujer de Jacob.",
+   "Fe en inglés."
+  ],
+  [
+   "Club mexicano de Camilo Vargas.",
+   "Cerca en inglés."
+  ],
+  [
+   "Las mujeres lo hacen con su cuerpo porque desde muy jóvenes han sido programadas para ello dice la actriz inglesa Kate Winslet, quien nació un día como hoy de 1975."
+  ],
+  [
+   "Enardezco.",
+   "Radio.",
+   "Carmen Jurado."
+  ],
+  [
+   "Aunque ella me mate de saber que fuiste y ya no serás, quiero comprarle a la vida cinco centavitos de felicidad dice la canción del actor y político Héctor \"El Chinche\" Ulloa quien murió un día como hoy de 2018."
+  ],
+  [
+   "Aquí orientales.",
+   "Carnero en inglés."
+  ],
+  [
+   "Osama Estupiñán.",
+   "Vitamina B."
+  ],
+  [
+   "Pesado.",
+   "Desatinos."
+  ]
+ ],
+ "solucion": [
+  "SILABARIOS",
+  "EDITOR#NEO",
+  "REALIDAD#B",
+  "VA#ACONITO",
+  "I#ISO#GAIN",
+  "LAR#TRUSA#",
+  "IDONEAS#MO",
+  "SANEA#TRIS",
+  "MM#ANCIANO",
+  "OSAR#JAMAS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

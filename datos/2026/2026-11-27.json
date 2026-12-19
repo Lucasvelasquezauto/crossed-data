@@ -1,0 +1,119 @@
+{
+ "fecha": "2026-11-27",
+ "cuadricula": [
+  "..........",
+  ".......#..",
+  "..#.......",
+  ".....#....",
+  "........#.",
+  "....#.....",
+  "..#...#...",
+  ".#........",
+  ".......#..",
+  ".........."
+ ],
+ "horizontales": [
+  [
+   "Cascarita para morder la manzana."
+  ],
+  [
+   "Tenista español ganador del US OPEN de 1975.",
+   "Letra griega."
+  ],
+  [
+   "Narciso Gómez.",
+   "Descuentos de la DIAN para los duros, al revés."
+  ],
+  [
+   "España en Africa.",
+   "Viste."
+  ],
+  [
+   "iCómo es de santa tu inocencia pura, cómo tus breves dichas transitorias, cómo es de dulce en horas de amargura dirigir al pasado la mirada y evocar tus memorias!, según el poeta José Asunción Silva, quien nació un día como hoy de 1865."
+  ],
+  [
+   "Cuello redondeado.",
+   "Municipio de C/marca al revés."
+  ],
+  [
+   "Neón.",
+   "Tombo en inglés.",
+   "Gigante azul, de cabeza."
+  ],
+  [
+   "Ciudad polaca con la historia de Oskar Schindler, al revés."
+  ],
+  [
+   "Ligero.",
+   "Amante de Zeus."
+  ],
+  [
+   "Privas."
+  ]
+ ],
+ "verticales": [
+  [
+   "Según poeta lírico y satírico latino Quinto Horacio Flaco, quien murió un día como hoy del año 8 A."
+  ],
+  [
+   "C. , ella es como un vaso, si no está limpio ensuciará todo lo que se eche en él. (Oh oh).",
+   "Precisa."
+  ],
+  [
+   "Hiio de Cucha.",
+   "Radio.",
+   "OVNI en inglés."
+  ],
+  [
+   "Servicio ganador."
+  ],
+  [
+   " Grados del derecho.",
+   "Avizoran."
+  ],
+  [
+   "Hubo al contrario.",
+   "Pasión."
+  ],
+  [
+   "Prenda para el frío, trasto para la arena y auton Zorro ártico.",
+   "Función trigonométrica."
+  ],
+  [
+   "La premio Nobel de literatura surcoreana, Han Kang, quien nació un día como hoy de 1970, cree que él se deben aceptar y no curar o recuperar."
+  ],
+  [
+   "Sólo para cantar.",
+   "Rajaba."
+  ],
+  [
+   "Sumisos."
+  ]
+ ],
+ "solucion": [
+  "CURIOSIDAD",
+  "ORANTES#RO",
+  "NG#SEDATIM",
+  "CEUTA#TRAE",
+  "INFANCIA#S",
+  "ETON#ASUAT",
+  "NE#COP#MBI",
+  "C#AIVOCARC",
+  "INCAUTO#IO",
+  "ANESTESIAS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

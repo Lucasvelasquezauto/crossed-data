@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-10-23",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  ".....#....",
+  ".........#",
+  ".#..#.....",
+  "..#...#...",
+  "..........",
+  "...#....#.",
+  "......#...",
+  ".........."
+ ],
+ "horizontales": [
+  [
+   "Trabajo de día y noche."
+  ],
+  [
+   "Improductiva.",
+   "Se canta para anular un punto de tenis."
+  ],
+  [
+   "Monumental.",
+   "Momento en que las cosas brillan más."
+  ],
+  [
+   "Concepción de Barrios."
+  ],
+  [
+   "Muerda pero pasito, icarambas!.",
+   "Descansan de cabeza."
+  ],
+  [
+   "Hacia en inglés.",
+   "Tira en el agua patas arriba.",
+   "Número que tiene penitentes."
+  ],
+  [
+   "El escritor y periodista francés Théophile Gautier, quien murió un día como hoy de 1872, decía que, como reqla, dejan de ser bellas las cosas que en ellos se convierten."
+  ],
+  [
+   " Patrón olvidado.",
+   "Señoras."
+  ],
+  [
+   "Flor de Segura.",
+   "Nombre reducido que es poderoso."
+  ],
+  [
+   "Enseñándose."
+  ]
+ ],
+ "verticales": [
+  [
+   "Persona que deja mucho que desear."
+  ],
+  [
+   "Acuérdese de la virgen porque te vas a morir, al revés.",
+   "Demás."
+  ],
+  [
+   "Rey criado por Pumba y Timón.",
+   "Guardián de los vientos."
+  ],
+  [
+   "Ciudad en la que nació un día como hoy de 1933 Carlos Lemos Simmonds, el político autor de la lapidaria frase \"La UP es el brazo político de las FARC\", dicha días antes del asesinato de Jaramillo Ossa, el candidato del señalado partido.",
+   "Irma Mora."
+  ],
+  [
+   "Nariz en inglés y revés.",
+   "Imprudente."
+  ],
+  [
+   "Radio.",
+   "Tratan y exigen."
+  ],
+  [
+   "Fastidia.",
+   "Lantano."
+  ],
+  [
+   "Movimiento intelectual del siglo XVIII que rompió con los dogmas conservadores que pervivían desde la Edad Media."
+  ],
+  [
+   "Justificación mafiosa.",
+   "Juega en Santa Fe."
+  ],
+  [
+   "Sufijo despectivo.",
+   "Pienso al revés."
+  ]
+ ],
+ "solucion": [
+  "VESPERTINO",
+  "OCIOSA#LET",
+  "LEMPO#AUGE",
+  "URBANISMO#",
+  "P#AY#NAICO",
+  "TO#AOT#NIT",
+  "UTENSILIOS",
+  "ORO#AMAS#I",
+  "SOLIDA#MAX",
+  "ASOMANDOSE"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

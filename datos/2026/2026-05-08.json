@@ -1,0 +1,122 @@
+{
+ "fecha": "2026-05-08",
+ "cuadricula": [
+  "..........",
+  ".......#..",
+  ".....#..#.",
+  "....#.....",
+  ".........#",
+  ".#...#....",
+  "..#...#...",
+  "........#.",
+  ".......#..",
+  "...#......"
+ ],
+ "horizontales": [
+  [
+   "Mona para pegarse."
+  ],
+  [
+   "Invierten invertido.",
+   "\"En nuestras vidas ya todo ha cambiado\"."
+  ],
+  [
+   "Voz en inglés.",
+   "Niobio."
+  ],
+  [
+   "Lema de Cruz, al revés.",
+   "Desgracia."
+  ],
+  [
+   "Para el austriaco Premio Nobel de Economía, Friedrich Hayek, quien nació un día como hoy de 1899, lo es el Estado en el que se le oculta a la gente todo lo que pueda provocar dudas acerca de la competencia del Gobierno."
+  ],
+  [
+   "Río suizo.",
+   "Cuarteto sueco de pop de los 70s y regreso este siglo."
+  ],
+  [
+   "Gigante derrotado por Moisés.",
+   "Permitir en inglés.",
+   "Nuestro en inglés."
+  ],
+  [
+   "Municipio antioqueño en el que nació un día como hoy de 1937, Carlos Gaviria Díaz (q.e.p. d), el jurista, maestro, defensor de los derechos humanos, ex magistrado, ex senador, y un etc bien largo."
+  ],
+  [
+   "Andanzas.",
+   "Buenahora de Paz."
+  ],
+  [
+   "Ritmo vallenato.",
+   "Estación en inglés."
+  ]
+ ],
+ "verticales": [
+  [
+   "Para el humorista gráfico, escritor y director de cine español Chumy Chúmez, quien nació un día como hoy de 1927, ellos matarán al primer hombre inmortal."
+  ],
+  [
+   "Indígena de Nueva Zelanda.",
+   "Español imperialista."
+  ],
+  [
+   "Inquieta.",
+   "Botón con mensaje."
+  ],
+  [
+   "Conciertos con un artista y un instrumento."
+  ],
+  [
+   "Río paisa.",
+   "Pendientes."
+  ],
+  [
+   "Aluminio.",
+   "«Tendencia» en prefijo.",
+   "Viste."
+  ],
+  [
+   "Llave maestra.",
+   "Puño."
+  ],
+  [
+   "Casa real europea, rama de los Capetos, de Francia."
+  ],
+  [
+   "Preposición.",
+   "Malo de Morales.",
+   "Uno."
+  ],
+  [
+   "Dizque ignorante.",
+   "Preparan para la muerte."
+  ]
+ ],
+ "solucion": [
+  "EMBRIAGUEZ",
+  "NARETLA#NO",
+  "VOICE#ND#T",
+  "IRNI#AZOTE",
+  "DICTADURA#",
+  "I#AAR#ABBA",
+  "OG#LET#OUR",
+  "SOPETRAN#M",
+  "ODISEAS#YA",
+  "SON#SEASON"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  ".......B..",
+  "LF........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 3
+}

@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-11-10",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  ".....#....",
+  "..#.......",
+  "...#......",
+  ".#....#...",
+  ".....#....",
+  ".........#",
+  "...#......",
+  ".......#.."
+ ],
+ "horizontales": [
+  [
+   "Saques un partido adelante."
+  ],
+  [
+   "Emoticones reales. <<Agente»",
+   "en sufijo."
+  ],
+  [
+   "Cerebro en inglés.",
+   "Simulación de aviones, al revés."
+  ],
+  [
+   "Inés García.",
+   "Para la novelista inglesa George Eliot (1819-1880) es el mejor amigo: no pregunta, no critica."
+  ],
+  [
+   "Informe fluido.",
+   "Estados de excepciones."
+  ],
+  [
+   "Pronombre con ranchera.",
+   "Un café."
+  ],
+  [
+   "Ciego.",
+   "Plaza de un hospital, al revés."
+  ],
+  [
+   "El filósofo, poeta y dramaturgo alemán Friedrich Schiller, quien nació un día como hoy de 1759, decía que ella es como un seguro, cuanto más viejo eres más cuesta."
+  ],
+  [
+   "Ausente de cabeza.",
+   "Primates de Madagascar, en donde son endémicos."
+  ],
+  [
+   "Patina en la curva.",
+   "Juega en Santa Fe."
+  ]
+ ],
+ "verticales": [
+  [
+   "La oscuridad que le permite a cada quien ver lo suyo en la literatura, decía el escritor pakistaní Mohsin Hamid (1971- 3000)."
+  ],
+  [
+   "Tratamiento que a todo el mundo sienta.",
+   "Ducha al revés."
+  ],
+  [
+   "Mamá de Zeus.",
+   "Sacar en la man a."
+  ],
+  [
+   "Neuralgia en el hombro, al revés.",
+   "Mentira en inglés."
+  ],
+  [
+   " Empaque de papeles."
+  ],
+  [
+   "Einstenio.",
+   "Señora.",
+   "Código en el ICFES, uf."
+  ],
+  [
+   "Ganso.",
+   "Princesa etíope, esclava en Egipto, amor de Radamés."
+  ],
+  [
+   "Hambruna que en los años 30 mató a más de 2 millones de ucranianos por la política agraria de Stalin que un día como hoy del 2003, por fín, fue condenada por la ONU."
+  ],
+  [
+   "Delirio de amor."
+  ],
+  [
+   "Equiparadas de cabeza.",
+   "ICE de Hitler."
+  ]
+ ],
+ "solucion": [
+  "APROVECHES",
+  "MUECAS#ORA",
+  "BRAIN#OLOD",
+  "IG#MASCOTA",
+  "GAS#GRADOS",
+  "U#ELLA#OMA",
+  "EBRIO#AMAC",
+  "DIVERSION#",
+  "ADI#INDRIS",
+  "DERRAPA#AS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

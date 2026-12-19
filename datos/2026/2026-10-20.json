@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-10-20",
+ "cuadricula": [
+  "..........",
+  ".....#....",
+  "......#...",
+  "...#.....#",
+  "..#.......",
+  "..........",
+  ".#....#...",
+  "....#...#.",
+  ".......#..",
+  ".#........"
+ ],
+ "horizontales": [
+  [
+   "Cálculo integral aplicado a la probabilidad."
+  ],
+  [
+   "Costeño preparado.",
+   "Hijo de Judá inventor del solitario."
+  ],
+  [
+   "El amor sin él, es como el huevo sin sal, decía el director de cine español y mexicano Luis Buñuel (1900-1983).",
+   "Banda."
+  ],
+  [
+   "Nombre que es sufijo de gentilicios.",
+   "Palo negro."
+  ],
+  [
+   "Asiste.",
+   "La que permite tener los pantalones bien puestos."
+  ],
+  [
+   "Según el poeta Guillermo Valencia Castillo, quien nació un día como hoy de 1873, es morosa la del fugaz momento palpitante del instante del crepúsculo en que las cosas brillan más."
+  ],
+  [
+   "Letra griega al revés.",
+   "Tirador."
+  ],
+  [
+   "Incapaz.",
+   "Ayudad a los damnificados."
+  ],
+  [
+   "Vi,vas, precavidas, fraudulentas como los peces en el agua.",
+   "Astato."
+  ],
+  [
+   "Planta que abre sus flores de noche."
+  ]
+ ],
+ "verticales": [
+  [
+   "Demostración de admiración, o espanto, para sentir y padecer."
+  ],
+  [
+   "Parecen.",
+   "Cuna de Abraham."
+  ],
+  [
+   "Una madera fina.",
+   "Caída de un muro."
+  ],
+  [
+   "Veneno de cabeza.",
+   "Canasta de costeñas."
+  ],
+  [
+   "Para el poeta francés Arthur Rimbaud, quien nació un día como hoy de 1854, es lo que absolutamente siempre se debe ser.",
+   "Hierro de Náder."
+  ],
+  [
+   "Enfermedad crónica causada por las reservas naturales de energía."
+  ],
+  [
+   "Hacia en inglés.",
+   "Sufijo de gentilicios, al revés.",
+   "Mismamente."
+  ],
+  [
+   "Trivialidad."
+  ],
+  [
+   "Cuellos de tela vueltos sobre el vestido.",
+   "Plata."
+  ],
+  [
+   "Argentino que no llegó.",
+   "Cuadro para no colgar."
+  ]
+ ],
+ "solucion": [
+  "ESTIMATIVO",
+  "SUERO#ONAN",
+  "PECADO#ALA",
+  "ANA#EBANO#",
+  "VA#PRETINA",
+  "INTENSIDAD",
+  "E#ATOI#ASA",
+  "NULA#DAD#P",
+  "TRUCHAS#AT",
+  "O#DONDIEGO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

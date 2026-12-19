@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-08-24",
+ "cuadricula": [
+  "..........",
+  ".......#..",
+  "..#.......",
+  ".....#....",
+  "......#...",
+  ".........#",
+  "....#...#.",
+  ".#........",
+  "..#...#...",
+  ".......#.."
+ ],
+ "horizontales": [
+  [
+   "Para el historiador italiano Cesare Cantú (1804-1895) sólo ensar en hacerlo ya es."
+  ],
+  [
+   "Obteniendo en inglés.",
+   "Bario. ?"
+  ],
+  [
+   "Saúl Páez.",
+   "Corrompidos, desvergonzados."
+  ],
+  [
+   "El mamífero nativo más grande de Suramérica.",
+   "Jacarandosa."
+  ],
+  [
+   "Médico y político boyacense que fue el primer Santos presidente de Colombia.",
+   "Perro."
+  ],
+  [
+   "Según el escritor argentino, llamado \"el próximo Nobel\", Jorge Luis Borges, quien nació un día como hoy de 1899, ellos llegan un poco antes que todos al anonimato."
+  ],
+  [
+   "Asiento de cabeza.",
+   "Es un ente para el control ambiental."
+  ],
+  [
+   "Durmiendo en inglés."
+  ],
+  [
+   "Tantalio.",
+   "Nueva de Cafam, Colsubsidio, Compensar, Hacienda, etc.",
+   "Río suizo."
+  ],
+  [
+   "Ventaja.",
+   "Partido conservador."
+  ]
+ ],
+ "verticales": [
+  [
+   "El sacerdote, escritor y filósofo español Baltasar Gracián (1601-1658) aconsejaba hablar como en él, que a menos palabras, menos pleitos."
+  ],
+  [
+   "Mozos y ávidos.",
+   "Actinio."
+  ],
+  [
+   "Argón.",
+   "Desmoches."
+  ],
+  [
+   "Para el líder palestino Yasir Arafat, quien nació un día como hoy de 1929, así son los amigos de desatar cruentas guerras religiosas."
+  ],
+  [
+   "Determinado que a veces es indeterminado.",
+   "«Sobre» en prefijo."
+  ],
+  [
+   "Posada en inglés.",
+   "Ataque."
+  ],
+  [
+   "Tipo que desaparece al contrario.",
+   "Ritmo urbano."
+  ],
+  [
+   "Miseria, uf."
+  ],
+  [
+   "Listas de pendientes.",
+   "Barco de Vela."
+  ],
+  [
+   "Allanan.",
+   "Antagonista de cuento."
+  ]
+ ],
+ "solucion": [
+  "TRAICIONAR",
+  "EARNING#BA",
+  "SP#VENALES",
+  "TAPIR#MAJA",
+  "ACOSTA#CAN",
+  "MEDIOCRES#",
+  "ESAB#CAR#O",
+  "N#SLEEPING",
+  "TA#EPS#AAR",
+  "OCASION#OO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

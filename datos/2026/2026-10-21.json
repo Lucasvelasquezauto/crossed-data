@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-10-21",
+ "cuadricula": [
+  "..........",
+  ".....#....",
+  "..........",
+  "..#......#",
+  ".#....#...",
+  ".....#....",
+  ".......#..",
+  "...#......",
+  ".....#....",
+  "..#......."
+ ],
+ "horizontales": [
+  [
+   "Límite entre lo que agobia y lo que apesadumbra."
+  ],
+  [
+   "Santa de Constantinopla con municipio paisa.",
+   "Patio en inglés."
+  ],
+  [
+   "Ejercicio de carreras."
+  ],
+  [
+   "Inés Mora.",
+   "Casa y corral."
+  ],
+  [
+   "Fue Tailandia y ahora es un movimiento indígena, al revés.",
+   "E en inglés."
+  ],
+  [
+   "Dueño de la casa.",
+   "Película que da nombre a la película con la extracción de diplomáticos gringos de Irán."
+  ],
+  [
+   "Según el militar, periodista, poeta y político argentino, autor del Martín Fierro, José Hernández quien murió un día como hoy de 1886, ella es como el hierro: se ha de machacar caliente.",
+   "oicetuL."
+  ],
+  [
+   "Alfombra en inglés y revés.",
+   "El falso positivo condenado."
+  ],
+  [
+   "Extraña en emoticones.",
+   "Barcos de Vela."
+  ],
+  [
+   "San en inglés.",
+   "Encontrado de vainas."
+  ]
+ ],
+ "verticales": [
+  [
+   "Los duros de las manifestaciones sociales."
+  ],
+  [
+   "Fox terrier que empina el codo con whisky, al revés.",
+   "Jugadita de cabeza."
+  ],
+  [
+   "Céntimo de yuan.",
+   "Susto en inglés."
+  ],
+  [
+   "Formas.",
+   "iNo!."
+  ],
+  [
+   "Según el escritor, poeta y político francés Alphonse de Lamartine, quien nació un día como hoy de 1790, ella nos da, casi siempre, lo que nunca se nos hubiere ocurrido pedir."
+  ],
+  [
+   "Estera en inglés y revés.",
+   "Sentí."
+  ],
+  [
+   "Miró, examinó en in lés.",
+   "Menuda de cabeza."
+  ],
+  [
+   "Transmitir.",
+   "Unidad de presión."
+  ],
+  [
+   " Figuras con un lado invertido."
+  ],
+  [
+   "Sufijo de sustantivos colectivos derivados de nombres de plantas.",
+   "Simulado."
+  ]
+ ],
+ "solucion": [
+  "SUFICIENTE",
+  "ELENA#YARD",
+  "MINISTERIO",
+  "IM#CUADRA#",
+  "O#SIAM#AND",
+  "LOCAL#ARGO",
+  "OCASION#UL",
+  "GUR#DIABLO",
+  "OREJA#NAOS",
+  "ST#ADVERSO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

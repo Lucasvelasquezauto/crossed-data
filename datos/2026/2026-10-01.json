@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-10-01",
+ "cuadricula": [
+  "..........",
+  ".......#..",
+  "...#......",
+  ".#......#.",
+  "......#...",
+  ".........#",
+  "..#..#....",
+  "......#...",
+  ".#........",
+  ".....#...."
+ ],
+ "horizontales": [
+  [
+   "Problemática y febril."
+  ],
+  [
+   "Hermana mandamás.",
+   "Es y en francés."
+  ],
+  [
+   "Pájaro fabuloso de Las mil y una noche.",
+   "Defensa bogotano que fue campeón con Olimpia del Paraguay y el Nacional de Medellín."
+  ],
+  [
+   "Fórmula de una función periódica."
+  ],
+  [
+   "Congeniar.",
+   "Ente de la Fiscalía para investigar o no."
+  ],
+  [
+   "Para el escritor inglés William Beckford, quien nació un día como hoy de 1760, la obtendrá el temerario que desea saber lo que dpbiera ignorar y acometer lo que excede a sus facultades."
+  ],
+  [
+   "Oscar Toro.",
+   "Letra griega.",
+   "iDesagrado, admiración o sorpresa!."
+  ],
+  [
+   "Verificación.",
+   "Dios romano del hogar."
+  ],
+  [
+   "Inquieto."
+  ],
+  [
+   "Morales y cabales.",
+   "Montañero para el guaro."
+  ]
+ ],
+ "verticales": [
+  [
+   "Braceros."
+  ],
+  [
+   "Mono cleptómano de Aladdin.",
+   "Constriña."
+  ],
+  [
+   "Cierres.",
+   "Comida típica."
+  ],
+  [
+   "«Tendencia» en prefijo.",
+   "Olvidadiza."
+  ],
+  [
+   "Para el dramaturgo francés Pierre Corneille, quien murió un día como hoy de 1684, siempre son pródigos en juramentos."
+  ],
+  [
+   "Esclava con telenovela brasilera de los años 70s.",
+   "O en inglés."
+  ],
+  [
+   "Siega.",
+   "Cerio.",
+   "Tantalio."
+  ],
+  [
+   "Nombre popular de Cerro Porteño, el club paraguayo que fue fundado un día como hoy de 1912."
+  ],
+  [
+   "Ente.",
+   "Correa, cinta, etc., que se cruza desde el hombro hasta la cintura o se sujeta al cinturón ara cargar armas, herramientas o instrumentos musicales."
+  ],
+  [
+   "710].- Veterana consola de videojuegos.",
+   "Impulso sexual."
+  ]
+ ],
+ "solucion": [
+  "CALAMITOSA",
+  "ABADESA#ET",
+  "RUC#NAJERA",
+  "G#RITUAL#R",
+  "AVENIR#CTI",
+  "DESGRACIA#",
+  "OT#RO#ECHE",
+  "REPASO#LAR",
+  "E#ATORTOLO",
+  "SANAS#ANIS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

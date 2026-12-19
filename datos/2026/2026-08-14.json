@@ -1,0 +1,119 @@
+{
+ "fecha": "2026-08-14",
+ "cuadricula": [
+  "..........",
+  ".....#....",
+  "..#.......",
+  ".......#..",
+  ".....#....",
+  ".#......#.",
+  "....#.....",
+  "......#...",
+  "..#.......",
+  ".........."
+ ],
+ "horizontales": [
+  [
+   "Personas que desean el bien ajeno."
+  ],
+  [
+   "Servicio de parqueo.",
+   "Guardián de los vientos."
+  ],
+  [
+   "Nota al contrario.",
+   "Vanidades y jactancias."
+  ],
+  [
+   "Club italiano en el que jugó el crack Freddy Rincón, quien nació un día como hoy de 1966 y jugó en los mejores equipos del mundo: Santa Fe, América, Real Madrid, Palmeiras, Santos, Cruzeiro y Corinthians.",
+   "José Pardo."
+  ],
+  [
+   "Bus eléctrico alimentado por una catenaria de dos cables.",
+   "Tire en el agua."
+  ],
+  [
+   "Susurro."
+  ],
+  [
+   "Entender al revés.",
+   "Pasmar al contrario."
+  ],
+  [
+   "Jefe de la marina española que vino con Pablo Morillo.",
+   "Ninfa que oímos."
+  ],
+  [
+   "Letra griega.",
+   "Se dice del mamífero marino con cuerpo pisciforme, aleta caudal horizontal, extremidades torácicas en forma de aletas, etc., al revés."
+  ],
+  [
+   "Inspirada."
+  ]
+ ],
+ "verticales": [
+  [
+   "Bohemia."
+  ],
+  [
+   "Fregar.",
+   "Hijo de Caín."
+  ],
+  [
+   "Talio.",
+   "Huerto con árboles frutales, especialmente manzanos."
+  ],
+  [
+   "Para el poeta e influyente dramaturgo alemán, Bertolt Brecht, quien murió un día como hoy de 1956, se produce en un callejón sin salida."
+  ],
+  [
+   "Trastos de la lista.",
+   "Flor de Francia."
+  ],
+  [
+   "Estados sueltos.",
+   "En la mitología griega, es la una de las tres Horas, hija de Zeus y Temis, diosa y personificación de la «paz»."
+  ],
+  [
+   "Cuerda de flores.",
+   "Elsa Jara."
+  ],
+  [
+   "Dos egipcio con cabeza de Ibis.",
+   "Disculpa."
+  ],
+  [
+   "Contengo.",
+   "Reza de cabeza."
+  ],
+  [
+   "Extraña."
+  ]
+ ],
+ "solucion": [
+  "ALTRUISTAS",
+  "VALET#EOLO",
+  "EV#VIENTOS",
+  "NAPOLES#JP",
+  "TROLE#ATOE",
+  "U#MUSITO#C",
+  "REAC#RALEH",
+  "ENRILE#ECO",
+  "RO#OINERIS",
+  "ACONSEJADA"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

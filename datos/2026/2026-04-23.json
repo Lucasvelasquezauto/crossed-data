@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-04-23",
+ "cuadricula": [
+  "..........",
+  "....#.....",
+  "..#.......",
+  "...#...#..",
+  "........#.",
+  "..........",
+  ".#..#.....",
+  ".....#..#.",
+  "..#.......",
+  "......#..."
+ ],
+ "horizontales": [
+  [
+   "A su casita sola con sus puertitas de par en par una paloma triste, que juran no es más que su alma que todavía la espera, muy de mañana le va a cantar."
+  ],
+  [
+   "Demás en inglés.",
+   "Estragos en inglés."
+  ],
+  [
+   "Abuso de confianza.",
+   "Excitado."
+  ],
+  [
+   "Impuesto por vestirse bien y desvestirse también.",
+   "Hoyo en uno al revés.",
+   "Río ruso."
+  ],
+  [
+   "Oposición (iglup!)."
+  ],
+  [
+   "Ella es hija de la soberbia, decía el escritor español Miguel de Cervantes Saavedra, quien fue enterrado un día como hoy de 1616."
+  ],
+  [
+   "Astato.",
+   "Revista para ver en el cielo."
+  ],
+  [
+   "De color azul.",
+   "iNo!."
+  ],
+  [
+   "Osama Estupiñán.",
+   "Piel canela."
+  ],
+  [
+   "Umberto Eco decía que es una maquina para generar interpretaciones.",
+   "ONU para la Salud."
+  ]
+ ],
+ "verticales": [
+  [
+   "Proposición que con claridad expone los caracteres genéricos y diferenciales de lo material o inmaterial, que aquí usamos para todo lo contrario."
+  ],
+  [
+   "Distingan.",
+   "«Nuevo»» en prefijo."
+  ],
+  [
+   "Su Santidad.",
+   "Dizque es marihuana con flor morada, al revés."
+  ],
+  [
+   "Ente gringo para ponerle cascaritas a la JEP.",
+   "Luis, delantero argentino de Inglaterra 66."
+  ],
+  [
+   "Madrileña.",
+   "Una flor para mascar al contrario."
+  ],
+  [
+   "Tratamiento casero para el corazón.",
+   "Dios del dorado."
+  ],
+  [
+   "Nombre de Bello cuando allí nació, un día como hoy de 1855, don Marco Fidel Suárez."
+  ],
+  [
+   "Sufijo de parte.",
+   "Aproximo en barco."
+  ],
+  [
+   "Ave, extinta, incapaz de volar.",
+   "Uribe Esguerra.",
+   "Helena Mora."
+  ],
+  [
+   "Ordenadas."
+  ]
+ ],
+ "solucion": [
+  "DESDICHADA",
+  "ELSE#HAVOC",
+  "FE#AGITADO",
+  "IVA#ANO#OM",
+  "NEGATIVA#O",
+  "INGRATITUD",
+  "C#AT#AEREA",
+  "INDIA#JA#D",
+  "OE#MOROCHA",
+  "NOVELA#OMS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

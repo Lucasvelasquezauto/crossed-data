@@ -1,955 +1,1335 @@
 {
- "version": 1,
+ "version": 2,
  "crucigramas": [
   {
    "fecha": "2026-01-14",
    "imagen": "crucigramas/2026/2026-01-14.png",
-   "respuestas": "respuestas/2026/2026-01-14.json"
+   "respuestas": "respuestas/2026/2026-01-14.json",
+   "datos": "datos/2026/2026-01-14.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-01-15",
    "imagen": "crucigramas/2026/2026-01-15.png",
-   "respuestas": "respuestas/2026/2026-01-15.json"
+   "respuestas": "respuestas/2026/2026-01-15.json",
+   "datos": "datos/2026/2026-01-15.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-01-16",
    "imagen": "crucigramas/2026/2026-01-16.png",
-   "respuestas": "respuestas/2026/2026-01-16.json"
+   "respuestas": "respuestas/2026/2026-01-16.json",
+   "datos": "datos/2026/2026-01-16.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-01-19",
    "imagen": "crucigramas/2026/2026-01-19.png",
-   "respuestas": "respuestas/2026/2026-01-19.json"
+   "respuestas": "respuestas/2026/2026-01-19.json",
+   "datos": "datos/2026/2026-01-19.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-01-20",
    "imagen": "crucigramas/2026/2026-01-20.png",
-   "respuestas": "respuestas/2026/2026-01-20.json"
+   "respuestas": "respuestas/2026/2026-01-20.json",
+   "datos": "datos/2026/2026-01-20.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-01-21",
    "imagen": "crucigramas/2026/2026-01-21.png",
-   "respuestas": "respuestas/2026/2026-01-21.json"
+   "respuestas": "respuestas/2026/2026-01-21.json",
+   "datos": "datos/2026/2026-01-21.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-01-22",
    "imagen": "crucigramas/2026/2026-01-22.png",
-   "respuestas": "respuestas/2026/2026-01-22.json"
+   "respuestas": "respuestas/2026/2026-01-22.json",
+   "datos": "datos/2026/2026-01-22.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-01-23",
    "imagen": "crucigramas/2026/2026-01-23.png",
-   "respuestas": "respuestas/2026/2026-01-23.json"
+   "respuestas": "respuestas/2026/2026-01-23.json",
+   "datos": "datos/2026/2026-01-23.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-01-26",
    "imagen": "crucigramas/2026/2026-01-26.png",
-   "respuestas": "respuestas/2026/2026-01-26.json"
+   "respuestas": "respuestas/2026/2026-01-26.json",
+   "datos": "datos/2026/2026-01-26.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-01-27",
    "imagen": "crucigramas/2026/2026-01-27.png",
-   "respuestas": "respuestas/2026/2026-01-27.json"
+   "respuestas": "respuestas/2026/2026-01-27.json",
+   "datos": "datos/2026/2026-01-27.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-01-28",
    "imagen": "crucigramas/2026/2026-01-28.png",
-   "respuestas": "respuestas/2026/2026-01-28.json"
+   "respuestas": "respuestas/2026/2026-01-28.json",
+   "datos": "datos/2026/2026-01-28.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-01-29",
    "imagen": "crucigramas/2026/2026-01-29.png",
-   "respuestas": "respuestas/2026/2026-01-29.json"
+   "respuestas": "respuestas/2026/2026-01-29.json",
+   "datos": "datos/2026/2026-01-29.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-01-30",
    "imagen": "crucigramas/2026/2026-01-30.png",
-   "respuestas": "respuestas/2026/2026-01-30.json"
+   "respuestas": "respuestas/2026/2026-01-30.json",
+   "datos": "datos/2026/2026-01-30.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-02",
    "imagen": "crucigramas/2026/2026-02-02.png",
-   "respuestas": "respuestas/2026/2026-02-02.json"
+   "respuestas": "respuestas/2026/2026-02-02.json",
+   "datos": "datos/2026/2026-02-02.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-03",
    "imagen": "crucigramas/2026/2026-02-03.png",
-   "respuestas": "respuestas/2026/2026-02-03.json"
+   "respuestas": "respuestas/2026/2026-02-03.json",
+   "datos": "datos/2026/2026-02-03.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-04",
    "imagen": "crucigramas/2026/2026-02-04.png",
-   "respuestas": "respuestas/2026/2026-02-04.json"
+   "respuestas": "respuestas/2026/2026-02-04.json",
+   "datos": "datos/2026/2026-02-04.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-05",
    "imagen": "crucigramas/2026/2026-02-05.png",
-   "respuestas": "respuestas/2026/2026-02-05.json"
+   "respuestas": "respuestas/2026/2026-02-05.json",
+   "datos": "datos/2026/2026-02-05.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-06",
    "imagen": "crucigramas/2026/2026-02-06.png",
-   "respuestas": "respuestas/2026/2026-02-06.json"
+   "respuestas": "respuestas/2026/2026-02-06.json",
+   "datos": "datos/2026/2026-02-06.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-09",
    "imagen": "crucigramas/2026/2026-02-09.png",
-   "respuestas": "respuestas/2026/2026-02-09.json"
+   "respuestas": "respuestas/2026/2026-02-09.json",
+   "datos": "datos/2026/2026-02-09.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-10",
    "imagen": "crucigramas/2026/2026-02-10.png",
-   "respuestas": "respuestas/2026/2026-02-10.json"
+   "respuestas": "respuestas/2026/2026-02-10.json",
+   "datos": "datos/2026/2026-02-10.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-11",
    "imagen": "crucigramas/2026/2026-02-11.png",
-   "respuestas": "respuestas/2026/2026-02-11.json"
+   "respuestas": "respuestas/2026/2026-02-11.json",
+   "datos": "datos/2026/2026-02-11.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-12",
    "imagen": "crucigramas/2026/2026-02-12.png",
-   "respuestas": "respuestas/2026/2026-02-12.json"
+   "respuestas": "respuestas/2026/2026-02-12.json",
+   "datos": "datos/2026/2026-02-12.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-13",
    "imagen": "crucigramas/2026/2026-02-13.png",
-   "respuestas": "respuestas/2026/2026-02-13.json"
+   "respuestas": "respuestas/2026/2026-02-13.json",
+   "datos": "datos/2026/2026-02-13.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-16",
    "imagen": "crucigramas/2026/2026-02-16.png",
-   "respuestas": "respuestas/2026/2026-02-16.json"
+   "respuestas": "respuestas/2026/2026-02-16.json",
+   "datos": "datos/2026/2026-02-16.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-17",
    "imagen": "crucigramas/2026/2026-02-17.png",
-   "respuestas": "respuestas/2026/2026-02-17.json"
+   "respuestas": "respuestas/2026/2026-02-17.json",
+   "datos": "datos/2026/2026-02-17.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-18",
    "imagen": "crucigramas/2026/2026-02-18.png",
-   "respuestas": "respuestas/2026/2026-02-18.json"
+   "respuestas": "respuestas/2026/2026-02-18.json",
+   "datos": "datos/2026/2026-02-18.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-19",
    "imagen": "crucigramas/2026/2026-02-19.png",
-   "respuestas": "respuestas/2026/2026-02-19.json"
+   "respuestas": "respuestas/2026/2026-02-19.json",
+   "datos": "datos/2026/2026-02-19.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-20",
    "imagen": "crucigramas/2026/2026-02-20.png",
-   "respuestas": "respuestas/2026/2026-02-20.json"
+   "respuestas": "respuestas/2026/2026-02-20.json",
+   "datos": "datos/2026/2026-02-20.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-23",
    "imagen": "crucigramas/2026/2026-02-23.png",
-   "respuestas": "respuestas/2026/2026-02-23.json"
+   "respuestas": "respuestas/2026/2026-02-23.json",
+   "datos": "datos/2026/2026-02-23.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-24",
    "imagen": "crucigramas/2026/2026-02-24.png",
-   "respuestas": "respuestas/2026/2026-02-24.json"
+   "respuestas": "respuestas/2026/2026-02-24.json",
+   "datos": "datos/2026/2026-02-24.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-25",
    "imagen": "crucigramas/2026/2026-02-25.png",
-   "respuestas": "respuestas/2026/2026-02-25.json"
+   "respuestas": "respuestas/2026/2026-02-25.json",
+   "datos": "datos/2026/2026-02-25.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-26",
    "imagen": "crucigramas/2026/2026-02-26.png",
-   "respuestas": "respuestas/2026/2026-02-26.json"
+   "respuestas": "respuestas/2026/2026-02-26.json",
+   "datos": "datos/2026/2026-02-26.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-02-27",
    "imagen": "crucigramas/2026/2026-02-27.png",
-   "respuestas": "respuestas/2026/2026-02-27.json"
+   "respuestas": "respuestas/2026/2026-02-27.json",
+   "datos": "datos/2026/2026-02-27.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-03-03",
    "imagen": "crucigramas/2026/2026-03-03.png",
-   "respuestas": "respuestas/2026/2026-03-03.json"
+   "respuestas": "respuestas/2026/2026-03-03.json",
+   "datos": "datos/2026/2026-03-03.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-04",
    "imagen": "crucigramas/2026/2026-03-04.png",
-   "respuestas": "respuestas/2026/2026-03-04.json"
+   "respuestas": "respuestas/2026/2026-03-04.json",
+   "datos": "datos/2026/2026-03-04.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-05",
    "imagen": "crucigramas/2026/2026-03-05.png",
-   "respuestas": "respuestas/2026/2026-03-05.json"
+   "respuestas": "respuestas/2026/2026-03-05.json",
+   "datos": "datos/2026/2026-03-05.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-06",
    "imagen": "crucigramas/2026/2026-03-06.png",
-   "respuestas": "respuestas/2026/2026-03-06.json"
+   "respuestas": "respuestas/2026/2026-03-06.json",
+   "datos": "datos/2026/2026-03-06.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-09",
    "imagen": "crucigramas/2026/2026-03-09.png",
-   "respuestas": "respuestas/2026/2026-03-09.json"
+   "respuestas": "respuestas/2026/2026-03-09.json",
+   "datos": "datos/2026/2026-03-09.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-10",
    "imagen": "crucigramas/2026/2026-03-10.png",
-   "respuestas": "respuestas/2026/2026-03-10.json"
+   "respuestas": "respuestas/2026/2026-03-10.json",
+   "datos": "datos/2026/2026-03-10.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-11",
    "imagen": "crucigramas/2026/2026-03-11.png",
-   "respuestas": "respuestas/2026/2026-03-11.json"
+   "respuestas": "respuestas/2026/2026-03-11.json",
+   "datos": "datos/2026/2026-03-11.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-12",
    "imagen": "crucigramas/2026/2026-03-12.png",
-   "respuestas": "respuestas/2026/2026-03-12.json"
+   "respuestas": "respuestas/2026/2026-03-12.json",
+   "datos": "datos/2026/2026-03-12.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-13",
    "imagen": "crucigramas/2026/2026-03-13.png",
-   "respuestas": "respuestas/2026/2026-03-13.json"
+   "respuestas": "respuestas/2026/2026-03-13.json",
+   "datos": "datos/2026/2026-03-13.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-16",
    "imagen": "crucigramas/2026/2026-03-16.png",
-   "respuestas": "respuestas/2026/2026-03-16.json"
+   "respuestas": "respuestas/2026/2026-03-16.json",
+   "datos": "datos/2026/2026-03-16.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-17",
    "imagen": "crucigramas/2026/2026-03-17.png",
-   "respuestas": "respuestas/2026/2026-03-17.json"
+   "respuestas": "respuestas/2026/2026-03-17.json",
+   "datos": "datos/2026/2026-03-17.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-18",
    "imagen": "crucigramas/2026/2026-03-18.png",
-   "respuestas": "respuestas/2026/2026-03-18.json"
+   "respuestas": "respuestas/2026/2026-03-18.json",
+   "datos": "datos/2026/2026-03-18.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-19",
    "imagen": "crucigramas/2026/2026-03-19.png",
-   "respuestas": "respuestas/2026/2026-03-19.json"
+   "respuestas": "respuestas/2026/2026-03-19.json",
+   "datos": "datos/2026/2026-03-19.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-20",
    "imagen": "crucigramas/2026/2026-03-20.png",
-   "respuestas": "respuestas/2026/2026-03-20.json"
+   "respuestas": "respuestas/2026/2026-03-20.json",
+   "datos": "datos/2026/2026-03-20.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-24",
    "imagen": "crucigramas/2026/2026-03-24.png",
-   "respuestas": "respuestas/2026/2026-03-24.json"
+   "respuestas": "respuestas/2026/2026-03-24.json",
+   "datos": "datos/2026/2026-03-24.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-25",
    "imagen": "crucigramas/2026/2026-03-25.png",
-   "respuestas": "respuestas/2026/2026-03-25.json"
+   "respuestas": "respuestas/2026/2026-03-25.json",
+   "datos": "datos/2026/2026-03-25.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-26",
    "imagen": "crucigramas/2026/2026-03-26.png",
-   "respuestas": "respuestas/2026/2026-03-26.json"
+   "respuestas": "respuestas/2026/2026-03-26.json",
+   "datos": "datos/2026/2026-03-26.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-03-27",
    "imagen": "crucigramas/2026/2026-03-27.png",
-   "respuestas": "respuestas/2026/2026-03-27.json"
+   "respuestas": "respuestas/2026/2026-03-27.json",
+   "datos": "datos/2026/2026-03-27.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-04-06",
    "imagen": "crucigramas/2026/2026-04-06.png",
-   "respuestas": "respuestas/2026/2026-04-06.json"
+   "respuestas": "respuestas/2026/2026-04-06.json",
+   "datos": "datos/2026/2026-04-06.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-07",
    "imagen": "crucigramas/2026/2026-04-07.png",
-   "respuestas": "respuestas/2026/2026-04-07.json"
+   "respuestas": "respuestas/2026/2026-04-07.json",
+   "datos": "datos/2026/2026-04-07.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-08",
    "imagen": "crucigramas/2026/2026-04-08.png",
-   "respuestas": "respuestas/2026/2026-04-08.json"
+   "respuestas": "respuestas/2026/2026-04-08.json",
+   "datos": "datos/2026/2026-04-08.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-09",
    "imagen": "crucigramas/2026/2026-04-09.png",
-   "respuestas": "respuestas/2026/2026-04-09.json"
+   "respuestas": "respuestas/2026/2026-04-09.json",
+   "datos": "datos/2026/2026-04-09.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-10",
    "imagen": "crucigramas/2026/2026-04-10.png",
-   "respuestas": "respuestas/2026/2026-04-10.json"
+   "respuestas": "respuestas/2026/2026-04-10.json",
+   "datos": "datos/2026/2026-04-10.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-13",
    "imagen": "crucigramas/2026/2026-04-13.png",
-   "respuestas": "respuestas/2026/2026-04-13.json"
+   "respuestas": "respuestas/2026/2026-04-13.json",
+   "datos": "datos/2026/2026-04-13.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-04-15",
    "imagen": "crucigramas/2026/2026-04-15.png",
-   "respuestas": "respuestas/2026/2026-04-15.json"
+   "respuestas": "respuestas/2026/2026-04-15.json",
+   "datos": "datos/2026/2026-04-15.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-16",
    "imagen": "crucigramas/2026/2026-04-16.png",
-   "respuestas": "respuestas/2026/2026-04-16.json"
+   "respuestas": "respuestas/2026/2026-04-16.json",
+   "datos": "datos/2026/2026-04-16.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-04-17",
    "imagen": "crucigramas/2026/2026-04-17.png",
-   "respuestas": "respuestas/2026/2026-04-17.json"
+   "respuestas": "respuestas/2026/2026-04-17.json",
+   "datos": "datos/2026/2026-04-17.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-20",
    "imagen": "crucigramas/2026/2026-04-20.png",
-   "respuestas": "respuestas/2026/2026-04-20.json"
+   "respuestas": "respuestas/2026/2026-04-20.json",
+   "datos": "datos/2026/2026-04-20.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-21",
    "imagen": "crucigramas/2026/2026-04-21.png",
-   "respuestas": "respuestas/2026/2026-04-21.json"
+   "respuestas": "respuestas/2026/2026-04-21.json",
+   "datos": "datos/2026/2026-04-21.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-22",
    "imagen": "crucigramas/2026/2026-04-22.png",
-   "respuestas": "respuestas/2026/2026-04-22.json"
+   "respuestas": "respuestas/2026/2026-04-22.json",
+   "datos": "datos/2026/2026-04-22.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-23",
    "imagen": "crucigramas/2026/2026-04-23.png",
-   "respuestas": "respuestas/2026/2026-04-23.json"
+   "respuestas": "respuestas/2026/2026-04-23.json",
+   "datos": "datos/2026/2026-04-23.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-24",
    "imagen": "crucigramas/2026/2026-04-24.png",
-   "respuestas": "respuestas/2026/2026-04-24.json"
+   "respuestas": "respuestas/2026/2026-04-24.json",
+   "datos": "datos/2026/2026-04-24.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-27",
    "imagen": "crucigramas/2026/2026-04-27.png",
-   "respuestas": "respuestas/2026/2026-04-27.json"
+   "respuestas": "respuestas/2026/2026-04-27.json",
+   "datos": "datos/2026/2026-04-27.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-28",
    "imagen": "crucigramas/2026/2026-04-28.png",
-   "respuestas": "respuestas/2026/2026-04-28.json"
+   "respuestas": "respuestas/2026/2026-04-28.json",
+   "datos": "datos/2026/2026-04-28.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-29",
    "imagen": "crucigramas/2026/2026-04-29.png",
-   "respuestas": "respuestas/2026/2026-04-29.json"
+   "respuestas": "respuestas/2026/2026-04-29.json",
+   "datos": "datos/2026/2026-04-29.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-04-30",
    "imagen": "crucigramas/2026/2026-04-30.png",
-   "respuestas": "respuestas/2026/2026-04-30.json"
+   "respuestas": "respuestas/2026/2026-04-30.json",
+   "datos": "datos/2026/2026-04-30.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-04",
    "imagen": "crucigramas/2026/2026-05-04.png",
-   "respuestas": "respuestas/2026/2026-05-04.json"
+   "respuestas": "respuestas/2026/2026-05-04.json",
+   "datos": "datos/2026/2026-05-04.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-05",
    "imagen": "crucigramas/2026/2026-05-05.png",
-   "respuestas": "respuestas/2026/2026-05-05.json"
+   "respuestas": "respuestas/2026/2026-05-05.json",
+   "datos": "datos/2026/2026-05-05.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-06",
    "imagen": "crucigramas/2026/2026-05-06.png",
-   "respuestas": "respuestas/2026/2026-05-06.json"
+   "respuestas": "respuestas/2026/2026-05-06.json",
+   "datos": "datos/2026/2026-05-06.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-07",
    "imagen": "crucigramas/2026/2026-05-07.png",
-   "respuestas": "respuestas/2026/2026-05-07.json"
+   "respuestas": "respuestas/2026/2026-05-07.json",
+   "datos": "datos/2026/2026-05-07.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-08",
    "imagen": "crucigramas/2026/2026-05-08.png",
-   "respuestas": "respuestas/2026/2026-05-08.json"
+   "respuestas": "respuestas/2026/2026-05-08.json",
+   "datos": "datos/2026/2026-05-08.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-11",
    "imagen": "crucigramas/2026/2026-05-11.png",
-   "respuestas": "respuestas/2026/2026-05-11.json"
+   "respuestas": "respuestas/2026/2026-05-11.json",
+   "datos": "datos/2026/2026-05-11.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-12",
    "imagen": "crucigramas/2026/2026-05-12.png",
-   "respuestas": "respuestas/2026/2026-05-12.json"
+   "respuestas": "respuestas/2026/2026-05-12.json",
+   "datos": "datos/2026/2026-05-12.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-13",
    "imagen": "crucigramas/2026/2026-05-13.png",
-   "respuestas": "respuestas/2026/2026-05-13.json"
+   "respuestas": "respuestas/2026/2026-05-13.json",
+   "datos": "datos/2026/2026-05-13.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-14",
    "imagen": "crucigramas/2026/2026-05-14.png",
-   "respuestas": "respuestas/2026/2026-05-14.json"
+   "respuestas": "respuestas/2026/2026-05-14.json",
+   "datos": "datos/2026/2026-05-14.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-15",
    "imagen": "crucigramas/2026/2026-05-15.png",
-   "respuestas": "respuestas/2026/2026-05-15.json"
+   "respuestas": "respuestas/2026/2026-05-15.json",
+   "datos": "datos/2026/2026-05-15.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-05-19",
    "imagen": "crucigramas/2026/2026-05-19.png",
-   "respuestas": "respuestas/2026/2026-05-19.json"
+   "respuestas": "respuestas/2026/2026-05-19.json",
+   "datos": "datos/2026/2026-05-19.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-20",
    "imagen": "crucigramas/2026/2026-05-20.png",
-   "respuestas": "respuestas/2026/2026-05-20.json"
+   "respuestas": "respuestas/2026/2026-05-20.json",
+   "datos": "datos/2026/2026-05-20.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-21",
    "imagen": "crucigramas/2026/2026-05-21.png",
-   "respuestas": "respuestas/2026/2026-05-21.json"
+   "respuestas": "respuestas/2026/2026-05-21.json",
+   "datos": "datos/2026/2026-05-21.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-22",
    "imagen": "crucigramas/2026/2026-05-22.png",
-   "respuestas": "respuestas/2026/2026-05-22.json"
+   "respuestas": "respuestas/2026/2026-05-22.json",
+   "datos": "datos/2026/2026-05-22.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-25",
    "imagen": "crucigramas/2026/2026-05-25.png",
-   "respuestas": "respuestas/2026/2026-05-25.json"
+   "respuestas": "respuestas/2026/2026-05-25.json",
+   "datos": "datos/2026/2026-05-25.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-26",
    "imagen": "crucigramas/2026/2026-05-26.png",
-   "respuestas": "respuestas/2026/2026-05-26.json"
+   "respuestas": "respuestas/2026/2026-05-26.json",
+   "datos": "datos/2026/2026-05-26.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-27",
    "imagen": "crucigramas/2026/2026-05-27.png",
-   "respuestas": "respuestas/2026/2026-05-27.json"
+   "respuestas": "respuestas/2026/2026-05-27.json",
+   "datos": "datos/2026/2026-05-27.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-28",
    "imagen": "crucigramas/2026/2026-05-28.png",
-   "respuestas": "respuestas/2026/2026-05-28.json"
+   "respuestas": "respuestas/2026/2026-05-28.json",
+   "datos": "datos/2026/2026-05-28.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-29",
    "imagen": "crucigramas/2026/2026-05-29.png",
-   "respuestas": "respuestas/2026/2026-05-29.json"
+   "respuestas": "respuestas/2026/2026-05-29.json",
+   "datos": "datos/2026/2026-05-29.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-06-02",
    "imagen": "crucigramas/2026/2026-06-02.png",
-   "respuestas": "respuestas/2026/2026-06-02.json"
+   "respuestas": "respuestas/2026/2026-06-02.json",
+   "datos": "datos/2026/2026-06-02.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-06-03",
    "imagen": "crucigramas/2026/2026-06-03.png",
-   "respuestas": "respuestas/2026/2026-06-03.json"
+   "respuestas": "respuestas/2026/2026-06-03.json",
+   "datos": "datos/2026/2026-06-03.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-06-04",
    "imagen": "crucigramas/2026/2026-06-04.png",
-   "respuestas": "respuestas/2026/2026-06-04.json"
+   "respuestas": "respuestas/2026/2026-06-04.json",
+   "datos": "datos/2026/2026-06-04.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-06-05",
    "imagen": "crucigramas/2026/2026-06-05.png",
-   "respuestas": "respuestas/2026/2026-06-05.json"
+   "respuestas": "respuestas/2026/2026-06-05.json",
+   "datos": "datos/2026/2026-06-05.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-06-09",
    "imagen": "crucigramas/2026/2026-06-09.png",
-   "respuestas": "respuestas/2026/2026-06-09.json"
+   "respuestas": "respuestas/2026/2026-06-09.json",
+   "datos": "datos/2026/2026-06-09.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-06-11",
    "imagen": "crucigramas/2026/2026-06-11.png",
-   "respuestas": "respuestas/2026/2026-06-11.json"
+   "respuestas": "respuestas/2026/2026-06-11.json",
+   "datos": "datos/2026/2026-06-11.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-06-16",
    "imagen": "crucigramas/2026/2026-06-16.png",
-   "respuestas": "respuestas/2026/2026-06-16.json"
+   "respuestas": "respuestas/2026/2026-06-16.json",
+   "datos": "datos/2026/2026-06-16.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-06-17",
    "imagen": "crucigramas/2026/2026-06-17.png",
-   "respuestas": "respuestas/2026/2026-06-17.json"
+   "respuestas": "respuestas/2026/2026-06-17.json",
+   "datos": "datos/2026/2026-06-17.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-06-18",
    "imagen": "crucigramas/2026/2026-06-18.png",
-   "respuestas": "respuestas/2026/2026-06-18.json"
+   "respuestas": "respuestas/2026/2026-06-18.json",
+   "datos": "datos/2026/2026-06-18.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-06-19",
    "imagen": "crucigramas/2026/2026-06-19.png",
-   "respuestas": "respuestas/2026/2026-06-19.json"
+   "respuestas": "respuestas/2026/2026-06-19.json",
+   "datos": "datos/2026/2026-06-19.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-06-22",
    "imagen": "crucigramas/2026/2026-06-22.png",
-   "respuestas": "respuestas/2026/2026-06-22.json"
+   "respuestas": "respuestas/2026/2026-06-22.json",
+   "datos": "datos/2026/2026-06-22.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-06-23",
    "imagen": "crucigramas/2026/2026-06-23.png",
-   "respuestas": "respuestas/2026/2026-06-23.json"
+   "respuestas": "respuestas/2026/2026-06-23.json",
+   "datos": "datos/2026/2026-06-23.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-06-25",
    "imagen": "crucigramas/2026/2026-06-25.png",
-   "respuestas": "respuestas/2026/2026-06-25.json"
+   "respuestas": "respuestas/2026/2026-06-25.json",
+   "datos": "datos/2026/2026-06-25.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-06-30",
    "imagen": "crucigramas/2026/2026-06-30.png",
-   "respuestas": "respuestas/2026/2026-06-30.json"
+   "respuestas": "respuestas/2026/2026-06-30.json",
+   "datos": "datos/2026/2026-06-30.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-07-01",
    "imagen": "crucigramas/2026/2026-07-01.png",
-   "respuestas": "respuestas/2026/2026-07-01.json"
+   "respuestas": "respuestas/2026/2026-07-01.json",
+   "datos": "datos/2026/2026-07-01.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-07-06",
    "imagen": "crucigramas/2026/2026-07-06.png",
-   "respuestas": "respuestas/2026/2026-07-06.json"
+   "respuestas": "respuestas/2026/2026-07-06.json",
+   "datos": "datos/2026/2026-07-06.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-07-07",
    "imagen": "crucigramas/2026/2026-07-07.png",
-   "respuestas": "respuestas/2026/2026-07-07.json"
+   "respuestas": "respuestas/2026/2026-07-07.json",
+   "datos": "datos/2026/2026-07-07.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-07-08",
    "imagen": "crucigramas/2026/2026-07-08.png",
-   "respuestas": "respuestas/2026/2026-07-08.json"
+   "respuestas": "respuestas/2026/2026-07-08.json",
+   "datos": "datos/2026/2026-07-08.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-07-09",
    "imagen": "crucigramas/2026/2026-07-09.png",
-   "respuestas": "respuestas/2026/2026-07-09.json"
+   "respuestas": "respuestas/2026/2026-07-09.json",
+   "datos": "datos/2026/2026-07-09.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-07-10",
    "imagen": "crucigramas/2026/2026-07-10.png",
-   "respuestas": "respuestas/2026/2026-07-10.json"
+   "respuestas": "respuestas/2026/2026-07-10.json",
+   "datos": "datos/2026/2026-07-10.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-07-14",
    "imagen": "crucigramas/2026/2026-07-14.png",
-   "respuestas": "respuestas/2026/2026-07-14.json"
+   "respuestas": "respuestas/2026/2026-07-14.json",
+   "datos": "datos/2026/2026-07-14.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-07-15",
    "imagen": "crucigramas/2026/2026-07-15.png",
-   "respuestas": "respuestas/2026/2026-07-15.json"
+   "respuestas": "respuestas/2026/2026-07-15.json",
+   "datos": "datos/2026/2026-07-15.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-07-16",
    "imagen": "crucigramas/2026/2026-07-16.png",
-   "respuestas": "respuestas/2026/2026-07-16.json"
+   "respuestas": "respuestas/2026/2026-07-16.json",
+   "datos": "datos/2026/2026-07-16.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-07-17",
    "imagen": "crucigramas/2026/2026-07-17.png",
-   "respuestas": "respuestas/2026/2026-07-17.json"
+   "respuestas": "respuestas/2026/2026-07-17.json",
+   "datos": "datos/2026/2026-07-17.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-07-21",
    "imagen": "crucigramas/2026/2026-07-21.png",
-   "respuestas": "respuestas/2026/2026-07-21.json"
+   "respuestas": "respuestas/2026/2026-07-21.json",
+   "datos": "datos/2026/2026-07-21.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-07-23",
    "imagen": "crucigramas/2026/2026-07-23.png",
-   "respuestas": "respuestas/2026/2026-07-23.json"
+   "respuestas": "respuestas/2026/2026-07-23.json",
+   "datos": "datos/2026/2026-07-23.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-07-28",
    "imagen": "crucigramas/2026/2026-07-28.png",
-   "respuestas": "respuestas/2026/2026-07-28.json"
+   "respuestas": "respuestas/2026/2026-07-28.json",
+   "datos": "datos/2026/2026-07-28.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-07-29",
    "imagen": "crucigramas/2026/2026-07-29.png",
-   "respuestas": "respuestas/2026/2026-07-29.json"
+   "respuestas": "respuestas/2026/2026-07-29.json",
+   "datos": "datos/2026/2026-07-29.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-07-30",
    "imagen": "crucigramas/2026/2026-07-30.png",
-   "respuestas": "respuestas/2026/2026-07-30.json"
+   "respuestas": "respuestas/2026/2026-07-30.json",
+   "datos": "datos/2026/2026-07-30.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-07-31",
    "imagen": "crucigramas/2026/2026-07-31.png",
-   "respuestas": "respuestas/2026/2026-07-31.json"
+   "respuestas": "respuestas/2026/2026-07-31.json",
+   "datos": "datos/2026/2026-07-31.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-08-03",
    "imagen": "crucigramas/2026/2026-08-03.png",
-   "respuestas": "respuestas/2026/2026-08-03.json"
+   "respuestas": "respuestas/2026/2026-08-03.json",
+   "datos": "datos/2026/2026-08-03.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-08-10",
    "imagen": "crucigramas/2026/2026-08-10.png",
-   "respuestas": "respuestas/2026/2026-08-10.json"
+   "respuestas": "respuestas/2026/2026-08-10.json",
+   "datos": "datos/2026/2026-08-10.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-08-11",
    "imagen": "crucigramas/2026/2026-08-11.png",
-   "respuestas": "respuestas/2026/2026-08-11.json"
+   "respuestas": "respuestas/2026/2026-08-11.json",
+   "datos": "datos/2026/2026-08-11.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-08-12",
    "imagen": "crucigramas/2026/2026-08-12.png",
-   "respuestas": "respuestas/2026/2026-08-12.json"
+   "respuestas": "respuestas/2026/2026-08-12.json",
+   "datos": "datos/2026/2026-08-12.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-08-13",
    "imagen": "crucigramas/2026/2026-08-13.png",
-   "respuestas": "respuestas/2026/2026-08-13.json"
+   "respuestas": "respuestas/2026/2026-08-13.json",
+   "datos": "datos/2026/2026-08-13.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-08-14",
    "imagen": "crucigramas/2026/2026-08-14.png",
-   "respuestas": "respuestas/2026/2026-08-14.json"
+   "respuestas": "respuestas/2026/2026-08-14.json",
+   "datos": "datos/2026/2026-08-14.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-08-18",
    "imagen": "crucigramas/2026/2026-08-18.png",
-   "respuestas": "respuestas/2026/2026-08-18.json"
+   "respuestas": "respuestas/2026/2026-08-18.json",
+   "datos": "datos/2026/2026-08-18.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-08-19",
    "imagen": "crucigramas/2026/2026-08-19.png",
-   "respuestas": "respuestas/2026/2026-08-19.json"
+   "respuestas": "respuestas/2026/2026-08-19.json",
+   "datos": "datos/2026/2026-08-19.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-08-24",
    "imagen": "crucigramas/2026/2026-08-24.png",
-   "respuestas": "respuestas/2026/2026-08-24.json"
+   "respuestas": "respuestas/2026/2026-08-24.json",
+   "datos": "datos/2026/2026-08-24.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-08-25",
    "imagen": "crucigramas/2026/2026-08-25.png",
-   "respuestas": "respuestas/2026/2026-08-25.json"
+   "respuestas": "respuestas/2026/2026-08-25.json",
+   "datos": "datos/2026/2026-08-25.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-09-01",
    "imagen": "crucigramas/2026/2026-09-01.png",
-   "respuestas": "respuestas/2026/2026-09-01.json"
+   "respuestas": "respuestas/2026/2026-09-01.json",
+   "datos": "datos/2026/2026-09-01.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-09-03",
    "imagen": "crucigramas/2026/2026-09-03.png",
-   "respuestas": "respuestas/2026/2026-09-03.json"
+   "respuestas": "respuestas/2026/2026-09-03.json",
+   "datos": "datos/2026/2026-09-03.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-09-10",
    "imagen": "crucigramas/2026/2026-09-10.png",
-   "respuestas": "respuestas/2026/2026-09-10.json"
+   "respuestas": "respuestas/2026/2026-09-10.json",
+   "datos": "datos/2026/2026-09-10.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-09-14",
    "imagen": "crucigramas/2026/2026-09-14.png",
-   "respuestas": "respuestas/2026/2026-09-14.json"
+   "respuestas": "respuestas/2026/2026-09-14.json",
+   "datos": "datos/2026/2026-09-14.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-09-15",
    "imagen": "crucigramas/2026/2026-09-15.png",
-   "respuestas": "respuestas/2026/2026-09-15.json"
+   "respuestas": "respuestas/2026/2026-09-15.json",
+   "datos": "datos/2026/2026-09-15.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-09-18",
    "imagen": "crucigramas/2026/2026-09-18.png",
-   "respuestas": "respuestas/2026/2026-09-18.json"
+   "respuestas": "respuestas/2026/2026-09-18.json",
+   "datos": "datos/2026/2026-09-18.json",
+   "conRespuestas": false
   },
   {
    "fecha": "2026-09-28",
    "imagen": "crucigramas/2026/2026-09-28.png",
-   "respuestas": "respuestas/2026/2026-09-28.json"
+   "respuestas": "respuestas/2026/2026-09-28.json",
+   "datos": "datos/2026/2026-09-28.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-09-29",
    "imagen": "crucigramas/2026/2026-09-29.png",
-   "respuestas": "respuestas/2026/2026-09-29.json"
+   "respuestas": "respuestas/2026/2026-09-29.json",
+   "datos": "datos/2026/2026-09-29.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-09-30",
    "imagen": "crucigramas/2026/2026-09-30.png",
-   "respuestas": "respuestas/2026/2026-09-30.json"
+   "respuestas": "respuestas/2026/2026-09-30.json",
+   "datos": "datos/2026/2026-09-30.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-01",
    "imagen": "crucigramas/2026/2026-10-01.png",
-   "respuestas": "respuestas/2026/2026-10-01.json"
+   "respuestas": "respuestas/2026/2026-10-01.json",
+   "datos": "datos/2026/2026-10-01.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-02",
    "imagen": "crucigramas/2026/2026-10-02.png",
-   "respuestas": "respuestas/2026/2026-10-02.json"
+   "respuestas": "respuestas/2026/2026-10-02.json",
+   "datos": "datos/2026/2026-10-02.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-05",
    "imagen": "crucigramas/2026/2026-10-05.png",
-   "respuestas": "respuestas/2026/2026-10-05.json"
+   "respuestas": "respuestas/2026/2026-10-05.json",
+   "datos": "datos/2026/2026-10-05.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-06",
    "imagen": "crucigramas/2026/2026-10-06.png",
-   "respuestas": "respuestas/2026/2026-10-06.json"
+   "respuestas": "respuestas/2026/2026-10-06.json",
+   "datos": "datos/2026/2026-10-06.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-07",
    "imagen": "crucigramas/2026/2026-10-07.png",
-   "respuestas": "respuestas/2026/2026-10-07.json"
+   "respuestas": "respuestas/2026/2026-10-07.json",
+   "datos": "datos/2026/2026-10-07.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-08",
    "imagen": "crucigramas/2026/2026-10-08.png",
-   "respuestas": "respuestas/2026/2026-10-08.json"
+   "respuestas": "respuestas/2026/2026-10-08.json",
+   "datos": "datos/2026/2026-10-08.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-09",
    "imagen": "crucigramas/2026/2026-10-09.png",
-   "respuestas": "respuestas/2026/2026-10-09.json"
+   "respuestas": "respuestas/2026/2026-10-09.json",
+   "datos": "datos/2026/2026-10-09.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-13",
    "imagen": "crucigramas/2026/2026-10-13.png",
-   "respuestas": "respuestas/2026/2026-10-13.json"
+   "respuestas": "respuestas/2026/2026-10-13.json",
+   "datos": "datos/2026/2026-10-13.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-14",
    "imagen": "crucigramas/2026/2026-10-14.png",
-   "respuestas": "respuestas/2026/2026-10-14.json"
+   "respuestas": "respuestas/2026/2026-10-14.json",
+   "datos": "datos/2026/2026-10-14.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-15",
    "imagen": "crucigramas/2026/2026-10-15.png",
-   "respuestas": "respuestas/2026/2026-10-15.json"
+   "respuestas": "respuestas/2026/2026-10-15.json",
+   "datos": "datos/2026/2026-10-15.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-16",
    "imagen": "crucigramas/2026/2026-10-16.png",
-   "respuestas": "respuestas/2026/2026-10-16.json"
+   "respuestas": "respuestas/2026/2026-10-16.json",
+   "datos": "datos/2026/2026-10-16.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-19",
    "imagen": "crucigramas/2026/2026-10-19.png",
-   "respuestas": "respuestas/2026/2026-10-19.json"
+   "respuestas": "respuestas/2026/2026-10-19.json",
+   "datos": "datos/2026/2026-10-19.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-20",
    "imagen": "crucigramas/2026/2026-10-20.png",
-   "respuestas": "respuestas/2026/2026-10-20.json"
+   "respuestas": "respuestas/2026/2026-10-20.json",
+   "datos": "datos/2026/2026-10-20.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-21",
    "imagen": "crucigramas/2026/2026-10-21.png",
-   "respuestas": "respuestas/2026/2026-10-21.json"
+   "respuestas": "respuestas/2026/2026-10-21.json",
+   "datos": "datos/2026/2026-10-21.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-22",
    "imagen": "crucigramas/2026/2026-10-22.png",
-   "respuestas": "respuestas/2026/2026-10-22.json"
+   "respuestas": "respuestas/2026/2026-10-22.json",
+   "datos": "datos/2026/2026-10-22.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-23",
    "imagen": "crucigramas/2026/2026-10-23.png",
-   "respuestas": "respuestas/2026/2026-10-23.json"
+   "respuestas": "respuestas/2026/2026-10-23.json",
+   "datos": "datos/2026/2026-10-23.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-26",
    "imagen": "crucigramas/2026/2026-10-26.png",
-   "respuestas": "respuestas/2026/2026-10-26.json"
+   "respuestas": "respuestas/2026/2026-10-26.json",
+   "datos": "datos/2026/2026-10-26.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-27",
    "imagen": "crucigramas/2026/2026-10-27.png",
-   "respuestas": "respuestas/2026/2026-10-27.json"
+   "respuestas": "respuestas/2026/2026-10-27.json",
+   "datos": "datos/2026/2026-10-27.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-28",
    "imagen": "crucigramas/2026/2026-10-28.png",
-   "respuestas": "respuestas/2026/2026-10-28.json"
+   "respuestas": "respuestas/2026/2026-10-28.json",
+   "datos": "datos/2026/2026-10-28.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-29",
    "imagen": "crucigramas/2026/2026-10-29.png",
-   "respuestas": "respuestas/2026/2026-10-29.json"
+   "respuestas": "respuestas/2026/2026-10-29.json",
+   "datos": "datos/2026/2026-10-29.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-10-30",
    "imagen": "crucigramas/2026/2026-10-30.png",
-   "respuestas": "respuestas/2026/2026-10-30.json"
+   "respuestas": "respuestas/2026/2026-10-30.json",
+   "datos": "datos/2026/2026-10-30.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-03",
    "imagen": "crucigramas/2026/2026-11-03.png",
-   "respuestas": "respuestas/2026/2026-11-03.json"
+   "respuestas": "respuestas/2026/2026-11-03.json",
+   "datos": "datos/2026/2026-11-03.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-04",
    "imagen": "crucigramas/2026/2026-11-04.png",
-   "respuestas": "respuestas/2026/2026-11-04.json"
+   "respuestas": "respuestas/2026/2026-11-04.json",
+   "datos": "datos/2026/2026-11-04.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-05",
    "imagen": "crucigramas/2026/2026-11-05.png",
-   "respuestas": "respuestas/2026/2026-11-05.json"
+   "respuestas": "respuestas/2026/2026-11-05.json",
+   "datos": "datos/2026/2026-11-05.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-06",
    "imagen": "crucigramas/2026/2026-11-06.png",
-   "respuestas": "respuestas/2026/2026-11-06.json"
+   "respuestas": "respuestas/2026/2026-11-06.json",
+   "datos": "datos/2026/2026-11-06.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-09",
    "imagen": "crucigramas/2026/2026-11-09.png",
-   "respuestas": "respuestas/2026/2026-11-09.json"
+   "respuestas": "respuestas/2026/2026-11-09.json",
+   "datos": "datos/2026/2026-11-09.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-10",
    "imagen": "crucigramas/2026/2026-11-10.png",
-   "respuestas": "respuestas/2026/2026-11-10.json"
+   "respuestas": "respuestas/2026/2026-11-10.json",
+   "datos": "datos/2026/2026-11-10.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-11",
    "imagen": "crucigramas/2026/2026-11-11.png",
-   "respuestas": "respuestas/2026/2026-11-11.json"
+   "respuestas": "respuestas/2026/2026-11-11.json",
+   "datos": "datos/2026/2026-11-11.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-12",
    "imagen": "crucigramas/2026/2026-11-12.png",
-   "respuestas": "respuestas/2026/2026-11-12.json"
+   "respuestas": "respuestas/2026/2026-11-12.json",
+   "datos": "datos/2026/2026-11-12.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-13",
    "imagen": "crucigramas/2026/2026-11-13.png",
-   "respuestas": "respuestas/2026/2026-11-13.json"
+   "respuestas": "respuestas/2026/2026-11-13.json",
+   "datos": "datos/2026/2026-11-13.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-17",
    "imagen": "crucigramas/2026/2026-11-17.png",
-   "respuestas": "respuestas/2026/2026-11-17.json"
+   "respuestas": "respuestas/2026/2026-11-17.json",
+   "datos": "datos/2026/2026-11-17.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-18",
    "imagen": "crucigramas/2026/2026-11-18.png",
-   "respuestas": "respuestas/2026/2026-11-18.json"
+   "respuestas": "respuestas/2026/2026-11-18.json",
+   "datos": "datos/2026/2026-11-18.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-19",
    "imagen": "crucigramas/2026/2026-11-19.png",
-   "respuestas": "respuestas/2026/2026-11-19.json"
+   "respuestas": "respuestas/2026/2026-11-19.json",
+   "datos": "datos/2026/2026-11-19.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-20",
    "imagen": "crucigramas/2026/2026-11-20.png",
-   "respuestas": "respuestas/2026/2026-11-20.json"
+   "respuestas": "respuestas/2026/2026-11-20.json",
+   "datos": "datos/2026/2026-11-20.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-23",
    "imagen": "crucigramas/2026/2026-11-23.png",
-   "respuestas": "respuestas/2026/2026-11-23.json"
+   "respuestas": "respuestas/2026/2026-11-23.json",
+   "datos": "datos/2026/2026-11-23.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-24",
    "imagen": "crucigramas/2026/2026-11-24.png",
-   "respuestas": "respuestas/2026/2026-11-24.json"
+   "respuestas": "respuestas/2026/2026-11-24.json",
+   "datos": "datos/2026/2026-11-24.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-25",
    "imagen": "crucigramas/2026/2026-11-25.png",
-   "respuestas": "respuestas/2026/2026-11-25.json"
+   "respuestas": "respuestas/2026/2026-11-25.json",
+   "datos": "datos/2026/2026-11-25.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-26",
    "imagen": "crucigramas/2026/2026-11-26.png",
-   "respuestas": "respuestas/2026/2026-11-26.json"
+   "respuestas": "respuestas/2026/2026-11-26.json",
+   "datos": "datos/2026/2026-11-26.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-27",
    "imagen": "crucigramas/2026/2026-11-27.png",
-   "respuestas": "respuestas/2026/2026-11-27.json"
+   "respuestas": "respuestas/2026/2026-11-27.json",
+   "datos": "datos/2026/2026-11-27.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-11-30",
    "imagen": "crucigramas/2026/2026-11-30.png",
-   "respuestas": "respuestas/2026/2026-11-30.json"
+   "respuestas": "respuestas/2026/2026-11-30.json",
+   "datos": "datos/2026/2026-11-30.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-12-01",
    "imagen": "crucigramas/2026/2026-12-01.png",
-   "respuestas": "respuestas/2026/2026-12-01.json"
+   "respuestas": "respuestas/2026/2026-12-01.json",
+   "datos": "datos/2026/2026-12-01.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-12-02",
    "imagen": "crucigramas/2026/2026-12-02.png",
-   "respuestas": "respuestas/2026/2026-12-02.json"
+   "respuestas": "respuestas/2026/2026-12-02.json",
+   "datos": "datos/2026/2026-12-02.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-12-03",
    "imagen": "crucigramas/2026/2026-12-03.png",
-   "respuestas": "respuestas/2026/2026-12-03.json"
+   "respuestas": "respuestas/2026/2026-12-03.json",
+   "datos": "datos/2026/2026-12-03.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-12-04",
    "imagen": "crucigramas/2026/2026-12-04.png",
-   "respuestas": "respuestas/2026/2026-12-04.json"
+   "respuestas": "respuestas/2026/2026-12-04.json",
+   "datos": "datos/2026/2026-12-04.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-12-07",
    "imagen": "crucigramas/2026/2026-12-07.png",
-   "respuestas": "respuestas/2026/2026-12-07.json"
+   "respuestas": "respuestas/2026/2026-12-07.json",
+   "datos": "datos/2026/2026-12-07.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-12-09",
    "imagen": "crucigramas/2026/2026-12-09.png",
-   "respuestas": "respuestas/2026/2026-12-09.json"
+   "respuestas": "respuestas/2026/2026-12-09.json",
+   "datos": "datos/2026/2026-12-09.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-12-10",
    "imagen": "crucigramas/2026/2026-12-10.png",
-   "respuestas": "respuestas/2026/2026-12-10.json"
+   "respuestas": "respuestas/2026/2026-12-10.json",
+   "datos": "datos/2026/2026-12-10.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-12-11",
    "imagen": "crucigramas/2026/2026-12-11.png",
-   "respuestas": "respuestas/2026/2026-12-11.json"
+   "respuestas": "respuestas/2026/2026-12-11.json",
+   "datos": "datos/2026/2026-12-11.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-12-14",
    "imagen": "crucigramas/2026/2026-12-14.png",
-   "respuestas": "respuestas/2026/2026-12-14.json"
+   "respuestas": "respuestas/2026/2026-12-14.json",
+   "datos": "datos/2026/2026-12-14.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-12-15",
    "imagen": "crucigramas/2026/2026-12-15.png",
-   "respuestas": "respuestas/2026/2026-12-15.json"
+   "respuestas": "respuestas/2026/2026-12-15.json",
+   "datos": "datos/2026/2026-12-15.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-12-16",
    "imagen": "crucigramas/2026/2026-12-16.png",
-   "respuestas": "respuestas/2026/2026-12-16.json"
+   "respuestas": "respuestas/2026/2026-12-16.json",
+   "datos": "datos/2026/2026-12-16.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-12-17",
    "imagen": "crucigramas/2026/2026-12-17.png",
-   "respuestas": "respuestas/2026/2026-12-17.json"
+   "respuestas": "respuestas/2026/2026-12-17.json",
+   "datos": "datos/2026/2026-12-17.json",
+   "conRespuestas": true
   },
   {
    "fecha": "2026-12-18",
    "imagen": "crucigramas/2026/2026-12-18.png",
-   "respuestas": "respuestas/2026/2026-12-18.json"
+   "respuestas": "respuestas/2026/2026-12-18.json",
+   "datos": "datos/2026/2026-12-18.json",
+   "conRespuestas": false
   }
  ]
 }

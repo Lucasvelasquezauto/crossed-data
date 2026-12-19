@@ -1,0 +1,123 @@
+{
+ "fecha": "2026-04-22",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  "....#.....",
+  "...#...#..",
+  "........#.",
+  ".#..#.....",
+  "..........",
+  "...#..#..#",
+  "..#.......",
+  ".....#...."
+ ],
+ "horizontales": [
+  [
+   "Matrimonio que se pelea."
+  ],
+  [
+   "Seguros de accidentes.",
+   "Grosero."
+  ],
+  [
+   "Mendigo.",
+   "Terrosa y sombría."
+  ],
+  [
+   "Duración del tiempo sin término, al revés.",
+   "Unidad sonora.",
+   "Prefijo negativo."
+  ],
+  [
+   "Para el escritor, traductor, entomólogo y profesor ruso, nacionalizado gringo y suizo, Vladimir Nabokov, quien nació un día como hoy de 1899, ellas sin experiencia carecen de sentido."
+  ],
+  [
+   "Artículo.",
+   "Harpagón de Moliàre."
+  ],
+  [
+   "Salas con autos."
+  ],
+  [
+   "Todavía.",
+   "oinocriC.",
+   "Valentina Otero."
+  ],
+  [
+   "Una nota de posesivo.",
+   "Presente festivo."
+  ],
+  [
+   "Agata listada de colores alternativamente claros y muy oscuros.",
+   "Dios atinado."
+  ]
+ ],
+ "verticales": [
+  [
+   "La \"Bestia del Nilo\" y del Magdalena Medio."
+  ],
+  [
+   "Don Simón sin pies ni cabeza, decía el conspiretas Luis Vargas Tejada, para conseguir la paz.",
+   "Bajo."
+  ],
+  [
+   "Ciudad tenida, desde hace varios años por entidades especializadas, que hoy celebran el Día de la Tierra, como la más Verde de Colombia."
+  ],
+  [
+   "Propósito de enmienda.",
+   "Culebra que aprieta para almorzar, al contrario.",
+   "Actinio."
+  ],
+  [
+   "Voz que mejora el pendejo.",
+   "Blas Botero.",
+   "Pica."
+  ],
+  [
+   "El filósofo \"alemán\" Inmanuel Kant, quien nació un día como hoy de 1724, decía que la felicidad es una mezcla de amor, oficio y ella."
+  ],
+  [
+   "Provincia del País Vasco español.",
+   "Conozco."
+  ],
+  [
+   "UPAC con piel de cordero.",
+   "Esconder."
+  ],
+  [
+   "Quilcué de Páez.",
+   "Mirada por el rabillo."
+  ],
+  [
+   "Perras que no ladran pero si muerden.",
+   "Osmio."
+  ]
+ ],
+ "solucion": [
+  "HOMOSEXUAL",
+  "ILESOS#VIL",
+  "PIDO#PARDA",
+  "OVE#BEL#AN",
+  "PALABRAS#T",
+  "O#LO#AVARO",
+  "TRIBUNALES",
+  "AUN#RZ#VO#",
+  "MI#AGASAJO",
+  "ONICE#EROS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

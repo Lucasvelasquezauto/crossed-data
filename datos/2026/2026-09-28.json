@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-09-28",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  "....#.....",
+  "..#.......",
+  ".....#....",
+  "........#.",
+  ".#..#....#",
+  "......#...",
+  ".......#..",
+  "....#....."
+ ],
+ "horizontales": [
+  [
+   "Reparación de víctimas."
+  ],
+  [
+   "Conclusión.",
+   "Consonante para el quincuagésimo."
+  ],
+  [
+   "Fatalidad.",
+   "Fue, con K, \"Todo un jabón\" de Perfumería Lemaitre."
+  ],
+  [
+   "Plata.",
+   "Dizque es un mendrugo de pan."
+  ],
+  [
+   "Avenida, inundación.",
+   "Papelera."
+  ],
+  [
+   "Para el poeta y crítico francés, figura del surrealismo, André Breton, quien murió un día como hoy de 1966, ella y sólo ella es creadora de luz, la luz que se vuelve poesía, libertad y amor."
+  ],
+  [
+   "Letra griega.",
+   "Fracción de libra."
+  ],
+  [
+   "Satisfacen.",
+   "Sistema de subsidios para hacendados rejodidos."
+  ],
+  [
+   "Listas, informales y portátiles.",
+   "Una nota."
+  ],
+  [
+   "Vergüenzas.",
+   "El poeta romano Ovidio (43 AC-17 DC) decía, que hablando ellas huyen"
+  ]
+ ],
+ "verticales": [
+  [
+   "Los papas Pablo VI y Juan Pablo II lo definieron como el nuevo nombre de la paz."
+  ],
+  [
+   "Personificación.",
+   "Lirio francés."
+  ],
+  [
+   "Centavo de yen.",
+   "Patriota cucuteña fusilada por coserle un uniforme a Bolívar."
+  ],
+  [
+   "Vientos con reyes."
+  ],
+  [
+   "Gloria de Tirado.",
+   "Pueblo budista indochino, patas arriba.",
+   "Argón."
+  ],
+  [
+   "Cantante gringa desde los 60s y contando.",
+   "Capital de Vietnam, al revés."
+  ],
+  [
+   "Cascabel de plata y oro que tiene que ser mi mujer, revés.",
+   "Voz que mejora el pendejo."
+  ],
+  [
+   "Para el filósofo chino, Confucio, quien nació un día como hoy del año 551 AC, ella eterniza los odios."
+  ],
+  [
+   "Troya.",
+   "Mujer con ópera y fuga."
+  ],
+  [
+   "Estimación al contrario.",
+   "Llamada para no colgarse."
+  ]
+ ],
+ "solucion": [
+  "DESAGRAVIO",
+  "EFECTO#ELE",
+  "SINO#SANIT",
+  "AG#ROSIGON",
+  "RIADA#VANA",
+  "REBELION#T",
+  "O#RO#ONZA#",
+  "LLENAN#AIS",
+  "LIGERAS#DO",
+  "OSOS#HORAS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

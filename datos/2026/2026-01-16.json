@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-01-16",
+ "cuadricula": [
+  "..........",
+  ".......#..",
+  "..#.....#.",
+  "......#...",
+  "...#......",
+  ".........#",
+  "......#...",
+  ".#...#....",
+  ".......#..",
+  "..#......."
+ ],
+ "horizontales": [
+  [
+   "Feas con ganas."
+  ],
+  [
+   "Dizque chiva.",
+   "Nuestro continente."
+  ],
+  [
+   "Libra.",
+   "Chuzo para chuzar."
+  ],
+  [
+   "Extrañará con gusto, al contrario.",
+   "Fue un noticiero."
+  ],
+  [
+   "Patilla de conector, al revés.",
+   "Presumir."
+  ],
+  [
+   "Para la escritora, novelista, filósofa y ensayista, así como profesora, directora de cine y guionista gringa Susan Sontag, quien nació un día como hoy de 1933, es melancolía sin sus encantos."
+  ],
+  [
+   "Facilita.",
+   "Una dirección de la Fiscalía General de la Nación."
+  ],
+  [
+   "Omitido, abreviado.",
+   "Piel en inglés."
+  ],
+  [
+   "Rebaja.",
+   "Selenio."
+  ],
+  [
+   "Alcohol en sufijo.",
+   "Indígenas americanos, protagonistas de la película Danza con lobos, cuya última sublevación fue derrotada un día como hoy de 1891, hoy participando en las protestas contra los desafueros del ICE desatados por Donald Trump."
+  ]
+ ],
+ "verticales": [
+  [
+   "Moderando (¿madurando?)."
+  ],
+  [
+   "Arcángel de anuncios.",
+   "Bueno de Petro."
+  ],
+  [
+   "Doble de carro.",
+   "Manzanas en inglés."
+  ],
+  [
+   "Semilla que se cuece, de cabeza.",
+   "Proceder al revés."
+  ],
+  [
+   "En el peligro ella es la mitad de la seguridad y de la salvación, decía el escritor español Ramón J. Sender, quien murió un día como hoy de 1982."
+  ],
+  [
+   "Compañía que no es anónima ni limitada.",
+   "nótpirK."
+  ],
+  [
+   "Río suizo.",
+   "Letra griega.",
+   "Santo en portugués."
+  ],
+  [
+   "En punto en inglés."
+  ],
+  [
+   "Juega en Santa Fe.",
+   "Parte decimal del logaritmo."
+  ],
+  [
+   "Parecerse.",
+   "La traga de Don Juan Tenorio."
+  ]
+ ],
+ "solucion": [
+  "AGRACIADAS",
+  "BARBONA#SA",
+  "LB#ANTRO#L",
+  "ARAHCE#CMI",
+  "NIP#INFLAR",
+  "DEPRESION#",
+  "ALLANA#CTI",
+  "N#ETC#SKIN",
+  "DESAIRA#SE",
+  "OL#DAKOTAS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-02-16",
+ "cuadricula": [
+  "..........",
+  "....#.....",
+  "........#.",
+  ".....#....",
+  "..#....#..",
+  ".#........",
+  "....#....#",
+  "......#...",
+  ".......#..",
+  "...#......"
+ ],
+ "horizontales": [
+  [
+   "Necesidad... de salida."
+  ],
+  [
+   "Poeta griega, la décima musa.",
+   "Advertida."
+  ],
+  [
+   "Para Bertolt Brecht, lo es el que conoce la verdad y la desmiente, ya que el que la desconoce sólo es un ignorante."
+  ],
+  [
+   "Equipo que descendió a la B argentina un día como hoy de 1950 tras varias polémicas decisiones para favorecer a Huracán.",
+   "Fecha en inglés."
+  ],
+  [
+   "Juega en Santa Fe.",
+   "Bajo de cabeza.",
+   "Ramón Rojas."
+  ],
+  [
+   "La vida sin el conocimiento de ella no es otra cosa que una infancia perpetua, es más, una oscuridad y ceguera constantes, decía el erudito y teólogo protestante alemán Philipp Melanchthon, quien nació un día como hoy de 1497."
+  ],
+  [
+   "Heroína de Zorrilla.",
+   "Victoria de Alejandro en Turquía."
+  ],
+  [
+   "Agua de baños.",
+   "Sujeta."
+  ],
+  [
+   "Empates.",
+   "Alcohol en sufijo."
+  ],
+  [
+   "Aflojar.",
+   "Destino."
+  ]
+ ],
+ "verticales": [
+  [
+   "El humorista español Jaume Perich decía que ahora se llama nómina."
+  ],
+  [
+   "Picas.",
+   "Peque en España."
+  ],
+  [
+   "Consonante.",
+   "Chocar."
+  ],
+  [
+   "Colombia es el ideológico, aquí no hay ideas propias, decía el abogado, escritor y filósofo envigadeño Fernando González Ochoa, quien murió un día como hoy de 1964."
+  ],
+  [
+   "Diosa egipcia.",
+   "Nombre capicúa."
+  ],
+  [
+   "Nosotros.",
+   "Clase de idiotas."
+  ],
+  [
+   "Mandos con apellido.",
+   "\"Bésame mucho\"."
+  ],
+  [
+   "Acosta Cantor, al revés.",
+   "Magnicida de película."
+  ],
+  [
+   "iSorpresa!.",
+   "Abatido."
+  ],
+  [
+   "Defensa bogotano mil veces campeón con Nacional.",
+   "¿Quién llama?."
+  ]
+ ],
+ "solucion": [
+  "EVACUACION",
+  "SAFO#DUCHA",
+  "CRIMINAL#J",
+  "LANUS#DATE",
+  "AS#NIUR#RR",
+  "V#HISTORIA",
+  "INES#ISOS#",
+  "TERMAL#ATA",
+  "UNIONES#OL",
+  "DAR#ASIGNO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

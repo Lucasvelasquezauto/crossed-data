@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-06-05",
+ "cuadricula": [
+  "..........",
+  ".....#..#.",
+  "...#......",
+  "....#.....",
+  ".......#..",
+  "..#.....#.",
+  ".#........",
+  "...#..#...",
+  "..........",
+  ".....#...."
+ ],
+ "horizontales": [
+  [
+   "Para el profesor académico internacionalmente reconocido y autor de varias publicaciones sobre negocios y gestión, Henry Mintzberg (1939-3000), es un patrón en una corriente de decisiones."
+  ],
+  [
+   "Empresa gringa proveedora de equipos de oficina que en 1981 lanzó el primer computador con mouse incluido.",
+   "Posesivo."
+  ],
+  [
+   "Ventaja.",
+   "Tamaño de nieto."
+  ],
+  [
+   "Prevención que es mejor tener, al revés.",
+   "Corte de cabeza."
+  ],
+  [
+   "Preferí al malo conocido.",
+   "Estroncio."
+  ],
+  [
+   "Tomás Sepura.",
+   "Novio, palafrenero y lacayo en inglés."
+  ],
+  [
+   "Interes prestado, al contrario."
+  ],
+  [
+   "Regalo de la vida.",
+   "Gloria Infante.",
+   "Quórum para pelear, al revés."
+  ],
+  [
+   "Costado y proporcionado."
+  ],
+  [
+   "Sistema para pescar al contrario.",
+   "Empleos."
+  ]
+ ],
+ "verticales": [
+  [
+   "Empresario pendiente del cambio."
+  ],
+  [
+   "Tiradas.",
+   "Ave que tiene boca."
+  ],
+  [
+   "Componga pullas.",
+   "Un hotel de cabeza."
+  ],
+  [
+   "Letra griega.",
+   "Peor es nada.",
+   "Nuestro continente."
+  ],
+  [
+   "Hacha en inglés.",
+   "Levantar, alzar y montar."
+  ],
+  [
+   "Ejercicio para engordarse."
+  ],
+  [
+   "El médico, psicodramaturgo, terapeuta gestáltico y escritor argentino, Jorge Bucay 11949-3000), dice que si bien no somos de ella, si lo somos de lo que con ella hacemos.",
+   "Narciso Uribe."
+  ],
+  [
+   "Carrera de la Maglia Rosa, que dos veces ha sido colombiana.",
+   "Puestos para escrutar."
+  ],
+  [
+   "Sra. en inglés.",
+   "Cumplido."
+  ],
+  [
+   "Movidos, agitados y revueltos."
+  ]
+ ],
+ "solucion": [
+  "ESTRATEGIA",
+  "XEROX#MI#J",
+  "PRO#ENORME",
+  "OIVA#ECORT",
+  "REELEGI#SR",
+  "TS#GROOM#E",
+  "A#NOICNETA",
+  "DON#GL#SOD",
+  "OCASIONADO",
+  "RADAR#USOS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".....I....",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 1
+}

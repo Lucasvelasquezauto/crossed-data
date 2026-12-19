@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-04-10",
+ "cuadricula": [
+  "..........",
+  ".........#",
+  "..#...#...",
+  ".#......#.",
+  "....#.....",
+  "..........",
+  "..#....#..",
+  ".....#...#",
+  ".#........",
+  "...#......"
+ ],
+ "horizontales": [
+  [
+   "Movimiento sin fuerzas."
+  ],
+  [
+   "Samuel, médico y químico alemán, quien nació un día como hoy de 1755, inventor del sistema de medicina alternativa, una pseudociencia o pseudoterapia, llamada homeopatía, basada en que lo «similar cura lo similar»."
+  ],
+  [
+   "Argón.",
+   "Asisten.",
+   "Posada en inglés y revés."
+  ],
+  [
+   "Él es como el estiércol, no es bueno a no ser que se esparza, decía el filósofo y estadista británico Sir Francis Bacon (1561-1626)."
+  ],
+  [
+   "Su capital es Yamena.",
+   "Siete en inglés."
+  ],
+  [
+   "Subsanaré una incapacidad."
+  ],
+  [
+   "Uribe de Guerra.",
+   "Disperso al contrario.",
+   "Animo."
+  ],
+  [
+   "Problemático.",
+   "Periódico de Madrid."
+  ],
+  [
+   "Concha Acosta de Bueno."
+  ],
+  [
+   "Prueba.",
+   "Besos robados."
+  ]
+ ],
+ "verticales": [
+  [
+   "Manos a las obras."
+  ],
+  [
+   "Canal italiano, al contrario.",
+   "Crack rumano, que jugó en el Real Madrid y el Barcelona, quien nos aterrizó en USA 94."
+  ],
+  [
+   "Narciso Huertas.",
+   "Mal en inglés y revés.",
+   "Oferta pública de acciones a los socios."
+  ],
+  [
+   "Para el pintor, novelista, ensayista y poeta libanés, autor de El profeta, El loco, Alas Rotas, etc., Yibrán Jalil Yibrán, quien murió un día como hoy de 1931, su silencio está lleno de ruidos."
+  ],
+  [
+   "Significar en inglés.",
+   "Extraña conocida."
+  ],
+  [
+   "Mal que por bien no venga.",
+   "Era anterior."
+  ],
+  [
+   "Tantalio.",
+   "La excepción a la regla."
+  ],
+  [
+   "Transforma.",
+   "Número de aplausos."
+  ],
+  [
+   "Canal de noticias.",
+   "Ni corto ni perezoso."
+  ],
+  [
+   "Candente.",
+   "Juega en Santa Fe."
+  ]
+ ],
+ "solucion": [
+  "CINEMATICA",
+  "HAHNEMANN#",
+  "AR#VAN#NNI",
+  "N#DINERO#G",
+  "CHAD#SEVEN",
+  "HABILITARE",
+  "UG#OLAR#EA",
+  "LIOSO#ABC#",
+  "L#PARASITA",
+  "OSA#ACOSOS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

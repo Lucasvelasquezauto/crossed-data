@@ -1,0 +1,123 @@
+{
+ "fecha": "2026-04-28",
+ "cuadricula": [
+  "..........",
+  "....#...#.",
+  "..#.......",
+  ".......#..",
+  "...#..#...",
+  ".#..#...#.",
+  ".........#",
+  ".......#..",
+  "...#......",
+  ".....#...."
+ ],
+ "horizontales": [
+  [
+   "Para el periodista gringo, Edward R. \"Ed\" Murrow, quien murió un día como ayer de 1965, el autoritario la confunde con la disensión, la diferencia, etc."
+  ],
+  [
+   "Isla francesa, hoy italiana, que Napoleón gobernó exiliado.",
+   "Apellido de Gilberto."
+  ],
+  [
+   "'Hagamos el amor y no la guerra\".",
+   "Arruinas."
+  ],
+  [
+   "El escritor francés Marcel Proust (1871-1922) decía que él aparece sólo cuando se ha perdido.",
+   "Preposición."
+  ],
+  [
+   "Pilla.",
+   "Platino.",
+   "Individuo."
+  ],
+  [
+   "Su Santidad.",
+   "Carga eléctrica."
+  ],
+  [
+   "Para el físico inglés Isaac Newton, quien un día como hoy de 1686 publicó el primer volumen de sus Principia, es la virtud que se necesita para el descubrimiento."
+  ],
+  [
+   "Respetaba al contrario.",
+   "Una nota."
+  ],
+  [
+   "Reactor.",
+   "Ribetes."
+  ],
+  [
+   "Santos sin fieles.",
+   "Nada es peor."
+  ]
+ ],
+ "verticales": [
+  [
+   "Habilidad o desorden para admiración o espanto, sentir o padecer."
+  ],
+  [
+   "El más popular de los Profetas hebreos.",
+   "Primer partido."
+  ],
+  [
+   "Antimonio.",
+   "Salvamento."
+  ],
+  [
+   "Vasta.",
+   "Caballero inglés."
+  ],
+  [
+   "Descanse en paz.",
+   "Levante de cabeza."
+  ],
+  [
+   "Padres que hoy recordaran a los suyos, víctimas de la Tragedia de la Avenida a Suba, ocurrida un día como hoy de 2004, cuando una trituradora de asfalto cayó sobre un bus escolar."
+  ],
+  [
+   "Nombre textil.",
+   "Técnico con más títulos en Colombia."
+  ],
+  [
+   "Tratado que Trump saboteó.",
+   "Empaté.",
+   "Mililitro."
+  ],
+  [
+   "Nuestra esencia.",
+   "Facha de cabeza."
+  ],
+  [
+   "Demandas para genios.",
+   "Ensayo."
+  ]
+ ],
+ "solucion": [
+  "DESLEALTAD",
+  "ELBA#GIL#E",
+  "SI#TRUNCAS",
+  "PARAISO#DE",
+  "ASE#PT#UNO",
+  "R#SS#ION#S",
+  "PACIENCIA#",
+  "ABARNOH#DO",
+  "JET#ASOMOS",
+  "OLEOS#ALGO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

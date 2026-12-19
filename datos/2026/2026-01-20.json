@@ -1,0 +1,123 @@
+{
+ "fecha": "2026-01-20",
+ "cuadricula": [
+  "..........",
+  ".....#....",
+  "....#.....",
+  "..#....#..",
+  "..........",
+  ".#....#...",
+  "..#......#",
+  "....#...#.",
+  ".....#....",
+  "...#......"
+ ],
+ "horizontales": [
+  [
+   "Concierto del si sostenido."
+  ],
+  [
+   "Cazador prepotente al que la Madre Tierra mató con un escorpión.",
+   "Sírvele de cabeza."
+  ],
+  [
+   "Centro comercial en inglés.",
+   "Apellido que es grieta."
+  ],
+  [
+   "Letra griega.",
+   "Dolores de Amado y de cabeza.",
+   "Cerio."
+  ],
+  [
+   "Para el autor gringo de novelas como Reinos Olvidados, Star Wars, etc, R. A. Salvatore, quien nació un día como hoy de 1959, los que no pueden dejar lo que todos pueden olvidar, están destinados a serlo."
+  ],
+  [
+   "Brocado.",
+   "Sufijo de golpes."
+  ],
+  [
+   "Elsa Paz.",
+   "Dizque es el barro pegado en la parte inferior de la ropa."
+  ],
+  [
+   "Líquida y sólida.",
+   "Actor cubano al revés."
+  ],
+  [
+   "Apellido que puede ser de control.",
+   "Patatús."
+  ],
+  [
+   "Apostaré al contrario.",
+   "Observaciones."
+  ]
+ ],
+ "verticales": [
+  [
+   "Justo, equitativo y necesario."
+  ],
+  [
+   "Clamáis.",
+   "Bajo."
+  ],
+  [
+   "Jurgo.",
+   "oicenceT.",
+   "Prefijo de la bandera."
+  ],
+  [
+   "Dividir, dividir y dividir."
+  ],
+  [
+   "Radón.",
+   "Clavija de plata.",
+   "oinamreG."
+  ],
+  [
+   "Para el sociólogo español Amando de Miguel Rodríguez, quien nació un día como hoy de 1937, si al hombre no le interesara él, no habría juegos de azar, ni siquiera vida humana propiamente dicha."
+  ],
+  [
+   "Hoyo en uno.",
+   "Apellido veloz."
+  ],
+  [
+   "Enfermo en inglés.",
+   "Razones."
+  ],
+  [
+   "Esteban, padre del Rubén Darío autor de Fiesta en Corraleja, quien monta su caballo piquetero según la canción que se recuerda todos los días como hoy.",
+   "Buenahora de Paz."
+  ],
+  [
+   "Compuesto de cabeza.",
+   "Pedida de mano."
+  ]
+ ],
+ "solucion": [
+  "COMPROMISO",
+  "ORION#ELAD",
+  "MALL#FALLA",
+  "PI#ASUT#CE",
+  "ESCRITORES",
+  "T#TISU#ADA",
+  "EP#ZARRIO#",
+  "NETA#OAC#S",
+  "TORRE#YEYO",
+  "ERI#GLOSAS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

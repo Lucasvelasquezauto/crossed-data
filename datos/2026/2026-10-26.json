@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-10-26",
+ "cuadricula": [
+  "..........",
+  ".......#..",
+  ".....#....",
+  "...#.....#",
+  "..#.......",
+  ".......#..",
+  "......#...",
+  ".#........",
+  "....#.....",
+  ".......#.."
+ ],
+ "horizontales": [
+  [
+   "Ridículas."
+  ],
+  [
+   "Provocase y extrañase.",
+   "Berilio."
+  ],
+  [
+   "Reparan.",
+   "Salsa espesa mexicana hecha con chile y especias."
+  ],
+  [
+   "Apología.",
+   "Alumbra."
+  ],
+  [
+   "Gloria Herrán.",
+   "Para la poeta y naturalista gringa, Diane Ackerman (1948-3000), lo es nuestra pasión por la vitalidad de la vida: La manera como acariciamos y adoramos las cosas con la mirada, el juego acrobático de la imaginación, el mar de recuerdos en que nos bañamos."
+  ],
+  [
+   "Boceto.",
+   "Segundo."
+  ],
+  [
+   "Debilite.",
+   "Madre."
+  ],
+  [
+   "Feliz."
+  ],
+  [
+   "Letra griega.",
+   "Cargas eléctricas."
+  ],
+  [
+   "Dominar.",
+   "Nuestro continente."
+  ]
+ ],
+ "verticales": [
+  [
+   "Delineación de la planta de un edificio, uf."
+  ],
+  [
+   "Apellido paterno de Hillary Clinton, la abogada, política, que fue senadora, Secretaria de Estado, candidata a la presidencia, etc., quien nació en Chicago un día como hoy de 1947.",
+   "Río ruso."
+  ],
+  [
+   "Tribunal de apelaciones de la Santa Sede y mujer a la que se apela porque cede.",
+   "Tiras en el agua, al revés."
+  ],
+  [
+   "Ciudad de Perú.",
+   "Ser fabuloso, mitad cabra, mitad hombre."
+  ],
+  [
+   "Orden a la que perteneció brevemente el venerable médico venezolano José Gregorio Hernández, quien nació un día como hoy de 1864."
+  ],
+  [
+   "Osmio.",
+   "Mezquindad, tacañería."
+  ],
+  [
+   "Inverosímil.",
+   "Dios escandinavo de la fuerza y el trueno."
+  ],
+  [
+   "Televisión de Iberoamérica... y Argentina.",
+   "Sol en inglés."
+  ],
+  [
+   "Mutilaciones."
+  ],
+  [
+   "Ver en inglés.",
+   "Apuesta ganadora."
+  ]
+ ],
+ "solucion": [
+  "IRRISORIAS",
+  "CHOCASE#BE",
+  "NOTAN#MOLE",
+  "ODA#BROTA#",
+  "GH#EROTICA",
+  "RASGUÑO#IL",
+  "AMAINE#SOR",
+  "F#OPORTUNO",
+  "IOTA#IONES",
+  "AMANSAR#SA"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........I",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 1
+}

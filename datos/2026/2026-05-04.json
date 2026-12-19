@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-05-04",
+ "cuadricula": [
+  "..........",
+  ".....#...#",
+  "..#.......",
+  "..........",
+  "....#...#.",
+  ".#...#....",
+  "...#......",
+  "....#..#..",
+  "..........",
+  "......#..."
+ ],
+ "horizontales": [
+  [
+   "Hábito para ordenarse."
+  ],
+  [
+   "Bien deseado.",
+   "Sufijo que, en adjetivos, indica relación."
+  ],
+  [
+   "Víctor Ospina.",
+   "Inquietar al revés."
+  ],
+  [
+   "Para la escritora gringa Jane Bowles, quien murió un día como hoy de 1973, ellas son unas de las pocas cosas en las que boicotear como forma de protesta claramente empeora el problema en lugar de mejorarlo."
+  ],
+  [
+   "Amistad y hostilidad.",
+   "Es y en inglés."
+  ],
+  [
+   "Cuna de Einstein.",
+   "Cárcel en inglés."
+  ],
+  [
+   "Pimiento, al revés.",
+   "La que, en aviso de prensa, el partido Conservador deseó, un día como hoy de 1979, que acompañase a Margaret Thatcher como Primera Ministra del Reino Unido, por lo que cinéfilos fanáticos celebran hoy el Día Star Wars."
+  ],
+  [
+   "Humana prevención.",
+   "Erbio.",
+   "Zoilo Díaz."
+  ],
+  [
+   "Miedo a los espacios abiertos."
+  ],
+  [
+   "Feliz y desfigurada.",
+   "Ente en cuidados intensivos."
+  ]
+ ],
+ "verticales": [
+  [
+   "Para la divulgadora científica, teórica del urbanismo y activista canadiense Jane Jacobs, quien nació un día como hoy de 1916, ella es la que permite obtener nuevos productos y servicios."
+  ],
+  [
+   "Ejemplo.",
+   "Ganancia."
+  ],
+  [
+   "Noto.",
+   "Línea que nos divide (iglup!)."
+  ],
+  [
+   "Casa de retiros.",
+   "Rotura."
+  ],
+  [
+   "Fruto dulce de la caña, al revés. oimreF.",
+   "<<Tendencia»",
+   "en prefijo."
+  ],
+  [
+   "Pariente que opina.",
+   "FIFA europea."
+  ],
+  [
+   "Falso positivo."
+  ],
+  [
+   "Plagar.",
+   "Berilio."
+  ],
+  [
+   "Nariz en inglés.",
+   "Ex futbolista, argentino y español, técnico campeón con Chile en el 2016, al revés."
+  ],
+  [
+   "Protegidas."
+  ]
+ ],
+ "solucion": [
+  "DISCIPLINA",
+  "IDEAL#INO#",
+  "VO#RATSUSA",
+  "ELECCIONES",
+  "ROCE#AND#I",
+  "S#ULM#JAIL",
+  "IJA#FUERZA",
+  "DUDA#ER#ZD",
+  "AGORAFOBIA",
+  "DORADA#EPS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

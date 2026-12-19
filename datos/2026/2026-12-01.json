@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-12-01",
+ "cuadricula": [
+  "..........",
+  ".....#....",
+  "........#.",
+  "...#...#..",
+  "..#.......",
+  "......#...",
+  "...#.....#",
+  ".#........",
+  ".....#....",
+  "......#..."
+ ],
+ "horizontales": [
+  [
+   "Gatuperio."
+  ],
+  [
+   "Dios griego del Cielo.",
+   "Alma viva."
+  ],
+  [
+   "Para el escritor francés Daniel Pennac, quien nació un día como hoy de 1944, los viejos sabios se reconcilian con la suya."
+  ],
+  [
+   "Sufijo para despectivos.",
+   "Cima en inglés.",
+   "Paz Esguerra."
+  ],
+  [
+   "Rosa Luna.",
+   "Complicar."
+  ],
+  [
+   "Entre locos planetas ha girado en la esfera; vencedor de los vientos, lo abrillanta la aurora, y al llenar el espacio con su cauda sonora, quema el sol los encajes de su heroica gorguera, según José Eustasio Rivera, quien murió un día como hoy de 1928.",
+   "Huerta. <<lgual»"
+  ],
+  [
+   "en prefijo.",
+   "Jefe de comedor."
+  ],
+  [
+   "Labradas."
+  ],
+  [
+   "Sume al revés.",
+   "Punto de vista."
+  ],
+  [
+   "Municipio boyacense.",
+   "Gracia."
+  ]
+ ],
+ "verticales": [
+  [
+   "Josefina, Margaret, Elizabeth y Amy March."
+  ],
+  [
+   "Gracia de Barriga y arte de cabeza.",
+   "Sodio."
+  ],
+  [
+   "Delirio en inglés. <<Truhán que se ocupa de hacer reír», al revés.",
+   "Potencia genérica."
+  ],
+  [
+   "<<Tendencia»",
+   "en prefijo.",
+   "Demandado."
+  ],
+  [
+   "Ciudad en la que un día como hoy de 1955, Rosa Parks se negó a cederle su puesto a un blanco, desencadenó un boicot que terminó con la segregación racial en el transporte gringo."
+  ],
+  [
+   "Volante de Santa Fe."
+  ],
+  [
+   "Anca.",
+   "Apellido genérico."
+  ],
+  [
+   "Pegan al revés.",
+   "Para Woody Allen, quien nació un día como hoy de 1935, es la broma más divertida."
+  ],
+  [
+   "Primer nombre de do.",
+   "Juntado."
+  ],
+  [
+   "Potencial.",
+   "Hijo en inglés."
+  ]
+ ],
+ "solucion": [
+  "MAREMAGNUM",
+  "URANO#RATA",
+  "JUVENTUD#D",
+  "ETE#TOP#PE",
+  "RL#AGRAVAR",
+  "CONDOR#ERA",
+  "ISO#METRE#",
+  "T#FRESADAS",
+  "ANUER#LADO",
+  "SABOYA#DON"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

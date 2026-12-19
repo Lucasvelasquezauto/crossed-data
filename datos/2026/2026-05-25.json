@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-05-25",
+ "cuadricula": [
+  "..........",
+  "....#...#.",
+  "..#.......",
+  ".....#....",
+  "......#...",
+  ".........#",
+  ".#...#....",
+  "...#......",
+  "......#...",
+  ".......#.."
+ ],
+ "horizontales": [
+  [
+   "Objetivo del hombre invisible."
+  ],
+  [
+   "Conjunto al revés.",
+   "Sentir."
+  ],
+  [
+   "Norma de Casas.",
+   "El club de fútbol mexicano más antiguo, ganador de una Copa Sudamericana."
+  ],
+  [
+   "Jugador profesional que mete goles.",
+   "Unidad para medir la inteligencia, de cabeza."
+  ],
+  [
+   "Ministerio de las relaciones exteriores.",
+   "Bravo."
+  ],
+  [
+   "Nombre con el que se conoce la formación, ganadora de diez títulos, de los años 40 de River Plate, el club argentino fundado un día como hoy de 1901."
+  ],
+  [
+   "Memoria que se pierde, de cabeza.",
+   "Barros de Niño."
+  ],
+  [
+   "Santa Fe que siempre alegra, al revés.",
+   "Pica."
+  ],
+  [
+   "Prenda de cabeza.",
+   "Sistema de subsidios para hacendados rejodidos."
+  ],
+  [
+   "Sorteo y reojo.",
+   "Suspiro."
+  ]
+ ],
+ "verticales": [
+  [
+   "Prenda de garantía."
+  ],
+  [
+   "Sospecha.",
+   "Plancha que arruga."
+  ],
+  [
+   "Dios dorado.",
+   "Para el escritor, filósofo y poeta gringo, Ralph Waldo Emerson, quien nació un día como hoy de 1803, son dioses en ruinas."
+  ],
+  [
+   "Cruzadas racistas.",
+   "Rodrigo Lara."
+  ],
+  [
+   "Ciudad peruana, cuna de Vargas Llosa y del Melpar FC."
+  ],
+  [
+   "Nuestro ente olímpico.",
+   "Posesivo.",
+   "Charles de pelicula."
+  ],
+  [
+   "Estado gringo con capital Columbus, al revés.",
+   "Canal italiano, al contrario."
+  ],
+  [
+   "Para el sacerdote y dramaturgo español Pedro Calderón de la Barca, quien murió un día como hoy de 1681, el valor es hijo de ella, no de la temeridad."
+  ],
+  [
+   "Despido."
+  ],
+  [
+   "Resuelto.",
+   "Fácil en inglés."
+  ]
+ ],
+ "solucion": [
+  "PERISCOPIO",
+  "ASAM#UIR#S",
+  "NC#PACHUCA",
+  "TAHUR#ODED",
+  "AMORES#ESO",
+  "LAMAQUINA#",
+  "O#BSU#ACNE",
+  "NOR#IRRITA",
+  "ESERPA#AIS",
+  "SOSLAYO#AY"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  ".....O....",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 1
+}

@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-05-07",
+ "cuadricula": [
+  "..........",
+  ".....#....",
+  "...#..#...",
+  "........#.",
+  ".......#..",
+  "..#......#",
+  "....#.....",
+  ".#........",
+  "......#...",
+  "...#......"
+ ],
+ "horizontales": [
+  [
+   "Opositor y fanfarrón."
+  ],
+  [
+   "Río y departamento franceses.",
+   "Cuna grande."
+  ],
+  [
+   "Sacar sin vocales.",
+   "Artículo.",
+   "Grifo en inglés."
+  ],
+  [
+   "Para el escritor gringo de ciencia ficción Gene Wolfe, quien nació un día como hoy de 1931, ella lo explica todo, pero cómo lo hace, no se pueden explicar."
+  ],
+  [
+   "Defensa.",
+   "Sodio."
+  ],
+  [
+   "Radio.",
+   "Padre de la alegría, la hermosa chispa divina, según la Oda a la alegría de Friedrich Schiller, que Beethoven incluyó en su Novena Sinfonía, estrenada un día como hoy de 1824."
+  ],
+  [
+   "Nombre de mujer al revés.",
+   "Línea de la fantasía."
+  ],
+  [
+   "Consienten."
+  ],
+  [
+   "Abría.",
+   "Moda."
+  ],
+  [
+   "Así está escrito.",
+   "Cuevas de Osuna."
+  ]
+ ],
+ "verticales": [
+  [
+   "El escritor francés Pierre Benoit (1886-1962) se lamentaba, no haberlos cometido en la juventud, sino de no poder volver a hacerlos en la vejez."
+  ],
+  [
+   "Coronar.",
+   "Centésimo primero."
+  ],
+  [
+   "Letras rolas, al revés.",
+   "No es más que un hasta luego, al revés."
+  ],
+  [
+   "Argón.",
+   "Plan de acción."
+  ],
+  [
+   "Medieval.",
+   "Un canal de cine."
+  ],
+  [
+   "Para el novelista, dramaturgo, libretista de operetas y ópera francés Ludovic Halévy, quien murió un día como hoy de 1908, su ausencia es buena."
+  ],
+  [
+   "Agencia de noticias.",
+   "Sucesor de Moisés y conquistador de Canaán."
+  ],
+  [
+   "Película sobre el perico.",
+   "Diferencia de opiniones."
+  ],
+  [
+   "Pariente que opina.",
+   "Para Umberto Eco es una máquina para generar interpretaciones."
+  ],
+  [
+   "Escruta al contrario.",
+   "Sacerdote que persiguió a Jesús."
+  ]
+ ],
+ "solucion": [
+  "DESAFIANTE",
+  "ISERE#PAIS",
+  "SCR#UN#TAP",
+  "PARADOJA#I",
+  "ALEGATO#NA",
+  "RA#ELISEO#",
+  "ARON#CURVA",
+  "T#ADHIEREN",
+  "ECHABA#OLA",
+  "SIC#OSERAS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

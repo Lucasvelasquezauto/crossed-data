@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-06-18",
+ "cuadricula": [
+  "..........",
+  ".....#....",
+  "...#......",
+  "....#.....",
+  "..#.....#.",
+  ".......#..",
+  ".#..#.....",
+  ".........#",
+  "..#.......",
+  "....#....."
+ ],
+ "horizontales": [
+  [
+   "Alegre con coplas de dolores."
+  ],
+  [
+   "Despedida del que no se quiere despedir.",
+   "Efímero partido revolucionario que Jorge Eliecer Gaitán creó en 1933."
+  ],
+  [
+   "Impar en inglés.",
+   "Detenerse."
+  ],
+  [
+   "Fresco en inglés y revés.",
+   "Para el escritor, poeta y filósofo gringo Henry David Thoreau (1817-1862) puede definirse como el lugar que los hombres evitan."
+  ],
+  [
+   "Osmio.",
+   "Jaime, notable torero español de los años 60s que, de un infarto, murió en Bogotá en el 2022."
+  ],
+  [
+   "Ataque de uno.",
+   "oiciremA."
+  ],
+  [
+   "Ocampo Urbano.",
+   "Fuerte de cabeza."
+  ],
+  [
+   "Canción, que tiene el record de arreglos y transmisiones, compuesta or Paul McCartney, quien nació un día como hoy de 1942."
+  ],
+  [
+   "Juega en Santa Fe.",
+   "Arrugado de cabeza."
+  ],
+  [
+   "Ácido en inglés.",
+   "Honra."
+  ]
+ ],
+ "verticales": [
+  [
+   "Figuras que consisten en ponpr dichos o discursos en bocas de personas muertas."
+  ],
+  [
+   "Aspera, desigual.",
+   "iBravo!."
+  ],
+  [
+   "Unidad para medir la inteligencia.",
+   "Aviso clasificado de interrupción."
+  ],
+  [
+   "Bueno de Preciado.",
+   "Responsable a medias."
+  ],
+  [
+   "Jurgo en inglés.",
+   "CI en inglés.",
+   "Ester Díaz."
+  ],
+  [
+   "Perita en seguros."
+  ],
+  [
+   "Para el Nobel de Literatura portugués José Saramago, quien murió un día como hoy de 2010, cuando ella se acaba empieza la vejez."
+  ],
+  [
+   "Nuestras faldas.",
+   "Mitológico ladrón de vacas."
+  ],
+  [
+   "Menú de estaciones.",
+   "Luis Carlos, cantante barranquillero de los 40s."
+  ],
+  [
+   "Transportar.",
+   "Estira."
+  ]
+ ],
+ "solucion": [
+  "INDELICADA",
+  "DUELO#UNIR",
+  "ODD#TARDAR",
+  "LOOC#CIELO",
+  "OS#OSTOS#B",
+  "PATATUS#MA",
+  "E#OU#AICER",
+  "YESTERDAY#",
+  "AS#ODIACED",
+  "SOUR#ADORA"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

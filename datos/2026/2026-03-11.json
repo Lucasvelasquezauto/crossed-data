@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-03-11",
+ "cuadricula": [
+  "..........",
+  ".......#..",
+  "....#.....",
+  "..#.......",
+  "......#...",
+  ".#......#.",
+  "...#.....#",
+  ".......#..",
+  ".....#....",
+  "....#....."
+ ],
+ "horizontales": [
+  [
+   "Engañado, imprudente, perplejo."
+  ],
+  [
+   "Preámbulo rebuscado.",
+   "1.0, la en inglés."
+  ],
+  [
+   "Hambre.",
+   "Rajarse, correrse."
+  ],
+  [
+   "Elsa Mora.",
+   "Relativo a la cabra."
+  ],
+  [
+   "Me voy pa 'allá, que la Sonora Matancera cambió por La Habana, el amor de Carmela me va a matar, dice la canción del barranquillero José María Peñaranda, quien nació un día como hoy de 1907.",
+   "Tribunal deportivo."
+  ],
+  [
+   "Piso del próximo piso."
+  ],
+  [
+   "País árabe que participó en los olímpicos de Roma en 1960, revés.",
+   "Hija del bufón Rigoletto, quien víctima de la maldición del conde Monterone, ayudo a raptar y luego asesinar, según la historia de la ópera de Giuseppe Verdi, estrenada un día como hoy de 1851."
+  ],
+  [
+   "Público.",
+   "Cuna de Abraham."
+  ],
+  [
+   "Sabiduría con nombre de mujer.",
+   "El mejor para la oposición."
+  ],
+  [
+   "Probad.",
+   "Repetido."
+  ]
+ ],
+ "verticales": [
+  [
+   "Así tiene que ser el primer, e intuitivo, borrador de una obra para que resulte trabajada y bien estructurada, dice el escritor gringo Christopher Rice, quien nació un día como hoy de 1978."
+  ],
+  [
+   "Libre.",
+   "Cama de piedra, al revés."
+  ],
+  [
+   "Día.",
+   "Valor de uno."
+  ],
+  [
+   "Atrevido.",
+   "Héroe español."
+  ],
+  [
+   "Ve.",
+   "Atendía."
+  ],
+  [
+   "Para el poeta italiano Torquato Tasso, quien nació un día como hoy de 1544, es lo que da el amigo en los problemas."
+  ],
+  [
+   "Tirar en el agua.",
+   "Pronombre."
+  ],
+  [
+   "Parte de la mujer.",
+   "Posesivo."
+  ],
+  [
+   "Blanco superior.",
+   "Nombre que es renombre."
+  ],
+  [
+   "También.",
+   "Función."
+  ]
+ ],
+ "solucion": [
+  "DESPISTADO",
+  "EXORDIO#IT",
+  "FILO#MAMAR",
+  "EM#CAPRINO",
+  "CATACA#TAS",
+  "T#AZOTEA#I",
+  "UAR#GILDA#",
+  "OFICIAL#UR",
+  "SOFIA#OTRO",
+  "OSAD#USUAL"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

@@ -1,0 +1,118 @@
+{
+ "fecha": "2026-01-22",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  "..#.......",
+  "........#.",
+  "....#.....",
+  "..........",
+  ".#....#...",
+  ".......#..",
+  "..#.......",
+  ".....#...."
+ ],
+ "horizontales": [
+  [
+   "Cura de hábitos negros que la Iglesia no sólo defiende sino que alienta."
+  ],
+  [
+   "Finales de los millonarios.",
+   "Benigno al contrario."
+  ],
+  [
+   "Primogénito de Judá que Dios mató por estar echando sus tiros al aire.",
+   "Servicio personalizado irrepetible."
+  ],
+  [
+   "Futuro cercano."
+  ],
+  [
+   "La marca de la Victoria, al revés.",
+   "Cuadrar la balanza, al contrario."
+  ],
+  [
+   "Para el filósofo y estadista británico, uno de los pioneros del pensamiento científico moderno, sir Francis Bacon, quien nació un día como hoy de 1561, a ella sólo se la domina obedeciéndola."
+  ],
+  [
+   "Arrancan.",
+   "Llamada de atención."
+  ],
+  [
+   "Critica aplaudiendo.",
+   "Titanio."
+  ],
+  [
+   "Partido conservador.",
+   "Muda."
+  ],
+  [
+   "Impoluta.",
+   "Santas que no hacen milagros."
+  ]
+ ],
+ "verticales": [
+  [
+   "Cura que no se ha ordenado."
+  ],
+  [
+   "Final de la búsqueda.",
+   "Atormenté."
+  ],
+  [
+   "Níquel.",
+   "Salitre."
+  ],
+  [
+   "Linda y hechicera."
+  ],
+  [
+   "Aseada en inglés y revés, uf.",
+   "Entenderá los apuntes."
+  ],
+  [
+   "Para el poeta y revolucionario inglés, considerado uno de los escritores más versátiles e importantes del Romanticismo, Lord Byron, quien nació un día como hoy de 1788, ella crece con la levadura del miedo."
+  ],
+  [
+   "Torete.",
+   "Mismamente."
+  ],
+  [
+   "Los tienen, y muchos, los grandes amores que me gustan a mí.",
+   "Tomás Reyes."
+  ],
+  [
+   "Tercero.",
+   "Piso de próximo piso."
+  ],
+  [
+   "Deserciones de la escuela para no graduarse en ella."
+  ]
+ ],
+ "solucion": [
+  "PENITENCIA",
+  "RUINAS#OIP",
+  "ER#SEPELIO",
+  "VENIDERO#S",
+  "EKIN#RARAT",
+  "NATURALEZA",
+  "C#RAEN#SOS",
+  "IRONIZA#TI",
+  "OO#TRASTEA",
+  "NIVEA#IRAS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

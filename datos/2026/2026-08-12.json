@@ -1,0 +1,124 @@
+{
+ "fecha": "2026-08-12",
+ "cuadricula": [
+  ".......#..",
+  "..........",
+  "..#.......",
+  "....#..#..",
+  "......#..#",
+  "..#.......",
+  ".#..#.....",
+  "...#......",
+  ".....#....",
+  ".......#.."
+ ],
+ "horizontales": [
+  [
+   "El Premio Nobel de Literatura, el dramaturgo español Jacinto Benavente, quien nació un día como hoy de 1866, decía que a él hay que temerle cuando tenga la razón.",
+   "Nombre de hombre."
+  ],
+  [
+   "Para el poeta argentino Hamlet Lima Quintana (1923-2002) son las personas que con solo abrir la boca llegan hasta todos los límites del alma, alimentan una flor, inventan sueños, hacen cantar el vino en las tinajas y se quedan después, como si nada."
+  ],
+  [
+   "Cobre.",
+   "Víctima de bolillo."
+  ],
+  [
+   "Estado gringo con capital Salt Lake City.",
+   "Ir en inglés.",
+   "Telurio."
+  ],
+  [
+   "Levantar.",
+   "Armando Ocampo."
+  ],
+  [
+   "Sodio.",
+   "Competente."
+  ],
+  [
+   "Punto final.",
+   "Postre con mensaje subliminal al revés."
+  ],
+  [
+   "Magnicida de película.",
+   "Mata que dizque es buena hasta para la suerte."
+  ],
+  [
+   "Golpe a las cinco, a las cinco en punto de la tarde.",
+   "Abrigo."
+  ],
+  [
+   "Muerta de ganas.",
+   "ICE de Hitler."
+  ]
+ ],
+ "verticales": [
+  [
+   "Coincidencias, peleas y pechugones."
+  ],
+  [
+   "Indefinida.",
+   "Ente que crea estados que no creen en él."
+  ],
+  [
+   "oireC.",
+   "Plata.",
+   "Llegué."
+  ],
+  [
+   "Hippie.",
+   "oireC."
+  ],
+  [
+   "Igual en prefijo.",
+   "Segundo.",
+   "Ahora es Colpensiones, patas arriba."
+  ],
+  [
+   "Corrupción castigada con la pérdida de la mano."
+  ],
+  [
+   "Amanecer.",
+   "Cuerda sin nudos."
+  ],
+  [
+   "Inocencia de Uribe.",
+   "Jagüero que es zaguero del Cruz Azul de México, al revés."
+  ],
+  [
+   "Circulares para encauzar rebaños."
+  ],
+  [
+   "Partido socialista español.",
+   "Enardeceos."
+  ]
+ ],
+ "solucion": [
+  "ENEMIGO#PP",
+  "NECESARIAS",
+  "CU#CONTUSO",
+  "UTAH#GO#TE",
+  "ERGUIR#AO#",
+  "NA#DIESTRA",
+  "T#NO#NATAS",
+  "ROA#SABILA",
+  "ONCES#IDEO",
+  "SUICIDA#SS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

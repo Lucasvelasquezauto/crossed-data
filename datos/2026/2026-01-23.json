@@ -1,0 +1,119 @@
+{
+ "fecha": "2026-01-23",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  "...#......",
+  ".#......#.",
+  ".......#..",
+  ".....#....",
+  "..#......#",
+  "..........",
+  ".#..#.....",
+  "......#..."
+ ],
+ "horizontales": [
+  [
+   "Propiedad de la casa en el aire."
+  ],
+  [
+   "Elementos de los lenguajes de señas.",
+   "Programadora, productora, etc., de Televisión que apagó en 2024."
+  ],
+  [
+   "Bueno de Iglesias.",
+   "Consumo cuidado."
+  ],
+  [
+   "Ironías."
+  ],
+  [
+   "Para el político liberal, líder popular, Jorge Eliécer Gaitán, quien nació un día como hoy de 1898, es el período inicial de toda revolución y por eso sólo somos rebeldes, es decir inconformes.",
+   "Calcio."
+  ],
+  [
+   "Cálculo de operación.",
+   "Además."
+  ],
+  [
+   "oitiL.",
+   "Extrañas conocidas."
+  ],
+  [
+   "Puño de la manga."
+  ],
+  [
+   "Dios de los quemados.",
+   "Cantautora bogotana, premiada con un Grammy Latino, quien nació un día como mañana de 1981."
+  ],
+  [
+   "Trabajar al contrario.",
+   "Memoria."
+  ]
+ ],
+ "verticales": [
+  [
+   "Trastorno funcional que funciona con audiencia."
+  ],
+  [
+   "Animal de ocasión.",
+   "Bacano con apellido."
+  ],
+  [
+   "Salvador de Vargas.",
+   "Ventaja."
+  ],
+  [
+   "Bien visto.",
+   "Contienen."
+  ],
+  [
+   "José, poeta y dramaturgo español quien murió en Madrid un día como hoy de 1893, una de las figuras más destacadas del romanticismo español, autor del drama religioso-fantástico, Don Juan Tenorio, obra a la cual debe su fama."
+  ],
+  [
+   "Alegre.",
+   "Compongo para que salga, al revés."
+  ],
+  [
+   "Remoto que se tiene cerca."
+  ],
+  [
+   "Nada.",
+   "Pieza para unir conductos."
+  ],
+  [
+   "Sufijo de instituciones sociales.",
+   "Escritor español autor de Los árboles mueren de pie, Prohibido suicidarse en primavera, etc."
+  ],
+  [
+   "Rayas, tocas con flor.",
+   "Tío vivo."
+  ]
+ ],
+ "solucion": [
+  "HORIZONTAL",
+  "ICONOS#RTI",
+  "SAN#RACION",
+  "T#DARDOS#D",
+  "EMOCION#CA",
+  "RENAL#TRAS",
+  "IL#LLORAS#",
+  "SOPLAMOCOS",
+  "M#RA#ILONA",
+  "OPONER#RAM"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

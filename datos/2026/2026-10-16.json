@@ -1,0 +1,122 @@
+{
+ "fecha": "2026-10-16",
+ "cuadricula": [
+  "..........",
+  ".......#..",
+  "..#...#...",
+  "........#.",
+  "....#.....",
+  ".#.....#..",
+  ".........#",
+  "..#.......",
+  "...#..#...",
+  ".....#...."
+ ],
+ "horizontales": [
+  [
+   "Desequilibrio."
+  ],
+  [
+   "Servicio a cargo la deuda.",
+   "Norma Casas."
+  ],
+  [
+   "Preposición.",
+   "Todo en inglés.",
+   "Integro."
+  ],
+  [
+   "Para el físico y poeta francés Gaston Bachelard, quien murió un día como hoy de 1962, ellas son la estética de la inteligencia."
+  ],
+  [
+   "«A distancia» en prefijo y al revés.",
+   "Solemne."
+  ],
+  [
+   "Animal con el que Uribe se carga cuando se acuerda de Cepeda.",
+   "Iridio."
+  ],
+  [
+   "Quien no sabe compartir carece de ellas, dice el escritor francés Marc Levy, quien nació un día como hoy de 1961."
+  ],
+  [
+   "\"Voy a pensarlo\".",
+   "Región francesa que a ratos fue alemana."
+  ],
+  [
+   "Tribunal deportivo.",
+   "Se solidariza con Chocó.",
+   "Televisión de Iberoamérica y Argentina."
+  ],
+  [
+   "Alegre.",
+   "Tiradores."
+  ]
+ ],
+ "verticales": [
+  [
+   "Pasado indicativo del futuro."
+  ],
+  [
+   "Persona que llega tarde a su entierro.",
+   "Hijo y nieto de Lot."
+  ],
+  [
+   "Cociente intelectual.",
+   "Avizore de cabeza.",
+   "Estroncio."
+  ],
+  [
+   "Física nuclean"
+  ],
+  [
+   "Musa de la Historia, al revés.",
+   "Icónica película de Rita Hayworth de 1946."
+  ],
+  [
+   "Para los criollos blancos, como Bolívar, así era la clase de los pardos, formada de mulatos y mestizos, a la que pertenecía el invicto prócer venezolano Manuel Piar, a quien el Libertador fusiló, un día como hoy de 1817, tras un juicio parcializado."
+  ],
+  [
+   "Americio.",
+   "Mecanismo de relojes."
+  ],
+  [
+   "Emplea.",
+   "Noticias."
+  ],
+  [
+   "Posada en inglés.",
+   "Médica de carrera."
+  ],
+  [
+   "Admitir.",
+   "Sistema de subsidios para hacendados rejodidos."
+  ]
+ ],
+ "solucion": [
+  "PSICOPATIA",
+  "REQUIEM#NC",
+  "EN#ALL#UNO",
+  "CIENCIAS#G",
+  "ELET#GRAVE",
+  "D#TIGRE#IR",
+  "EMOCIONES#",
+  "NO#ALSACIA",
+  "TAS#DA#OTI",
+  "EBRIA#ASAS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

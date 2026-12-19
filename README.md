@@ -13,6 +13,7 @@ Los crucigramas son obra de **Alejandro Rivas** ([@crucigramese](https://x.com/c
 | `index.json` | Lista de fechas disponibles y las rutas de cada archivo. La app empieza por aquí. |
 | `crucigramas/AAAA/AAAA-MM-DD.png` | Recorte del crucigrama (números de fila, cuadrícula y pistas), en 16 grises. Mismo formato que los recortes manuales de la app. |
 | `respuestas/AAAA/AAAA-MM-DD.json` | Respuestas de ese crucigrama, la cuadrícula y si se verificó. |
+| `datos/AAAA/AAAA-MM-DD.json` | Lo que descarga la app: cuadrícula, pistas ya separadas por definición y solución por casilla. Se genera con `tools/datos.py`. |
 | `work/*.txt` | Transcripción de las respuestas tal como aparecen impresas, por libro. Es la fuente de los JSON. |
 | `tools/` | Scripts para extraer, validar y publicar cada mes. |
 
@@ -68,3 +69,27 @@ Requisitos: Python con `numpy`, `Pillow` y `playwright`, más Google Chrome inst
 - Los libros de octubre y noviembre traen la fecha impresa en casi todas las páginas. Las de las primeras páginas de octubre no se ven, y se dedujeron por el orden (21 páginas = 21 días hábiles sin el festivo del 12 de octubre).
 - El libro de diciembre se actualiza durante el mes: se vuelve a procesar al cerrar.
 - La página del 7 de diciembre trae impreso "2027"; es una errata del autor.
+
+
+## Datos para la app (`datos/`)
+
+```json
+{
+ "fecha": "2026-12-02",
+ "cuadricula": ["....#.....", "..."],
+ "horizontales": [["Definición de la palabra 1", "Definición de la palabra 2"], "..."],
+ "verticales": [["..."], "..."],
+ "solucion": ["PREJUICIOS", "LADEAN#LOE", "..."],
+ "alternativas": ["..........", "..."],
+ "conflictos": 0,
+ "verificado": true
+}
+```
+
+- `horizontales` / `verticales`: una lista por fila o columna, con una definición por cada palabra de 2+ letras, en el orden en que aparecen. Salen del OCR de Windows (`tools/ocr_pistas.ps1`) sobre la imagen del crucigrama.
+- `solucion`: la letra de cada casilla (`#` negra). Es `null` si el crucigrama no trae respuestas (23 de 190). `?` = casilla sin respuesta conocida.
+- Las respuestas de los clues "al revés" se publican en su forma normal pero en la cuadrícula van escritas al revés: `tools/datos.py` voltea cada palabra cuando eso hace que filas y columnas coincidan (y, si ningún cruce decide, cuando la pista dice "al revés", "de cabeza" o "al contrario"). Así 145 de 167 crucigramas cuadran sin discrepancias.
+- `alternativas` y `conflictos`: donde una fila y una columna aún discrepan (errores de transcripción, 22 crucigramas, 3 casillas como máximo), se guarda la letra de la palabra más fiable en `solucion` y la otra aquí como letra también válida.
+- `index.json` (versión 2) añade `datos` y `conRespuestas` a cada entrada.
+
+Para regenerarlos: `powershell -File tools/ocr_pistas.ps1 -dir crucigramas/2026 -out CARPETA_TXT` y luego `python tools/datos.py CARPETA_TXT .`

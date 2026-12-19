@@ -1,0 +1,119 @@
+{
+ "fecha": "2026-02-25",
+ "cuadricula": [
+  "..........",
+  ".....#....",
+  "...#.....#",
+  "....#.....",
+  "......#...",
+  ".#........",
+  ".....#..#.",
+  "..........",
+  "..#.......",
+  ".....#...."
+ ],
+ "horizontales": [
+  [
+   "Una piedra en el camino que enseña que no hay que llegar primero, sino que hay que saber llegar."
+  ],
+  [
+   "Máximo común divisor de la unidad.",
+   "Unidad para medir la inteligencia."
+  ],
+  [
+   "Naturaleza.",
+   "Jugadita."
+  ],
+  [
+   "Pecado original.",
+   "Fruto rebuscado."
+  ],
+  [
+   "Equipo en el que jugó y con el que debutó como técnico el uruguayo Gerardo Pelusso, quien nació un día como hoy de 1954, ganador con Santa Fe de la Copa Suramericana en el 2015.",
+   "Dejo patas arriba."
+  ],
+  [
+   "Tendido."
+  ],
+  [
+   "Machaco.",
+   "Luis Franco."
+  ],
+  [
+   "Escatimabas."
+  ],
+  [
+   "«Hágale» militar.",
+   "Sostenida, apoyada."
+  ],
+  [
+   "Impenetrable.",
+   "Periodos de la evolución."
+  ]
+ ],
+ "verticales": [
+  [
+   "Para el gringo, premio Nobel de Economía Joseph Stiglitz, quien nació en febrero de 1943, ella no genera ni crecimiento ni confianza."
+  ],
+  [
+   "Sueño en inglés.",
+   "Eche a perder."
+  ],
+  [
+   "Cabezas que derrocamos en el cambio histórico."
+  ],
+  [
+   "oilireB.",
+   "Avisos de cambio."
+  ],
+  [
+   "Referencia abreviada.",
+   "Relativa al eco, uf."
+  ],
+  [
+   "Acosta Cantor.",
+   "\"Sólo eso me faltaba\"."
+  ],
+  [
+   "Conspiré al contrario.",
+   "Saca al contrario."
+  ],
+  [
+   "Para el dramaturgo gringo, dos veces ganador el premio Pulitzer, cuyas obras han sido llevadas muchas veces al cine, Tennessee Williams, quien murió un día como hoy de 1983, es la única defensa contra la traición."
+  ],
+  [
+   "Edición al revés.",
+   "Sufijo de golpes y contenidos."
+  ],
+  [
+   "Una nota de pecho.",
+   "Unas viejas que hablan mal de uno si se les presta atención."
+  ]
+ ],
+ "solucion": [
+  "ADVERSIDAD",
+  "URIBE#DEDO",
+  "SER#FARSA#",
+  "TARA#LUCRO",
+  "EMELEC#OIF",
+  "R#YACIENTE",
+  "ITERO#LF#N",
+  "DISMINUIAS",
+  "AR#ACODADA",
+  "DENSA#ERAS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

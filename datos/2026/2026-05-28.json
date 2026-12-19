@@ -1,0 +1,122 @@
+{
+ "fecha": "2026-05-28",
+ "cuadricula": [
+  "..........",
+  "...#...#..",
+  "..........",
+  ".....#....",
+  "...#....#.",
+  "......#...",
+  ".#..#.....",
+  "..#.....#.",
+  ".......#..",
+  "....#....."
+ ],
+ "horizontales": [
+  [
+   "Improcedente."
+  ],
+  [
+   "Repercusión al contrario.",
+   "Ocasión.",
+   "Primer nombre de do."
+  ],
+  [
+   "Para el escritor gringo André Dubus (1936-1999), es un componente de la timidez: la creencia de que a los demás les importa nuestra forma de actuar."
+  ],
+  [
+   "Para el psicólogo y psiquiatra austriaco Alfred Adler, quien murió un día como hoy de 1937, es la revelación simbólica del problema vital de un individuo, uf.",
+   "Recta."
+  ],
+  [
+   "Padre de la Cruz.",
+   "Equipo en inglés."
+  ],
+  [
+   "Equivoquen al revés.",
+   "Humana."
+  ],
+  [
+   "Aida Infante.",
+   "Nombre para tomar."
+  ],
+  [
+   "1.0, la en inglés.",
+   "Linaje."
+  ],
+  [
+   "Extasis.",
+   "Erbio."
+  ],
+  [
+   "Orden.",
+   "Bien para el genio."
+  ]
+ ],
+ "verticales": [
+  [
+   "Malcriada."
+  ],
+  [
+   "Cualquier planta cuyo tallo es tan corto que parece que no lo tiene.",
+   "Bonos de deuda pública."
+  ],
+  [
+   "Ciudad colombiana en la que vivió exiliado Fuad Jorge Jury, el actor, director de cine, compositor y cantante argentino, más conocido como Leonardo Favio, quien nació un día como hoy de 1938.",
+   "Dativo de él y ella."
+  ],
+  [
+   "Clara Ñustes.",
+   "Cascajo o residuos de obra."
+  ],
+  [
+   "Doctor a quien todo le sucede a sus espaldas.",
+   "Rico Rincón."
+  ],
+  [
+   "Así está escrito, de cabeza.",
+   "Un arbusto que huele rico, al contrario."
+  ],
+  [
+   "Puerto de Israel.",
+   "Sábila."
+  ],
+  [
+   "Un aforismo del escritor argentino José Narosky (1930-10000) no lo es quien se emociona con lo que lo es."
+  ],
+  [
+   "Hunde.",
+   "Inocencia de Uribe.",
+   "Estados sueltos."
+  ],
+  [
+   "Problema."
+  ]
+ ],
+ "solucion": [
+  "CAPRICHOSA",
+  "OCE#DIA#UT",
+  "NARCISISMO",
+  "SUEÑO#FIEL",
+  "ELI#TEAM#L",
+  "NERRAM#PIA",
+  "T#AL#SALUD",
+  "IT#PROLE#E",
+  "DELIRIO#ER",
+  "ASEO#DESEO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "...N......",
+  "..........",
+  "..........",
+  "...I......",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 2
+}

@@ -1,0 +1,122 @@
+{
+ "fecha": "2026-04-06",
+ "cuadricula": [
+  "..........",
+  "...#......",
+  "....#..#..",
+  "..#.......",
+  ".........#",
+  ".#......#.",
+  "..#..#....",
+  "......#...",
+  "..........",
+  "....#....."
+ ],
+ "horizontales": [
+  [
+   "Género literario creado por Ramón del Valle-lnclán, en el que se deforma la realidad, recargando sus rasgos grotescos, sometiendo a una elaboración muy personal el lenguaje coloquial y desgarrado."
+  ],
+  [
+   "Hogar.",
+   "Trabaja como mula."
+  ],
+  [
+   "Vestir en inglés y revés.",
+   "Antimonio.",
+   "Galio."
+  ],
+  [
+   "Disco compacto.",
+   "Siniestras."
+  ],
+  [
+   "Para el economista y filósofo escocés, James Mill, quien nació un día como hoy de 1773, de su correcta constitución depende toda bondad del gobierno."
+  ],
+  [
+   "Callas al contrario."
+  ],
+  [
+   "Río ruso.",
+   "oicnortsE.",
+   "Estrella en inglés."
+  ],
+  [
+   "Pasan la bola al contrario.",
+   "Siente."
+  ],
+  [
+   "Cubierta."
+  ],
+  [
+   "Espantar en inglés.",
+   "Efímero técnico inglés de Santa Fe en 1973."
+  ]
+ ],
+ "verticales": [
+  [
+   "No hay nada mas elocuentes que ellas, decía Shakespeare."
+  ],
+  [
+   "Toro manchado en negro, blanco y colorado.",
+   "Tipo de pastel vietnamita, uf."
+  ],
+  [
+   "Ventaja.",
+   "Neptunio.",
+   "Duración de las cosas eternas."
+  ],
+  [
+   "Canción de ABBA con la que Suecia ganó, un día como hoy de 1974, Eurovisión."
+  ],
+  [
+   "omorC.",
+   "Recipiente para fundiciones."
+  ],
+  [
+   "Para el escritor francés Nicolas de Chamfort, quien nació un día como hoy de 1741, ella nos hace vivir, mientras que la sabiduría solo nos permite perdurar.",
+   "Empresa de telecomunicaciones de Bogotá, revés."
+  ],
+  [
+   "Picas.",
+   "Olga Vela."
+  ],
+  [
+   "Níquel.",
+   "Mandataria."
+  ],
+  [
+   "Prendas de corte.",
+   "Letra hebrea, uf."
+  ],
+  [
+   "Argentinos eliminados.",
+   "Las galletas perfectas."
+  ]
+ ],
+ "solucion": [
+  "ESPERPENTO",
+  "LAR#CAMION",
+  "EROW#SB#GA",
+  "CD#ACIAGAS",
+  "CONTROLES#",
+  "I#PEINAS#O",
+  "OB#RS#STAR",
+  "NAELOB#OYE",
+  "ENVOLTORIO",
+  "SHOO#EVANS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-06-03",
+ "cuadricula": [
+  "..........",
+  ".......#..",
+  "...#....#.",
+  "..#.......",
+  ".........#",
+  ".#...#....",
+  "...#......",
+  "......#...",
+  ".......#..",
+  ".....#...."
+ ],
+ "horizontales": [
+  [
+   "Tiempo que se vuelve oro."
+  ],
+  [
+   "Sensible.",
+   "\"Bésame mucho'"
+  ],
+  [
+   "Lía Ramos.",
+   "Bolsa de jugadores."
+  ],
+  [
+   "Sol y radio.",
+   "Apellido materno de Marco Coll el futbolista barranquillero que anotó, un día como hoy de 1962, el único gol olímpico mundialista."
+  ],
+  [
+   "El periodista y escritor gringo, Anderson Cooper, quien nació un día como hoy de 1967, dice que ella, no es un plan."
+  ],
+  [
+   "Es un grupo empresarial de transmisión de energía, concesionaria vial y de gestión de tecnologías de telecomunicaciones.",
+   "Mujer que uno se come jugando."
+  ],
+  [
+   "Gestapo de Trump.",
+   "Comerciante en inglés."
+  ],
+  [
+   "Una enfermedad infecciosa viral transmitida por mosquitos del género Aedes.",
+   "Ente para manejar la infraestructura."
+  ],
+  [
+   "Reverencia.",
+   "Tantalio."
+  ],
+  [
+   "Jaculatoria de procesiones.",
+   "La evidencia invisible, decía Victor Hugo."
+  ]
+ ],
+ "verticales": [
+  [
+   "Sombras."
+  ],
+  [
+   "Observas.",
+   "Fomenta."
+  ],
+  [
+   "Candela.",
+   "Acaricie."
+  ],
+  [
+   "Extraterrestre.",
+   "Bonos de deuda pública.",
+   "Conseguir en inglés."
+  ],
+  [
+   "Para el influyente escritor checo, Franz Kafka, quien murió un día como hoy de 1924, ella es siempre una expedición a la verdad."
+  ],
+  [
+   "Carga.",
+   "Atender al contrario."
+  ],
+  [
+   "Raya.",
+   "«Tendencia» en prefijo."
+  ],
+  [
+   "Insolente, engreída y rebelde."
+  ],
+  [
+   "Osmio.",
+   "El escritor gringo e inglés, T. S. Eliot (1888-1965) decía que el mundo no termina con una explosión sino con uno así."
+  ],
+  [
+   "Fenómeno delicado con apellido delicado.",
+   "Jhon extremo."
+  ]
+ ],
+ "solucion": [
+  "ANTELACION",
+  "POETICO#SI",
+  "ATA#TULA#Ñ",
+  "RA#TESILLO",
+  "ESPERANZA#",
+  "C#ISA#DAMA",
+  "ICE#TRADER",
+  "DENGUE#ANI",
+  "OBSERVA#TA",
+  "SAETA#DIOS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

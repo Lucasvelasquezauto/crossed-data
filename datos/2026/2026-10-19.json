@@ -1,0 +1,119 @@
+{
+ "fecha": "2026-10-19",
+ "cuadricula": [
+  "..........",
+  "........#.",
+  "..#.......",
+  "....#....#",
+  ".......#..",
+  "..........",
+  "...#......",
+  ".#...#....",
+  "......#...",
+  "...#......"
+ ],
+ "horizontales": [
+  [
+   "Tráfico de primera."
+  ],
+  [
+   "Animal de todos los platos."
+  ],
+  [
+   "Helena Botero.",
+   "Ninfa, de Doris hija, la más bella adora,/ que vio el reino de la espuma/... es su nombre y dulce en ella/ el terno Venus de sus Gracias suma/... según la fábula de Luis de Góngora y Argote."
+  ],
+  [
+   "Oclusión intestinal.",
+   "Bernal Corredor."
+  ],
+  [
+   "Hurtado de Vivas.",
+   "Tecnecio."
+  ],
+  [
+   "Según el político y punzante escritor irlandés apasionado fustigador, a través del humor, de la locura y la arrogancia del hombre, Jonathan Swift, quién murió un día como hoy de 1745, es la madre de la devoción."
+  ],
+  [
+   "Sebastian, semifondista inglés de los 80s.",
+   "Escueta y llevada, de cabeza."
+  ],
+  [
+   "Universidad santandereana, de cabeza.",
+   "Permaneceré."
+  ],
+  [
+   "Física de la luz.",
+   "Rotura."
+  ],
+  [
+   "«Reciente» en prefijo.",
+   "Delantero santandereano de Chile 62."
+  ]
+ ],
+ "verticales": [
+  [
+   "Embarazo vergonzoso."
+  ],
+  [
+   "Cicatriz de la independencia.",
+   "Consonante."
+  ],
+  [
+   "Hijo de Cucha.",
+   "Cortissoz con pista y Sábato con túnel."
+  ],
+  [
+   "Vendedor de compañía.",
+   "Segundo."
+  ],
+  [
+   "Ferrer de Alcocer.",
+   "Vibrador con lecho."
+  ],
+  [
+   "Según el poeta y músico brasilero, Vinícius de Moraes, quien nació un día como hoy de 1913, incluso un amor no correspondido es mejor que ella.",
+   "Era anterior."
+  ],
+  [
+   "Apetito siempre tienen acabando de comer."
+  ],
+  [
+   "Letra griega.",
+   "Despejado en inglés."
+  ],
+  [
+   "Principio de la partida."
+  ],
+  [
+   "Liga gringa en pretemporada.",
+   "Aguantas."
+  ]
+ ],
+ "solucion": [
+  "CONGESTION",
+  "OMNIVORO#B",
+  "HB#GALATEA",
+  "ILEO#EGAN#",
+  "BIRLADO#TC",
+  "IGNORANCIA",
+  "COE#ADALEP",
+  "I#SIU#SERE",
+  "OPTICA#ARA",
+  "NEO#ACEROS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

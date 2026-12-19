@@ -1,0 +1,119 @@
+{
+ "fecha": "2026-03-12",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  "..#.......",
+  ".......#..",
+  ".#........",
+  ".........#",
+  "....#...#.",
+  "..#.......",
+  ".....#....",
+  "......#..."
+ ],
+ "horizontales": [
+  [
+   "Encontrado y tapado."
+  ],
+  [
+   "Se presta con finca.",
+   "Honre."
+  ],
+  [
+   "Segunda parte de la Biblia.",
+   "Rastreros."
+  ],
+  [
+   "Asegurarla.",
+   "Radón."
+  ],
+  [
+   "Para el filósofo irlandés George Berkeley, quien nació un día como hoy de 1685, él es un ser simple, indiviso y activo que en cuanto percibe las ideas se llama entendimiento y en cuanto las produce y opera sobre ellas, se llama voluntad."
+  ],
+  [
+   "Hierba, considerada maleza por las heridas que produce en el ganado, que da nombre a un importante páramo de Boyacá."
+  ],
+  [
+   "La sangre de los dioses.",
+   "¿Quién llama y por qué a cobrar?."
+  ],
+  [
+   "Diana Uribe.",
+   "Polas azules."
+  ],
+  [
+   "Bombillo de nombre.",
+   "SIDA en inglés."
+  ],
+  [
+   "Indígena gringo.",
+   "Sufijo para indicar procedencia."
+  ]
+ ],
+ "verticales": [
+  [
+   "Necesidad."
+  ],
+  [
+   "Compre.",
+   "Emplea."
+  ],
+  [
+   "Rosario Vela.",
+   "Nota infamante.",
+   "Bien común."
+  ],
+  [
+   "Juez central."
+  ],
+  [
+   "Desnuda.",
+   "\"La gringa está reacia\"."
+  ],
+  [
+   "Para el novelista, poeta, dramaturgo, periodista, militar y político italiano Gabriele D'Annunzio, quien nació un día como hoy de 1863, ella es una esclava cuya obligación es obedecer."
+  ],
+  [
+   "Región que Finlandia terminó cediendo, casi en su totalidad, a la URSS, un día como hoy de 1940, en un canalla tratado de paz."
+  ],
+  [
+   "Tenía en inglés y revés.",
+   "Crítica al contrario."
+  ],
+  [
+   "Código de silencio de la mafia siciliana.",
+   "Nosotros."
+  ],
+  [
+   "Familia con más victorias en las 500 millas de Indianápolis, al revés.",
+   "Una bomba."
+  ]
+ ],
+ "solucion": [
+  "MURMURADOR",
+  "ENVASE#AME",
+  "NT#GUACHES",
+  "DECIRLA#KN",
+  "I#ESPIRITU",
+  "CORTADERA#",
+  "ICOR#ALO#E",
+  "DU#ANDINAS",
+  "APODO#AIDS",
+  "DAKOTA#ANO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "........R.",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 1
+}

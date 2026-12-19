@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-12-09",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  "...#....#.",
+  ".#........",
+  "......#...",
+  "..#.......",
+  ".......#..",
+  ".....#...#",
+  "....#.....",
+  ".........."
+ ],
+ "horizontales": [
+  [
+   "Árbol venenoso e irritante, que levanta ampollas, y reacciones alérgicas, en la piel similares a quemaduras y político ..."
+  ],
+  [
+   "igualito Se duerme sobre los laureles.",
+   "Tour para ver y jugar tenis."
+  ],
+  [
+   "Malla en inglés.",
+   "Siempre en inglés."
+  ],
+  [
+   "Contestan, contestan y contestan."
+  ],
+  [
+   "Para el poeta inglés John Milton, quien nació un día como hoy de 1608, es el residuo de los designios.",
+   "También."
+  ],
+  [
+   "Preposición.",
+   "Bonita de Boyacá."
+  ],
+  [
+   "Falsos de falsos positivos.",
+   "Artículo."
+  ],
+  [
+   "Pene.",
+   "Actor cubano de cabeza."
+  ],
+  [
+   "Manzana podrida.",
+   "Simulación de aviones."
+  ],
+  [
+   "Desobedecer."
+  ]
+ ],
+ "verticales": [
+  [
+   "No es na', ni chicha ni limoná, icaramba zamba su dignidad!, cantaba Víctor Jara y aquí Ana y Jaime."
+  ],
+  [
+   "Edad en inglés.",
+   "Inoperancia, desgobierno en inglés."
+  ],
+  [
+   "Fomenta.",
+   "Cuento largo para cortar."
+  ],
+  [
+   "Zoilo Estupiñán.",
+   "Tino, discernimiento al revés."
+  ],
+  [
+   "Según el músico, compositor y cantante salsero chocoano, fundador del Grupo Niche, Jairo Varela, quien nació un día como hoy de 1949, es más bonita cuando nos olvidamos que hace mucho, pero mucho, rato amaneció."
+  ],
+  [
+   "Armador.",
+   "Armando Infante."
+  ],
+  [
+   "Estados sueltos.",
+   "Volcán de Costa Rica, de cabeza."
+  ],
+  [
+   "Mora de Vivas.",
+   "Código constitucional."
+  ],
+  [
+   "oilaT.",
+   "Fortaleza que debe tener el débil."
+  ],
+  [
+   "Trabajaban al contrario.",
+   "Doctor."
+  ]
+ ],
+ "solucion": [
+  "MANZANILLO",
+  "AGUEVA#ATP",
+  "NET#EVER#O",
+  "O#RENIEGAN",
+  "SUERTE#ASI",
+  "EN#TURISTA",
+  "ARTEROS#UN",
+  "DUELA#OAC#",
+  "OLLA#ARDID",
+  "REACCIONAR"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".....L...."
+ ],
+ "conflictos": 1
+}

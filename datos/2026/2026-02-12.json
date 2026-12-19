@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-02-12",
+ "cuadricula": [
+  "..........",
+  ".....#....",
+  "........#.",
+  "..#.......",
+  "....#.....",
+  "...#..#...",
+  ".........#",
+  ".#...#....",
+  ".......#..",
+  "......#..."
+ ],
+ "horizontales": [
+  [
+   "Desnudas."
+  ],
+  [
+   "Profeta hebreo hacedor de prodigios.",
+   "Su amargura nos reconforta."
+  ],
+  [
+   "Convinieron."
+  ],
+  [
+   "Pedro García.",
+   "Competentes."
+  ],
+  [
+   "Compongo.",
+   "Conquista."
+  ],
+  [
+   "Sufijo que forma sustantivos colectivos, en general derivados de nombres de árboles o plantas.",
+   "Alcohol en sufijo.",
+   "Río europeo."
+  ],
+  [
+   "Para el novelista y dramaturgo francés Pierre Carlet de Chamblain de Marivaux, quien murió un día como hoy de 1763, son los devotos de los piadosos, los que edifican el mundo, a diferencia de los devotos de palabra, que enfurecen al mundo."
+  ],
+  [
+   "Tipo.",
+   "Unidad de archivo."
+  ],
+  [
+   "Vecina.",
+   "Americio."
+  ],
+  [
+   "Rey acadio, conquistador de Mesopotamia.",
+   "Eslabón."
+  ]
+ ],
+ "verticales": [
+  [
+   "Según el filósofo alemán Immanuel Kant, quien murió un día como hoy de 1804, no puede quejarse por ellos quien se convierte en gusano."
+  ],
+  [
+   "Empleado, tomado, cogido y sacado.",
+   "Sol y radio."
+  ],
+  [
+   "Prefijo que significa unión.",
+   "Caballero de Bustos."
+  ],
+  [
+   "Unidad de potencia.",
+   "Manual al revés."
+  ],
+  [
+   "Desesperad.",
+   "Sustancia cuya molécula está compuesta por tres átomos de oxígeno."
+  ],
+  [
+   "Insistencia.",
+   "oimidoeN."
+  ],
+  [
+   "Señal informativa.",
+   "Liga de piernas largas."
+  ],
+  [
+   "Reina inglesa, por nueve días, legítima heredera de Eduardo VI, que fue ejecutada un día como hoy de 1554."
+  ],
+  [
+   "Alejo Falla.",
+   "Cantos que se tocan."
+  ],
+  [
+   "Estación en inglés.",
+   "Destino despreciable."
+  ]
+ ],
+ "solucion": [
+  "DESVALIJAS",
+  "ELIAS#CAFE",
+  "SENTARON#A",
+  "PG#IDONEAS",
+  "RIMO#LOGRO",
+  "EDA#OL#RIN",
+  "CORAZONES#",
+  "I#TIO#BYTE",
+  "ORIUNDA#AM",
+  "SARGON#ESE"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

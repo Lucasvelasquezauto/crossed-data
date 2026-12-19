@@ -1,0 +1,119 @@
+{
+ "fecha": "2026-02-17",
+ "cuadricula": [
+  "..........",
+  ".......#..",
+  ".....#....",
+  "...#......",
+  ".........#",
+  "..#....#..",
+  ".#........",
+  "....#.....",
+  "...#....#.",
+  ".........."
+ ],
+ "horizontales": [
+  [
+   "Araña que un triunfo no alcanzado me recuerda."
+  ],
+  [
+   "Escuela.",
+   "Río ruso."
+  ],
+  [
+   "Apellido que usaba Eva.",
+   "Rey que se quema un día como hoy de todos los años."
+  ],
+  [
+   "Viejo en inglés.",
+   "Triunfos no alcanzados."
+  ],
+  [
+   "Geisha protagonista de la historia, de amor y de dolor, contada en la ópera, estrenada un día como hoy de 1904, Madama Butterflay de Giacomo Puccini."
+  ],
+  [
+   "Rosa Díaz.",
+   "Viste de cabeza.",
+   "Cerio."
+  ],
+  [
+   "Fuercen."
+  ],
+  [
+   "Correspondas.",
+   "Nevera cuya fabricación Haceb congeló."
+  ],
+  [
+   "Isla griega tumba de Homero.",
+   "Oficiales del ejército turco."
+  ],
+  [
+   "Delantero de uno."
+  ]
+ ],
+ "verticales": [
+  [
+   "Para el dramaturgo, actor y poeta francés, Moliàre, quien murió un día como hoy de 1673, es un vicio que será virtud hasta cuando pase de moda (iGlup!)."
+  ],
+  [
+   "Defensor de lo que uno cree.",
+   "Unidad de tiempo geológico."
+  ],
+  [
+   "Obtuso.",
+   "Elenco en inglés."
+  ],
+  [
+   "Río suizo.",
+   "Gerentes caros."
+  ],
+  [
+   "Cura y escritor del Siglo de Oro español.",
+   "Una agencia de noticias."
+  ],
+  [
+   "Ana Infante.",
+   "A la proporción, semejanza, unión e identidad del infinito no te acercas más siendo hombre que siendo ella, decía el filósofo, teólogo, cosmólogo, matemático y poeta italiano Giordano Bruno, quien fue ejecutado por la Iglesia un día como hoy de 1600."
+  ],
+  [
+   "Sumisas, dice el optimista diccionario."
+  ],
+  [
+   "Oferta pública de acciones a socios.",
+   "Páez de la Guardia."
+  ],
+  [
+   "Dichas pasajeras."
+  ],
+  [
+   "Mandamases.",
+   "Señor de tres pies."
+  ]
+ ],
+ "solucion": [
+  "HALAGADORA",
+  "IDEARIO#OM",
+  "PARRA#MOMO",
+  "OLD#CHEPAS",
+  "CIOCIOSAN#",
+  "RD#EART#CE",
+  "E#CONMINEN",
+  "SEAS#ICASA",
+  "IOS#AGAS#N",
+  "ANTEPASADO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

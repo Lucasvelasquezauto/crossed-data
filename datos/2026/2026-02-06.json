@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-02-06",
+ "cuadricula": [
+  "..........",
+  "...#......",
+  ".....#....",
+  "....#....#",
+  "........#.",
+  ".#........",
+  "....#.....",
+  "......#...",
+  "...#...#..",
+  ".....#...."
+ ],
+ "horizontales": [
+  [
+   "Rama de la lingüística que se interesa por la influencia del contexto en la interpretación del significado."
+  ],
+  [
+   "Fabuloso pájaro de Las Mil y una noche.",
+   "Signo corporal."
+  ],
+  [
+   "Afino.",
+   "Menor con fenómeno mayor."
+  ],
+  [
+   "Cola peluda que no importa.",
+   "Censura."
+  ],
+  [
+   "Apropiada."
+  ],
+  [
+   "Ella siempre es preferible a la imbecilidad, decía el poeta nicaragüense Rubén Darío, quien muriÓ un día como hoy de 1916."
+  ],
+  [
+   "Médica rebuscada.",
+   "Tipo de cenefa y cafetera."
+  ],
+  [
+   "Plaga.",
+   "Pertenezco."
+  ],
+  [
+   "Sentir.",
+   "Enfrente.",
+   "Sodio."
+  ],
+  [
+   "Inteligente en inglés.",
+   "Bucle en inglés."
+  ]
+ ],
+ "verticales": [
+  [
+   "Para el dramaturgo italiano Carlo Goldoni, quien murió un día como hoy de 1793, es de lo que está lleno el que nunca sale de su tierra."
+  ],
+  [
+   "Ordinarios.",
+   "«Breve» en prefijo, al revés."
+  ],
+  [
+   "'Ella prueba que herir a alguien puede mejorar las cosas\"."
+  ],
+  [
+   "Asienten."
+  ],
+  [
+   "Chino grande.",
+   "iRepugnancia!.",
+   "Punto en inglés."
+  ],
+  [
+   "«Tendencia>> en prefijo.",
+   "JJ, terrateniente que en su testamento (1936), hizo mega multimillonario al \"financieramente inviable\" Hospital San Juan Dios, la Hortúa, inaugurado, otra vez, hace 50 años, al donarle la gigantesca Hacienda el Salitre, la que fue partida tajada a tajada, CAN, UN, Parque Simón Bolívar, Maloka, Pablo VI, Gobernación, Fiscalía, etc."
+  ],
+  [
+   "Cubierto de espinas.",
+   "Artículo."
+  ],
+  [
+   "Siguieses."
+  ],
+  [
+   "Tima.",
+   "Signo que informa."
+  ],
+  [
+   "en prefijo.",
+   "Explotador de fracasos, al revés."
+  ]
+ ],
+ "solucion": [
+  "PRAGMATICA",
+  "RUC#ADEMAN",
+  "EDUCO#NIÑA",
+  "JOPO#VETA#",
+  "USURPADA#O",
+  "I#NEUROSIS",
+  "CITA#GRECA",
+  "INUNDA#SOY",
+  "OIR#OSE#NA",
+  "SMART#LOOP"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

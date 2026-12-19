@@ -1,0 +1,119 @@
+{
+ "fecha": "2026-07-16",
+ "cuadricula": [
+  "..........",
+  "....#.....",
+  "........#.",
+  ".....#....",
+  "...#.....#",
+  "......#...",
+  "..#.......",
+  ".......#..",
+  ".#...#....",
+  ".........."
+ ],
+ "horizontales": [
+  [
+   "Flaca, cansada, ojerosa, sin ilusiones, en medicina."
+  ],
+  [
+   "Extremidad perdida al revés.",
+   "Elemento mortal."
+  ],
+  [
+   "Para la escritora libertaria francesa Catherine Baker, quien nació un día como hoy de 1947, la única lucha, profundamente útil, que hay que dar no es contra la autoritarismo, sino contra ella porque sólo así el poder, sea cual sea, sale perdiendo."
+  ],
+  [
+   "Rujo.",
+   "Taño."
+  ],
+  [
+   "Bóvido europeo extinguido.",
+   "Pasión."
+  ],
+  [
+   "Abatido.",
+   "Posada en inglés."
+  ],
+  [
+   "Blas Díaz.",
+   "Portero brasilero marcado, por la conocida saña de los comentaristas deportivos, con el estigma del Maracanazo, ocurrido un día como hoy de 1950."
+  ],
+  [
+   "Pasista.",
+   "Lo, la en inglés."
+  ],
+  [
+   "Especie de lechuza grande.",
+   "Volcán siciliano."
+  ],
+  [
+   "Reparen."
+  ]
+ ],
+ "verticales": [
+  [
+   "Para la escritora española Espido Freire, quien nació un día como hoy de 1974, son unas viejas que mueren despacio."
+  ],
+  [
+   "Tipo sin secretos."
+  ],
+  [
+   "Trabaja como mula.",
+   "Punto en inglés."
+  ],
+  [
+   "Moho.",
+   "Desmoralicé."
+  ],
+  [
+   "Para el escritor alemán Heinrich Bõll, quien murió un día como hoy de 1985, dejarán de serlo cuando comiencen a pensar."
+  ],
+  [
+   "Una agencia de noticias.",
+   "\"El del mudo es un mimo\"."
+  ],
+  [
+   "Esclavo de Esparta.",
+   "Neme."
+  ],
+  [
+   "Expresión algebraica con un solo término.",
+   "Tomás García."
+  ],
+  [
+   "Irma Mora.",
+   "Perezosa."
+  ],
+  [
+   "Hechizo.",
+   "Hijo palíndromo de David, antepasado de Jesús, según Lucas."
+  ]
+ ],
+ "solucion": [
+  "CACOQUIMIA",
+  "OBAR#PLOMO",
+  "SUMISION#J",
+  "TRINO#TOCO",
+  "URO#LLAMA#",
+  "MINADO#INN",
+  "BD#BARBOSA",
+  "RODADOR#IT",
+  "E#OTO#ETNA",
+  "SATISFAGAN"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

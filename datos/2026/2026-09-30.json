@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-09-30",
+ "cuadricula": [
+  "..........",
+  "....#.....",
+  "........#.",
+  "..#....#..",
+  "....#....#",
+  ".#........",
+  "......#...",
+  ".....#....",
+  "...#......",
+  ".........."
+ ],
+ "horizontales": [
+  [
+   "Papelera pública."
+  ],
+  [
+   "Empataba.",
+   "Hermanas."
+  ],
+  [
+   "Francesco (1304-1374), poeta y humanista italiano, el primero y uno de los más importantes poetas líricos modernos."
+  ],
+  [
+   "Elsa Mora.",
+   "Dizque aquí es la misma piedra corindón.",
+   "Victoria Ocampo."
+  ],
+  [
+   "Común y corriente.",
+   "Producto nitrogenado de excreción."
+  ],
+  [
+   "Sacrificaré al contrario."
+  ],
+  [
+   "Para la escritora mexicana autora de Como agua para chocolate, Laura Esquivel, quien nació un día como hoy de 1950, es el último reducto que la civilización ha dejado para la generosidad.",
+   "Era un banco y sigue siendo un esfero."
+  ],
+  [
+   "Hueso de la cadera.",
+   "Final de los amores."
+  ],
+  [
+   "Tipo que perdió el juicio, al revés.",
+   "Endurecer."
+  ],
+  [
+   "Empleado y demandado."
+  ]
+ ],
+ "verticales": [
+  [
+   "Favorable vencimiento de términos."
+  ],
+  [
+   "Purificación de Barriga al revés.",
+   "Sacramente."
+  ],
+  [
+   "Código fiscal.",
+   "Hinchas al contrario."
+  ],
+  [
+   "Nuestro músculo más largo."
+  ],
+  [
+   "Armando Infante.",
+   "Mítico corredor brasilero de F 1, al revés."
+  ],
+  [
+   "Hacienda en la que ni las almas ni los ojos saben si admiración o espanto, sentir o padecer, en la que un día como hoy de 1813 murió el héroe antioqueño Atanasio Girardot.",
+   "oidirl."
+  ],
+  [
+   "Se lo robó el celoso río al pescador barquero.",
+   "Dígito binario."
+  ],
+  [
+   "Sufijo de ordinales.",
+   "Disimula."
+  ],
+  [
+   "Radio.",
+   "Esperanza de Flores."
+  ],
+  [
+   "Curiosidad.",
+   "Malogrado hijo de Dédalo."
+  ]
+ ],
+ "solucion": [
+  "SENSIBLERA",
+  "UNIA#AUNAS",
+  "PETRARCA#E",
+  "EM#TIBE#VO",
+  "RASO#UREA#",
+  "A#ERALOMNI",
+  "COCINA#BIC",
+  "ILEON#BODA",
+  "OER#ERIZAR",
+  "NECESITADO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "....L.....",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 1
+}

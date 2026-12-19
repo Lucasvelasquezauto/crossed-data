@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-10-14",
+ "cuadricula": [
+  "..........",
+  "....#.....",
+  "..#....#..",
+  "........#.",
+  "......#...",
+  ".......#..",
+  "..#.......",
+  "....#.....",
+  ".#.....#..",
+  ".....#...."
+ ],
+ "horizontales": [
+  [
+   "Para el profesor, pianista y compositor húngaro Franz Listz (1811-1886) la política es la ciencia y el arte del él. (¿Estaría afinando un bajo?)."
+  ],
+  [
+   "Friegue.",
+   "Un gas noble."
+  ],
+  [
+   "Número de los grandes.",
+   "Argentino que jugó en Santa Fe y el Real Madrid, al revés.",
+   "Siqla del primer computador IBM con disco duro, de 10 MB. Para el escritor francés Marcel Aymé, quien murió un día como hoy de 1967, es la antecámara de todas las perfecciones."
+  ],
+  [
+   "Palabra chibcha que significa cauce de río."
+  ],
+  [
+   "Efecto cómico inesperado.",
+   "Valiente y arriesgada."
+  ],
+  [
+   "Berilio.",
+   "Actinio."
+  ],
+  [
+   "Sentir.",
+   "Gerentes enerales."
+  ],
+  [
+   "Azul de cabeza.",
+   "Tapujo."
+  ],
+  [
+   "Lengua de trovadores.",
+   "?"
+  ],
+  [
+   "Ciudad conciliar de Jonia, actual Turquía.",
+   "Autoriza."
+  ]
+ ],
+ "verticales": [
+  [
+   "Reliquia de san Alejo."
+  ],
+  [
+   "Turba."
+  ],
+  [
+   "Autoacusativo.",
+   "Camino de mil caminos.",
+   "Pruebe."
+  ],
+  [
+   "Para la filósofa, politóloga, alemana y después gringa, Hannah Arendt, quien nació un día como hoy de 1906, no hay pensamientos así porque los pensamientos en sí mismos, lo son."
+  ],
+  [
+   "Novela autobiográfica de Isabel Allende, al revés.",
+   "Letra griega."
+  ],
+  [
+   "Reacción química donde un compuesto cede electrones."
+  ],
+  [
+   "Apellido único.",
+   "Gaje de cabeza."
+  ],
+  [
+   "Indio.",
+   "Diana Guerra.",
+   "Ve."
+  ],
+  [
+   "Medias en inglés.",
+   "Suscripciones."
+  ],
+  [
+   "Relativa al desarrollo de un individuo desde su concepción."
+  ]
+ ],
+ "solucion": [
+  "COMPROMISO",
+  "ASEE#XENON",
+  "CC#LAIR#XT",
+  "HUMILDAD#O",
+  "IRAGUA#GAG",
+  "VERRACA#BE",
+  "AC#OPINION",
+  "CEOS#OIDNI",
+  "H#SORNA#OC",
+  "EFESO#VISA"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

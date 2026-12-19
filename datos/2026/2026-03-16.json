@@ -1,0 +1,119 @@
+{
+ "fecha": "2026-03-16",
+ "cuadricula": [
+  "..........",
+  ".......#..",
+  "...#......",
+  ".........#",
+  "....#.....",
+  ".....#..#.",
+  "..#.......",
+  "...#......",
+  "......#...",
+  ".#........"
+ ],
+ "horizontales": [
+  [
+   "Desagradables amores maternos."
+  ],
+  [
+   "Verifica.",
+   "Una nota"
+  ],
+  [
+   "Pecado en inglés.",
+   "Localidad de Judea en la que Jesús anunció su resurrección."
+  ],
+  [
+   "Para el dramaturgo brasilero Augusto Boal, quien nació un día como hoy de 1931, dado que así se vuelve todo lo que nos es familiar, el teatro es necesario para iluminar el escenario de nuestra cotidianidad."
+  ],
+  [
+   "Equipo en inglés y revés.",
+   "Mordida."
+  ],
+  [
+   "Gracias en francés y revés.",
+   "Una nota."
+  ],
+  [
+   "Nota para afinar.",
+   "Batalla ganada por Napoleón en Italia."
+  ],
+  [
+   "Tira en el agua.",
+   "Director técnico en España."
+  ],
+  [
+   "Boquerón curado en salmuera.",
+   "Enreje."
+  ],
+  [
+   "Municipio en el que se supone nació la santandereana Manuela Beltrán, quien un día como hoy de 1781, en El Socorro, arrancó el bando de impuestos que desató el levantamiento de Los Comuneros."
+  ]
+ ],
+ "verticales": [
+  [
+   "El economista y político liberal británico William Beveridge, quien murió un día como hoy de 1963, decía que si uno los desnudaba encontraba, a menudo, unos defensores de sus privilegios."
+  ],
+  [
+   "Punto de trabajo."
+  ],
+  [
+   "Sede Nuggets, Broncos y Rockies.",
+   "Automóvil Club de Colombia."
+  ],
+  [
+   "omorC.",
+   "Agregado.",
+   "Holmio."
+  ],
+  [
+   "Pegues.",
+   "Pesado."
+  ],
+  [
+   "Ahondar.",
+   "Justo en ingles y revés."
+  ],
+  [
+   "Mayores para marcar el compás."
+  ],
+  [
+   "Pretenden."
+  ],
+  [
+   "Allegado de cabeza.",
+   "Protagonista de Mujer Bonita."
+  ],
+  [
+   "Pedida de mano.",
+   "Intereses elevados."
+  ]
+ ],
+ "solucion": [
+  "PADRASTROS",
+  "EFECTUA#DO",
+  "SIN#EMMAUS",
+  "INVISIBLE#",
+  "MAET#ROIDA",
+  "ICREM#RE#M",
+  "SI#MARENGO",
+  "TOA#MISTER",
+  "ANCHOA#ARE",
+  "S#CONFINES"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

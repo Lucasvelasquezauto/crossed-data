@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-02-03",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  "...#....#.",
+  "....#.....",
+  ".........#",
+  "..#...#...",
+  ".#........",
+  ".....#....",
+  "....#.....",
+  "......#..."
+ ],
+ "horizontales": [
+  [
+   "Vaso que nunca está medio lleno."
+  ],
+  [
+   "Cerrarse.",
+   "Función."
+  ],
+  [
+   "Sufijo que pinta como afectivo.",
+   "Río español con más de 250 centrales hidroeléctricas funcionado."
+  ],
+  [
+   "Planta.",
+   "Culpa, al contrario."
+  ],
+  [
+   "Los mismísimos marañones."
+  ],
+  [
+   "Una nota.",
+   "Medio mundo, de cabeza.",
+   "HP en inglés."
+  ],
+  [
+   "Nombre que asumió la república griega cuando se independizó, un día como hoy de 1830, del Imperio Otomano."
+  ],
+  [
+   "Selección que sólo hizo 2 puntos, de 18 posibles, en la eliminatoria europea, pero que jugará en marzo un repechaje para ir al mundial.",
+   "Primer ascensor."
+  ],
+  [
+   "iMuévase!.",
+   "Delanteras marinas."
+  ],
+  [
+   "Samario del Sporting de Lisboa.",
+   "Asno en inglés y revés."
+  ]
+ ],
+ "verticales": [
+  [
+   "Para la escritora y mecenas gringa, Gertrude Stein, quien nació un día como hoy de 1874, son personas que también tropezarán por estar tan ocupadas en no equivocarse."
+  ],
+  [
+   "Equipo de fútbol.",
+   "Etnia del Titicaca, uf."
+  ],
+  [
+   "Vino con denominación de origen.",
+   "Mujer de Zeus."
+  ],
+  [
+   "nódaR.",
+   "Dilatar."
+  ],
+  [
+   "Goce.",
+   "Salón de exposiciones."
+  ],
+  [
+   "Ensañarse.",
+   "Paula Zorrilla."
+  ],
+  [
+   "Organización.",
+   "Ni en inglés."
+  ],
+  [
+   "Queremos que por ellos se nos juzgue... y a los adversarios por resultados, decía el filósofo y escritor paisa Estanislao Zuleta, quien nació un día como hoy de 1935."
+  ],
+  [
+   "Amante de Zeus.",
+   "Hermanas."
+  ],
+  [
+   "Insolencia.",
+   "Retenero campeón mundial mosca entre 1987 y 1989."
+  ]
+ ],
+ "solucion": [
+  "CORNUCOPIA",
+  "UNIRSE#ROL",
+  "ICO#EBRO#A",
+  "DEJA#AEPAS",
+  "ANACARDOS#",
+  "DO#RUS#SOB",
+  "O#HELENICA",
+  "SUECA#OTIS",
+  "ARRE#PROAS",
+  "SUAREZ#SSA"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

@@ -1,0 +1,122 @@
+{
+ "fecha": "2026-04-30",
+ "cuadricula": [
+  "..........",
+  ".....#....",
+  "....#.....",
+  "..#.....#.",
+  ".......#..",
+  "....#.....",
+  ".#...#....",
+  ".......#..",
+  "...#..#...",
+  ".........."
+ ],
+ "horizontales": [
+  [
+   "La entrega total."
+  ],
+  [
+   "Apellido para armar picados y porros.",
+   "Conciba."
+  ],
+  [
+   "Josip Broz, el mandamás de Yugoslavia.",
+   "Tiento."
+  ],
+  [
+   "Primer nombre de do.",
+   "Comercio en inglés."
+  ],
+  [
+   "Para el escritor, ensayista, físico y pintor argentino Ernesto Sábato, quien murió un día como hoy del 201 1, él debe ser una mezcla de niño, hombre y mujer.",
+   "Hacia en inglés."
+  ],
+  [
+   "Estudias.",
+   "Importante al contrario."
+  ],
+  [
+   "Actúa de cabeza.",
+   "Volarme patas arriba."
+  ],
+  [
+   "Vuelas.",
+   "Einstenio."
+  ],
+  [
+   "Río suizo.",
+   "Cromo.",
+   "Carnero en inglés."
+  ],
+  [
+   "Aparato para medir el irocío!."
+  ]
+ ],
+ "verticales": [
+  [
+   "Primera consecuencia del futuro."
+  ],
+  [
+   "Pajarraco que se ceba en la desgracia de otro.",
+   "Oreja en inglés."
+  ],
+  [
+   "Malla en inglés.",
+   "Para el escritor alemán Bertolt Brecht (1898-1956), si la gente quiere ver sólo las cosas que pueden entender, no tendrían que ir a él: tendrían que ir al baño."
+  ],
+  [
+   "Para el escritor francés Georges Bataille (1897-1962), las prohibiciones le dan vida."
+  ],
+  [
+   "Ir en inglés. oicnortsE.",
+   "«Tumor maligno»",
+   "en prefijo."
+  ],
+  [
+   "Animal que topamos hasta en la cama.",
+   "Brazo en inglés."
+  ],
+  [
+   "Para el filósofo latino Lucio Anneo Séneca, quien fue obligado a suicidarse un día como hoy del año 65, se construyen en una era y una hora se destruyen."
+  ],
+  [
+   "Desocupado en inglés.",
+   "Rosario de Morales.",
+   "Raúl Torres."
+  ],
+  [
+   "Es poesía sin espía.",
+   "Provocar al contrario."
+  ],
+  [
+   "La nueva voz."
+  ]
+ ],
+ "solucion": [
+  "ABNEGACION",
+  "CUERO#IDEE",
+  "TITO#PULSO",
+  "UT#TRADE#L",
+  "ARTISTA#TO",
+  "LEES#ODROG",
+  "I#AMO#EMRI",
+  "DETONAS#ES",
+  "AAR#CR#RAM",
+  "DROSOMETRO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-01-27",
+ "cuadricula": [
+  "..........",
+  "...#..#...",
+  "..#.......",
+  ".........#",
+  "....#...#.",
+  ".#........",
+  "......#...",
+  ".....#....",
+  ".......#..",
+  "..#......."
+ ],
+ "horizontales": [
+  [
+   "Enfermedad del subdesarrollo."
+  ],
+  [
+   "Gato encerrado.",
+   "Cerio.",
+   "Santo en portugués, al revés."
+  ],
+  [
+   "Eva Duarte.",
+   "Héroe español que por sus acciones aquí obtuvo los títulos de Conde de Cartagena, Marqués de La Puerta y primer matarife."
+  ],
+  [
+   "Para el religioso, matemático y escritor británico Lewis Carroll, quien nació un día como hoy de 1832, no sirve de nada volver al ayer, porque entonces uno era una persona así."
+  ],
+  [
+   "El sistema operativo para computadores más importante desarrollado hasta ahora.",
+   "La \"Gestapo\" gringa."
+  ],
+  [
+   "Límites del bien."
+  ],
+  [
+   "Forma.",
+   "Gozo patas arriba."
+  ],
+  [
+   "Embrutecer.",
+   "Juegan en Santa Fe."
+  ],
+  [
+   "Arruinado.",
+   "Astato."
+  ],
+  [
+   "Preposición.",
+   "Ejemplar."
+  ]
+ ],
+ "verticales": [
+  [
+   "Enfermedad de la ignorancia."
+  ],
+  [
+   "Crack caleño de Italia 90.",
+   "Nariz en inglés."
+  ],
+  [
+   "Esguerra Ocampo.",
+   "Rey macedonio que conquistó a Grecia."
+  ],
+  [
+   "Valle en el que un día como hoy de 1937, ocurrió el Asalto a las Tierras, el principio del fin del latifundio extranjero en tierras mexicanas."
+  ],
+  [
+   "Sangre de los dioses.",
+   "Defensa paisa que se volvió paraguayo, al revés."
+  ],
+  [
+   "Ninfa del Mar.",
+   "oidalaP."
+  ],
+  [
+   "Volante inglés de Francia 98.",
+   "Magnicida de película, revés."
+  ],
+  [
+   "Para Wolfgang Amadeus Mozart, quien nació un día como hoy de 1756, son hombres que sólo disfrutan de la mitad de la vida."
+  ],
+  [
+   "Masculino en inglés.",
+   "Profeta con problemas de infidelidad."
+  ],
+  [
+   "Pena.",
+   "Inquieto."
+  ]
+ ],
+ "solucion": [
+  "CRETINISMO",
+  "REO#CE#OAS",
+  "ED#MORILLO",
+  "DIFERENTE#",
+  "UNIX#ICE#A",
+  "L#LINDEROS",
+  "INICIA#OSU",
+  "DOPAR#ASES",
+  "ASOLADO#AT",
+  "DE#IMPRESO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-06-19",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  ".....#....",
+  "..#.......",
+  ".......#..",
+  ".#..#.....",
+  ".........#",
+  "...#....#.",
+  "......#...",
+  ".........."
+ ],
+ "horizontales": [
+  [
+   "Según el escritor francés Honoré de Balzac (1799-1850) es el lobo que sale del bosque."
+  ],
+  [
+   "Rey de las hadas de la mitología celta, personaje de El sueño de una noche de verano de William Shakespeare.",
+   "Humano de cabeza."
+  ],
+  [
+   "Calabazas y naranjas.",
+   "Fecha en inglés."
+  ],
+  [
+   "Existe.",
+   "Burlarse."
+  ],
+  [
+   "Astutos.",
+   "Sodio."
+  ],
+  [
+   "Letra griega.",
+   "Amante en inglés."
+  ],
+  [
+   "Para el polímata francés, Blaise Pascal, quien nació un día como hoy de 1623, son las alas que sostienen al hombre volando."
+  ],
+  [
+   "Primer primo.",
+   "Planchas para arrugar."
+  ],
+  [
+   "Irrumpe.",
+   "Juguete en inglés."
+  ],
+  [
+   "Hija que no honra a padre y madre."
+  ]
+ ],
+ "verticales": [
+  [
+   "Para el periodista y político antifascista italiano Piero Gobetti, quien nació un día como hoy de 1901, ella se trata de tener ideas, creer en ellas y convertirlas en centro y propósito de uno mismo."
+  ],
+  [
+   "Aplicaba al contrario.",
+   "Perder en inglés."
+  ],
+  [
+   "Viejo amigo.",
+   "Enterizos ajustados."
+  ],
+  [
+   "Indómitos.",
+   "orolC."
+  ],
+  [
+   "Real en inglés.",
+   "Letra griega."
+  ],
+  [
+   "Indio.",
+   "Mujeres que a sus hombres no les brindan tinto, no les lavan la ropa, no les dan comida, todo se los niegan y les niegan la cosa, según el Rey Vallenato, Lorenzo Morales, quien nació un día como hoy de 1914."
+  ],
+  [
+   "Discrepó."
+  ],
+  [
+   "Organización de países del Tercer Mundo.",
+   "Diosa romana del hogar."
+  ],
+  [
+   "Colosos.",
+   "Osama Díaz."
+  ],
+  [
+   "Ejecutar.",
+   "Institutriz con apellido."
+  ]
+ ],
+ "solucion": [
+  "HAMBRIENTO",
+  "OBERON#OIP",
+  "NANAY#DATE",
+  "ES#VACILAR",
+  "SUTILES#NA",
+  "T#RO#LOVER",
+  "ILUSIONES#",
+  "DOS#OSOS#A",
+  "ASALTA#TOY",
+  "DESCASTADA"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

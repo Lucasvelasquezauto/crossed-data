@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-03-19",
+ "cuadricula": [
+  "..........",
+  ".....#....",
+  "..#....#..",
+  "......#...",
+  "........#.",
+  ".#...#....",
+  "..........",
+  "...#....#.",
+  ".....#....",
+  "......#..."
+ ],
+ "horizontales": [
+  [
+   "Para el escritor gringo Philip Milton Roth, quien nació un día como hoy de 1933, es una persona aburrida en su pequeño mundo y exitosa en el mundo literario."
+  ],
+  [
+   "Buena para comer.",
+   "Vecino político."
+  ],
+  [
+   "Plomo.",
+   "Mancha.",
+   "Tecnecio."
+  ],
+  [
+   "Conflicto de intereses.",
+   "«Vida» en prefijo y sufijo."
+  ],
+  [
+   "Nombre popular del Club Atlético Belgrano, fundado un día como hoy de 1905, en el que han jugado varios colombianos, como Mauricio Cuero, Mauricio Casierra y Rufay Zapata."
+  ],
+  [
+   "Isla griega tumba de Homero, al revés.",
+   "Oscuro blanco gringo."
+  ],
+  [
+   "Derrota deseada."
+  ],
+  [
+   "Ingenio.",
+   "Río paisa."
+  ],
+  [
+   "Trucha en inglés.",
+   "Río de Córdoba, de cabeza."
+  ],
+  [
+   "Concurso de cabeza.",
+   "Roture."
+  ]
+ ],
+ "verticales": [
+  [
+   "Para el científico francés, premio Nobel de Química, Jean Frédéric Joliot-Curie, quien nació un día como hoy de 1900, los experimentos deben diseñarse abriendo todas las ventanas posibles para que aquello sea posible."
+  ],
+  [
+   "Madura.",
+   "Ajuste la balanza."
+  ],
+  [
+   "Preposición.",
+   "Letra griega."
+  ],
+  [
+   "Y cuando llegue al fin el muchachito aquel que te ha de enamorar y se enojará al ver que conservas de mí la foto de carnet, bésale y dile que solo fui una, decía Leonardo Favio.",
+   "Cuna de Abraham."
+  ],
+  [
+   "Cruento."
+  ],
+  [
+   "Maroma.",
+   "Radio."
+  ],
+  [
+   "Mamá de Zeus.",
+   "Dignidad papal."
+  ],
+  [
+   "Elsa Díaz.",
+   "Parapeto."
+  ],
+  [
+   "Mico que me discrimina.",
+   "Ana Infante.",
+   "Rico Rincón."
+  ],
+  [
+   "Chocho y persona ignorante y zafia."
+  ]
+ ],
+ "solucion": [
+  "INDISCRETA",
+  "MUELA#EDIL",
+  "PB#UNTA#TC",
+  "RIESGO#BIO",
+  "ELPIRATA#R",
+  "V#SOI#IRAN",
+  "ITINERARIO",
+  "SAL#NARE#Q",
+  "TROUT#ARRU",
+  "OENROT#ARE"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

@@ -1,0 +1,121 @@
+{
+ "fecha": "2026-07-14",
+ "cuadricula": [
+  "..........",
+  "......#...",
+  "...#......",
+  "..#......#",
+  "....#..#..",
+  ".....#....",
+  ".#......#.",
+  "..........",
+  "...#......",
+  "....#....."
+ ],
+ "horizontales": [
+  [
+   "Fulera y hechiza."
+  ],
+  [
+   "Acreditar.",
+   "Sur en prefijo."
+  ],
+  [
+   "Accedéis al contrario.",
+   "Ave de cartas acreditadas."
+  ],
+  [
+   "Clara García.",
+   "Jacques, ministro cuya destitución fue el detonante de la toma, un día como hoy de 1789, de La Bastilla, símbolo del despotismo de la monarquía, inicio de la Revolución Francesa."
+  ],
+  [
+   "El tiempo de la gente, de cabeza.",
+   "Esguerra de Uribe.",
+   "Elsa Mora."
+  ],
+  [
+   "Viuda, sin hijos, antepasada de José, el esposo de María.",
+   "Sangre."
+  ],
+  [
+   "Montería."
+  ],
+  [
+   "El director sueco de cine Ingmar Bergman, quien nació un día como hoy de 1918, decía que eso sólo lo puede hacer quien está bien preparado."
+  ],
+  [
+   "Enreje.",
+   "Ejerce de cabeza."
+  ],
+  [
+   "Abrigo de la costa que es apellido.",
+   "Solucionas al derecho y al revés."
+  ]
+ ],
+ "verticales": [
+  [
+   "Para el político italiano al servicio del Papa y Francia, el Cardenal Mazarino, quien nació un día como hoy de 1602, es lo que debe hacer con todo aquello hacia lo cual te lleven tus sentimientos."
+  ],
+  [
+   "Prefirió.",
+   "Brazo en inglés y revés."
+  ],
+  [
+   "Ofensa.",
+   "Prado."
+  ],
+  [
+   "Nota al contrario.",
+   "Don divertido de cabeza."
+  ],
+  [
+   "Su amargura nos tonifica.",
+   "Místico mahometano, uf, al revés."
+  ],
+  [
+   "Perfile.",
+   "Voladoras."
+  ],
+  [
+   "Bandera del País Vasco, izada por primera vez un día como hoy de 1894."
+  ],
+  [
+   "Una bomba, al revés.",
+   "Pegaba al contrario."
+  ],
+  [
+   "Delantero samario de la Selección.",
+   "Altar."
+  ],
+  [
+   "Código Constitucional.",
+   "Antaño."
+  ]
+ ],
+ "solucion": [
+  "DEFECTUOSA",
+  "ELEVAR#SUD",
+  "SIO#FAISAN",
+  "CG#NECKER#",
+  "OICO#EU#EM",
+  "NOEMI#RAZA",
+  "F#SAFARI#R",
+  "IMPROVISAR",
+  "ARE#SEÑORA",
+  "RADA#SACAS"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
+}

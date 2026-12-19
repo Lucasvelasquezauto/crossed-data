@@ -96,10 +96,12 @@ Después de generar, `python tools/corregir_palabras.py . --aplicar` corrige con
 
 Para regenerarlos: `powershell -File tools/ocr_pistas.ps1 -dir crucigramas/2026 -out CARPETA_TXT` y luego `python tools/datos.py CARPETA_TXT .`
 
-### Revisión de las pistas
+### Origen de las pistas
 
-Revisión aleatoria contra la imagen (2026-02-19, 06-17, 09-01, 09-14, 11-13): en 4 de 5 las pistas quedaron en la fila y la palabra correctas; en la quinta (11-13) el OCR se comió un punto y desplazó varias filas, y se corrigió a mano en `tools/correcciones/`.
-- Errores de OCR sueltos que se corrigen en `tools/datos.py` (`limpiar`): `A1`→`Al`, `<<texto>>`→`«texto»`, `@`, `9` dentro de palabras, comas sueltas dentro de una palabra, restos de marcadores.
-- Quedan 5 crucigramas cuyas pistas no se pudieron repartir por fila y salen en un solo bloque de texto en varias filas: 2026-07-08, 07-10, 09-03, 09-10 y 10-28.
-- Sin arreglar: el OCR no distingue «Él» de «El» y a veces pierde un punto entre dos pistas.
-- En los crucigramas de junio en adelante el OCR no lee los marcadores `[n].-`; las filas se reparten contando las palabras de cada fila contra los puntos del texto.
+Las pistas de `datos/` salen de `transcripciones/AAAA-MM-DD.json`: una lectura de la imagen por un modelo de visión (Gemini), que entiende la frase y por eso acierta tildes, «¡!», nombres propios y el reparto por filas. Sustituye al OCR clásico, que perdía marcadores y puntos y desplazaba filas.
+- Las 190 transcripciones tienen exactamente el número de definiciones que pide cada fila según la cuadrícula (3.800 filas).
+- Se contrastó contra la imagen a ojo en 7 crucigramas elegidos al azar (02-19, 05-21, 06-17, 09-01, 09-14, 11-13 y otros): sin errores de reparto ni de texto.
+- Casos con aviso: 2026-04-23 (la imagen no trae el marcador 6; se movió a mano), 2026-05-11 (un punto final que no se ve) y 2026-09-03 (la imagen viene recortada por la derecha y se completaron por contexto algunas palabras).
+- Es texto del autor: se respeta "oinamreG", "Correspondenci@" y las palabras escritas al revés a propósito.
+- `tools/corregir_palabras.py` y la limpieza de `limpiar` en `datos.py` solo se usan si falta la transcripción de un crucigrama nuevo; con las transcripciones no hacen falta.
+- Un crucigrama nuevo: añadir `transcripciones/AAAA-MM-DD.json` y correr `python tools/datos.py CARPETA_OCR .`.

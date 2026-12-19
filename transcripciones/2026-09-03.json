@@ -1,0 +1,29 @@
+{
+  "horizontales": [
+    ["Problema de los ricos que resolvemos los pobres."],
+    ["Intercede.", "Reprueba al contrario."],
+    ["El abuelo Simpson.", "Colegio en inglés."],
+    ["Técnica para hacer castillos en el aire."],
+    ["Para el periodista y escritor uruguayo Eduardo Galeano, quien nació un día como hoy de 1940, ella, fija en el horizonte, nos sirve para avanzar porque se aleja cuando la buscamos.", "Sigla para el síndrome de Ehlers-Danlos: articulaciones laxas piel elástica, etc."],
+    ["Valor para pelear.", "Gloria Guerra."],
+    ["Existe.", "Escuela."],
+    ["La profunda recordando el ayer cuando todo en Venecia, sin ti, me hablaba de amor, según Charles Aznavour (1924-2018)."],
+    ["Corredor de Tapias.", "Hacia en inglés."],
+    ["Sacerdote que persiguió a Jesús.", "Punto final."]
+  ],
+  "verticales": [
+    ["Parche para pelear."],
+    ["Para el escritor francés Gustave Flaubert (1821-1880) son los pequeños que cuando llegamos a viejos se vuelven nuestros tiranos.", "Hijo de Cucha."],
+    ["Indígenas españoles.", "Un hueso, decía Adán."],
+    ["Cloro.", "Cabalas."],
+    ["Desinteresados."],
+    ["Dizque hueso de la cadera.", "Noticias."],
+    ["Junior, tu papá, al revés.", "Bahía samaria."],
+    ["Ciudad en la que nació Liborio Mejía, un paisa berraco que con 24 años asumió la Presidencia para enfrentar a Morillo, quien lo fusiló un día como hoy 1816."],
+    ["Rectificador electrónico, revés.", "En, en inglés."],
+    ["San Pedro de la Merced.", "Prendido"]
+  ],
+  "avisos": [
+    "imagen recortada en el borde derecho: posibles caracteres cortados al final de línea en H5 ('laxas'), V2 ('Gustave', 'a'), V6 ('cadera.'), V8 ('con') y V10 ('Prendido')"
+  ]
+}

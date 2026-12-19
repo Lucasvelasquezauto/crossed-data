@@ -106,6 +106,9 @@
   "SALOME#ERA"
  ],
  "verificado": true,
+ "avisos_pistas": [
+  "V10: sin punto final visible tras 'Arquera y ventana estrecha' (posiblemente recortado en el borde derecho o ausente en la imagen)"
+ ],
  "alternativas": [
   "..........",
   "..........",

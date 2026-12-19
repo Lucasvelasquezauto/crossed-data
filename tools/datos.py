@@ -201,6 +201,15 @@ def main():
         else:
             d["horizontales"], d["verticales"] = pt[0], pt[1]
             for pr in pt[2]: n["defs_mal"] += 1; revisar.append((fecha, pr))
+        tr = raiz / "transcripciones" / (fecha + ".json")   # lectura de la imagen por un modelo de visión: sustituye al OCR
+        if tr.exists():
+            v = json.loads(tr.read_text(encoding="utf-8"))
+            def _fino(t):
+                t = re.sub(r"\s+", " ", t).strip(); t = re.sub(r"([!?])\.$", r"\1", t)
+                return re.sub(r"\u00ab\s+", "\u00ab", re.sub(r"\s+\u00bb", "\u00bb", t))
+            d["horizontales"] = [[_fino(t) for t in fila] for fila in v["horizontales"]]
+            d["verticales"] = [[_fino(t) for t in fila] for fila in v["verticales"]]
+            if "avisos" in v: d["avisos_pistas"] = v["avisos"]
         corr = Path(__file__).parent / "correcciones" / (fecha + ".json")   # filas corregidas a mano mirando la imagen
         if corr.exists() and d["horizontales"]:
             for clave in ("horizontales", "verticales"):

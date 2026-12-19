@@ -53,33 +53,37 @@
  ],
  "verticales": [
   [
-   "Parche para pelear. Para el escritor francés Gustavc Flaubert (1821-1880) son los pequeños que cuando llegamos viejos se vuelven nuestros tiranos. Hijo de Cucha. Indígenas españoles. Un hueso, decía Adán. Cloro. Cabalas. Desinteresados. Dizque hueso de la caden Noticias."
+   "Parche para pelear."
   ],
   [
-   "Parche para pelear. Para el escritor francés Gustavc Flaubert (1821-1880) son los pequeños que cuando llegamos viejos se vuelven nuestros tiranos. Hijo de Cucha. Indígenas españoles. Un hueso, decía Adán. Cloro. Cabalas. Desinteresados. Dizque hueso de la caden Noticias."
+   "Para el escritor francés Gustave Flaubert (1821-1880) son los pequeños que cuando llegamos a viejos se vuelven nuestros tiranos.",
+   "Hijo de Cucha."
   ],
   [
-   "Parche para pelear. Para el escritor francés Gustavc Flaubert (1821-1880) son los pequeños que cuando llegamos viejos se vuelven nuestros tiranos. Hijo de Cucha. Indígenas españoles. Un hueso, decía Adán. Cloro. Cabalas. Desinteresados. Dizque hueso de la caden Noticias."
+   "Indígenas españoles.",
+   "Un hueso, decía Adán."
   ],
   [
-   "Parche para pelear. Para el escritor francés Gustavc Flaubert (1821-1880) son los pequeños que cuando llegamos viejos se vuelven nuestros tiranos. Hijo de Cucha. Indígenas españoles. Un hueso, decía Adán. Cloro. Cabalas. Desinteresados. Dizque hueso de la caden Noticias."
+   "Cloro.",
+   "Cabalas."
   ],
   [
-   "Parche para pelear. Para el escritor francés Gustavc Flaubert (1821-1880) son los pequeños que cuando llegamos viejos se vuelven nuestros tiranos. Hijo de Cucha. Indígenas españoles. Un hueso, decía Adán. Cloro. Cabalas. Desinteresados. Dizque hueso de la caden Noticias."
+   "Desinteresados."
   ],
   [
-   "Parche para pelear. Para el escritor francés Gustavc Flaubert (1821-1880) son los pequeños que cuando llegamos viejos se vuelven nuestros tiranos. Hijo de Cucha. Indígenas españoles. Un hueso, decía Adán. Cloro. Cabalas. Desinteresados. Dizque hueso de la caden Noticias."
+   "Dizque hueso de la cadera.",
+   "Noticias."
   ],
   [
    "Junior, tu papá, al revés.",
    "Bahía samaria."
   ],
   [
-   "Ciudad en la que nació Liborio Mejía, un paisa berraco que COI 24 años asumió la Presidencia para enfrentar a Morillo, quien lo fusiló un día como hoy 1816."
+   "Ciudad en la que nació Liborio Mejía, un paisa berraco que con 24 años asumió la Presidencia para enfrentar a Morillo, quien lo fusiló un día como hoy 1816."
   ],
   [
    "Rectificador electrónico, revés.",
-   "En. en inglés."
+   "En, en inglés."
   ],
   [
    "San Pedro de la Merced.",
@@ -87,5 +91,8 @@
   ]
  ],
  "solucion": null,
- "verificado": false
+ "verificado": false,
+ "avisos_pistas": [
+  "imagen recortada en el borde derecho: posibles caracteres cortados al final de línea en H5 ('laxas'), V2 ('Gustave', 'a'), V6 ('cadera.'), V8 ('con') y V10 ('Prendido')"
+ ]
 }

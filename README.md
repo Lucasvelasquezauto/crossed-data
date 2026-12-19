@@ -55,6 +55,8 @@ Cada página trae, abajo a la izquierda, las respuestas del crucigrama **anterio
 
 ## Flujo mensual (corre bajo Claude, a fin de mes)
 
+> El proceso completo y vigente, con pistas, respuestas y controles de calidad, está en **[PROCESO_MENSUAL.md](PROCESO_MENSUAL.md)**. Lo que sigue es solo la parte de extracción y respuestas.
+
 1. `python tools/extraer_mes.py URL_DEL_LIBRO work/recortes/LIBRO`: baja las páginas, recorta el crucigrama y la franja de respuestas, y crea hojas `lectura_*.png` (fecha + franja).
 2. Claude lee las hojas y escribe `work/LIBRO.txt` (`sNN|horizontales|verticales`, una línea por página; `NN` es la página donde está la franja).
 3. `python tools/validar.py work` compara cada respuesta con la cuadrícula. Hay que corregir lo que difiera hasta llegar a 0.
@@ -86,15 +88,13 @@ Requisitos: Python con `numpy`, `Pillow` y `playwright`, más Google Chrome inst
 }
 ```
 
-- `horizontales` / `verticales`: una lista por fila o columna, con una definición por cada palabra de 2+ letras, en el orden en que aparecen. Salen del OCR de Windows (`tools/ocr_pistas.ps1`) sobre la imagen del crucigrama.
+- `horizontales` / `verticales`: una lista por fila o columna, con una definición por cada palabra de 2+ letras, en el orden en que aparecen. Salen de `transcripciones/` (lectura de la imagen por un modelo de visión; ver `PROCESO_MENSUAL.md`).
 - `solucion`: la letra de cada casilla (`#` negra). Es `null` si el crucigrama no trae respuestas (23 de 190). `?` = casilla sin respuesta conocida.
 - Las respuestas de los clues "al revés" se publican en su forma normal pero en la cuadrícula van escritas al revés: `tools/datos.py` voltea cada palabra cuando eso hace que filas y columnas coincidan (y, si ningún cruce decide, cuando la pista dice "al revés", "de cabeza" o "al contrario"). Así 145 de 167 crucigramas cuadran sin discrepancias.
 - `alternativas` y `conflictos`: donde una fila y una columna aún discrepan (errores de transcripción, 22 crucigramas, 3 casillas como máximo), se guarda la letra de la palabra más fiable en `solucion` y la otra aquí como letra también válida.
 - `index.json` (versión 2) añade `datos` y `conRespuestas` a cada entrada.
 
-Después de generar, `python tools/corregir_palabras.py . --aplicar` corrige confusiones de una letra (g/q, g/p, i/j, i/l) usando el propio corpus.
-
-Para regenerarlos: `powershell -File tools/ocr_pistas.ps1 -dir crucigramas/2026 -out CARPETA_TXT` y luego `python tools/datos.py CARPETA_TXT .`
+Para regenerarlos: `python tools/datos.py - .` (el primer argumento es una carpeta de OCR opcional, solo como respaldo; `-` para no usarla).
 
 ### Origen de las pistas
 

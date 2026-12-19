@@ -196,8 +196,10 @@ def main():
         r = json.loads(rf.read_text(encoding="utf-8"))
         grid = r["cuadricula"]
         d = {"fecha": fecha, "cuadricula": grid, "horizontales": None, "verticales": None, "solucion": None, "verificado": False}
-        pt = pistas_de_texto(tf.read_text(encoding="utf-8"), grid) if tf.exists() else None
-        if not pt: n["sinpistas"] += 1; revisar.append((fecha, "sin pistas"))
+        hay_tr = (raiz / "transcripciones" / (fecha + ".json")).exists()
+        pt = pistas_de_texto(tf.read_text(encoding="utf-8"), grid) if (tf.exists() and not hay_tr) else None
+        if hay_tr: pass   # las pistas vienen de la transcripción (más abajo)
+        elif not pt: n["sinpistas"] += 1; revisar.append((fecha, "SIN TRANSCRIPCIÓN NI OCR"))
         else:
             d["horizontales"], d["verticales"] = pt[0], pt[1]
             for pr in pt[2]: n["defs_mal"] += 1; revisar.append((fecha, pr))
@@ -233,7 +235,9 @@ def main():
     idx["version"] = 2
     idx_path.write_text(json.dumps(idx, ensure_ascii=False, indent=1), encoding="utf-8")
     print(n)
-    Path(ocr_dir / "_revisar.txt").write_text("\n".join(f"{a}\t{b}" for a, b in revisar), encoding="utf-8")
+    for a, b in revisar:
+        if b.startswith("SIN TRANSCRIPCIÓN"): print("FALTA transcripción de pistas:", a)
+    if ocr_dir.is_dir(): Path(ocr_dir / "_revisar.txt").write_text("\n".join(f"{a}\t{b}" for a, b in revisar), encoding="utf-8")
 
 if __name__ == "__main__":
     main()

@@ -171,11 +171,18 @@ def limpiar(pista):
     pista = re.sub(r"\s+", " ", pista).strip()
     pista = re.sub(r"^(ES|EI|EL\])\s+(?=[A-Z\u00c1\u00c9\u00cd\u00d3\u00da\u00d1\u00bf\u00a1])", "", pista) if not pista.startswith("EI ") else pista
     pista = re.sub(r"\bEI\b", "El", pista)
+    pista = re.sub(r"<<\s*|\u00ab\s*", "\u00ab", pista); pista = re.sub(r"\s*>>|\s*\u00bb", "\u00bb", pista)   # comillas
+    pista = re.sub(r"[A-Za-z]?\d{1,2}\]\s*\.?\s*-?\s*", " ", pista)   # restos de marcadores como t5].-
+    pista = re.sub(r"(?<=[a-z\u00e1\u00e9\u00ed\u00f3\u00fa]),(?=[a-z\u00e1\u00e9\u00ed\u00f3\u00fa])", "", pista)
+    pista = re.sub(r"\bA1\b", "Al", pista).replace("@", "a").replace("_", "")
+    pista = re.sub(r"\b([A-Z\u00c1\u00c9\u00cd\u00d3\u00da]),([a-z\u00e1\u00e9\u00ed\u00f3\u00fa]{3,})", r"\1\2", pista)
+    pista = re.sub(r"(?<=[a-z\u00e1\u00e9\u00ed\u00f3\u00fa])9(?=[a-z\u00e1\u00e9\u00ed\u00f3\u00fa])", "g", pista)
+    pista = re.sub(r"(?<=[a-z\u00e1\u00e9\u00ed\u00f3\u00fa])9\b", "e", pista)
     pista = re.sub(r"\bI(os|as|a)\b", lambda m: "l" + m.group(1), pista)
     pista = re.sub(r"\s*[\[(]\s*\d{1,2}\s*[\])1IJ]?\s*\.\s*-\s*", " ", pista)   # marcadores sueltos dentro del texto
     pista = re.sub(r"\b10 (?=[\u00ab\"\u201c])", "lo ", pista)
     pista = re.sub(r"\b10 " + _NO_LO + r"(?=[a-z\u00e1\u00e9\u00ed\u00f3\u00fa\u00f1])", "lo ", pista)
-    return pista
+    return pista.strip()
 
 def main():
     ocr_dir = Path(sys.argv[1]); raiz = Path(sys.argv[2] if len(sys.argv) > 2 else ".")
@@ -192,6 +199,10 @@ def main():
         else:
             d["horizontales"], d["verticales"] = pt[0], pt[1]
             for pr in pt[2]: n["defs_mal"] += 1; revisar.append((fecha, pr))
+        corr = Path(__file__).parent / "correcciones" / (fecha + ".json")   # filas corregidas a mano mirando la imagen
+        if corr.exists() and d["horizontales"]:
+            for clave in ("horizontales", "verticales"):
+                for fila, defs in json.loads(corr.read_text(encoding="utf-8")).get(clave, {}).items(): d[clave][int(fila) - 1] = defs
         if r.get("horizontales") and r.get("verticales"):
             res = solucion(grid, r["horizontales"], r["verticales"], d["horizontales"], d["verticales"])
             if res is None: d["aviso"] = "las respuestas no cuadran con la cuadrícula"; n["conflicto"] += 1

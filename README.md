@@ -93,3 +93,11 @@ Requisitos: Python con `numpy`, `Pillow` y `playwright`, más Google Chrome inst
 - `index.json` (versión 2) añade `datos` y `conRespuestas` a cada entrada.
 
 Para regenerarlos: `powershell -File tools/ocr_pistas.ps1 -dir crucigramas/2026 -out CARPETA_TXT` y luego `python tools/datos.py CARPETA_TXT .`
+
+### Revisión de las pistas
+
+Revisión aleatoria contra la imagen (2026-02-19, 06-17, 09-01, 09-14, 11-13): en 4 de 5 las pistas quedaron en la fila y la palabra correctas; en la quinta (11-13) el OCR se comió un punto y desplazó varias filas, y se corrigió a mano en `tools/correcciones/`.
+- Errores de OCR sueltos que se corrigen en `tools/datos.py` (`limpiar`): `A1`→`Al`, `<<texto>>`→`«texto»`, `@`, `9` dentro de palabras, comas sueltas dentro de una palabra, restos de marcadores.
+- Quedan 5 crucigramas cuyas pistas no se pudieron repartir por fila y salen en un solo bloque de texto en varias filas: 2026-07-08, 07-10, 09-03, 09-10 y 10-28.
+- Sin arreglar: el OCR no distingue «Él» de «El» y a veces pierde un punto entre dos pistas.
+- En los crucigramas de junio en adelante el OCR no lee los marcadores `[n].-`; las filas se reparten contando las palabras de cada fila contra los puntos del texto.

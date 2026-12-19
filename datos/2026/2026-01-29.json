@@ -91,7 +91,30 @@
    "Provincia, ciudad y volcán de Chile."
   ]
  ],
- "solucion": null,
- "verificado": false,
- "aviso": "las respuestas no cuadran con la cuadrícula"
+ "solucion": [
+  "FOLCLORICA",
+  "ABOLIDA#AY",
+  "TIRA#AGORA",
+  "A#DULZURA#",
+  "LA#SON#AMO",
+  "INCURABLES",
+  "SAIRELO#LO",
+  "TITAN#RAER",
+  "AMA#ZANJAN",
+  "SESGOS#ARO"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
 }

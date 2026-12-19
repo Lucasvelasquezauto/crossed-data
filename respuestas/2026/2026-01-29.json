@@ -11,7 +11,7 @@
   "Son",
   "Amo",
   "Incurables",
-  "Olería",
+  "Olerías",
   "Lo",
   "Titán",
   "Raer",
@@ -39,8 +39,7 @@
   "Aya",
   "Osorno"
  ],
- "verificado": false,
- "nota": "Una palabra no coincide en longitud con la cuadrícula (posible errata impresa o lectura dudosa).",
+ "verificado": true,
  "cuadricula": [
   "..........",
   ".......#..",

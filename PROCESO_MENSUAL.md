@@ -60,7 +60,7 @@ Commit con la identidad git configurada y push con la cuenta `Lucasvelasquezauto
 
 ## Datos de referencia (primera ejecución, 2026)
 
-- 190 crucigramas: 167 con respuestas (145 sin ningún conflicto, 22 con hasta 3), 21 sin respuestas y 2 con respuestas que no cuadran.
+- 190 crucigramas: 169 con respuestas (147 sin ningún conflicto, 22 con hasta 3) y 21 sin respuestas (su libro siguiente no se encontró). Las dos que no cuadraban (2026-01-29 «Olerías» y 2026-05-15 «Datea») se resolvieron con la pista y los cruces y las confirmó Lucas.
 - Pistas: 3.800 filas con el conteo exacto; muestra a ojo de 7 crucigramas sin errores.
 - Un OCR clásico (Windows o ML Kit) quedó descartado para las pistas: pierde puntos y marcadores, desplaza filas y confunde «¡» con «i».
 

@@ -93,7 +93,30 @@
    "Atormentada."
   ]
  ],
- "solucion": null,
- "verificado": false,
- "aviso": "las respuestas no cuadran con la cuadrícula"
+ "solucion": [
+  "CATASTROFE",
+  "ACA#EYEFUL",
+  "SECEV#ARE#",
+  "TS#PERDERA",
+  "I#CARO#NON",
+  "GRATITUD#S",
+  "AETAD#CALI",
+  "D#ARANA#LO",
+  "OWN#DESEOS",
+  "REAL#TERCA"
+ ],
+ "verificado": true,
+ "alternativas": [
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  "..........",
+  ".........."
+ ],
+ "conflictos": 0
 }

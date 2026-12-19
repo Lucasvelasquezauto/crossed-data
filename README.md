@@ -47,7 +47,7 @@ Los 137 crucigramas del 14 de enero al 30 de septiembre vienen de las ediciones 
 - La mayoría de las franjas las transcribió un modelo pequeño (Claude Haiku) y las repasó Claude a mano cuando no cuadraban. Todas se contrastaron con la cuadrícula del día al que pertenecen (`tools/validar.py`, `resolver_diarias`): la fecha se decide por la cuadrícula, no por el calendario, así que los festivos no confunden.
 - Una revisión a ojo de una muestra salió limpia, pero la validación por longitud no detecta una letra cambiada por otra.
 - Quedan sin respuestas los días cuya edición siguiente no se encontró en FlipHTML5 o no tiene recorte en el Drive; sus JSON traen `horizontales` y `verticales` en `null`.
-- Dos fechas (2026-01-29 y 2026-05-15) traen `verificado: false` y una `nota`: una palabra impresa no coincide en longitud con la cuadrícula (probable errata de la edición).
+- Dos fechas (2026-01-29 y 2026-05-15) traían una palabra de longitud distinta a la cuadrícula; se corrigieron con la pista y los cruces («Olerías» y «Datea») y quedaron verificadas.
 
 ## De dónde salen las respuestas
 
@@ -89,8 +89,8 @@ Requisitos: Python con `numpy`, `Pillow` y `playwright`, más Google Chrome inst
 ```
 
 - `horizontales` / `verticales`: una lista por fila o columna, con una definición por cada palabra de 2+ letras, en el orden en que aparecen. Salen de `transcripciones/` (lectura de la imagen por un modelo de visión; ver `PROCESO_MENSUAL.md`).
-- `solucion`: la letra de cada casilla (`#` negra). Es `null` si el crucigrama no trae respuestas (23 de 190). `?` = casilla sin respuesta conocida.
-- Las respuestas de los clues "al revés" se publican en su forma normal pero en la cuadrícula van escritas al revés: `tools/datos.py` voltea cada palabra cuando eso hace que filas y columnas coincidan (y, si ningún cruce decide, cuando la pista dice "al revés", "de cabeza" o "al contrario"). Así 145 de 167 crucigramas cuadran sin discrepancias.
+- `solucion`: la letra de cada casilla (`#` negra). Es `null` si el crucigrama no trae respuestas (21 de 190). `?` = casilla sin respuesta conocida.
+- Las respuestas de los clues "al revés" se publican en su forma normal pero en la cuadrícula van escritas al revés: `tools/datos.py` voltea cada palabra cuando eso hace que filas y columnas coincidan (y, si ningún cruce decide, cuando la pista dice "al revés", "de cabeza" o "al contrario"). Así 147 de 169 crucigramas cuadran sin discrepancias.
 - `alternativas` y `conflictos`: donde una fila y una columna aún discrepan (errores de transcripción, 22 crucigramas, 3 casillas como máximo), se guarda la letra de la palabra más fiable en `solucion` y la otra aquí como letra también válida.
 - `index.json` (versión 2) añade `datos` y `conRespuestas` a cada entrada.
 

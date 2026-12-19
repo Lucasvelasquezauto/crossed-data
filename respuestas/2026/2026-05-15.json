@@ -11,7 +11,7 @@
   "Caro",
   "Non",
   "Gratitud",
-  "Datead",
+  "Datea",
   "Cali",
   "Arana",
   "Lo",
@@ -41,8 +41,7 @@
   "El",
   "Ansiosa"
  ],
- "verificado": false,
- "nota": "Una palabra no coincide en longitud con la cuadrícula (posible errata impresa o lectura dudosa).",
+ "verificado": true,
  "cuadricula": [
   "..........",
   "...#......",

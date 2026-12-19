@@ -83,7 +83,7 @@
    "imagen": "crucigramas/2026/2026-01-29.png",
    "respuestas": "respuestas/2026/2026-01-29.json",
    "datos": "datos/2026/2026-01-29.json",
-   "conRespuestas": false
+   "conRespuestas": true
   },
   {
    "fecha": "2026-01-30",
@@ -552,7 +552,7 @@
    "imagen": "crucigramas/2026/2026-05-15.png",
    "respuestas": "respuestas/2026/2026-05-15.json",
    "datos": "datos/2026/2026-05-15.json",
-   "conRespuestas": false
+   "conRespuestas": true
   },
   {
    "fecha": "2026-05-19",

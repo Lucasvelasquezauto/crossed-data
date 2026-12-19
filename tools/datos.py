@@ -186,10 +186,12 @@ def limpiar(pista):
     pista = re.sub(r"\b10 " + _NO_LO + r"(?=[a-z\u00e1\u00e9\u00ed\u00f3\u00fa\u00f1])", "lo ", pista)
     return pista.strip()
 
+MAX_CONFLICTOS = 4   # por encima, o con una palabra de longitud distinta, decide Lucas (el script solo avisa)
+
 def main():
     ocr_dir = Path(sys.argv[1]); raiz = Path(sys.argv[2] if len(sys.argv) > 2 else ".")
     n = dict(ok=0, sinsol=0, conflicto=0, sinpistas=0, defs_ok=0, defs_mal=0)
-    revisar = []
+    revisar = []; decisiones = []
     for rf in sorted((raiz / "respuestas").glob("*/*.json")):
         fecha = rf.stem
         tf = ocr_dir / (fecha + ".txt")
@@ -218,10 +220,11 @@ def main():
                 for fila, defs in json.loads(corr.read_text(encoding="utf-8")).get(clave, {}).items(): d[clave][int(fila) - 1] = defs
         if r.get("horizontales") and r.get("verticales"):
             res = solucion(grid, r["horizontales"], r["verticales"], d["horizontales"], d["verticales"])
-            if res is None: d["aviso"] = "las respuestas no cuadran con la cuadrícula"; n["conflicto"] += 1
+            if res is None: d["aviso"] = "las respuestas no cuadran con la cuadrícula"; n["conflicto"] += 1; decisiones.append((fecha, "las respuestas no cuadran con la cuadrícula (longitud de alguna palabra)"))
             else:
                 d["solucion"], d["alternativas"], conflictos = res
                 d["conflictos"] = conflictos; d["verificado"] = bool(r.get("verificado")); n["ok"] += 1
+                if conflictos > MAX_CONFLICTOS: decisiones.append((fecha, f"{conflictos} casillas donde fila y columna discrepan (máximo tolerado: {MAX_CONFLICTOS})"))
                 n["limpias" if conflictos == 0 else ("pocas" if conflictos <= 4 else "muchas")] = n.get("limpias" if conflictos == 0 else ("pocas" if conflictos <= 4 else "muchas"), 0) + 1
         else: n["sinsol"] += 1
         out = raiz / "datos" / fecha[:4] / (fecha + ".json")
@@ -237,7 +240,11 @@ def main():
     print(n)
     for a, b in revisar:
         if b.startswith("SIN TRANSCRIPCIÓN"): print("FALTA transcripción de pistas:", a)
+    if decisiones:
+        print("\n=== REQUIEREN DECISIÓN DE LUCAS (el script no decide; avisar y esperar) ===")
+        for a, b in decisiones: print("  ", a, "-", b)
     if ocr_dir.is_dir(): Path(ocr_dir / "_revisar.txt").write_text("\n".join(f"{a}\t{b}" for a, b in revisar), encoding="utf-8")
+    return 2 if decisiones else 0
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

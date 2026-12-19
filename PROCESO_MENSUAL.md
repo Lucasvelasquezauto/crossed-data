@@ -7,11 +7,11 @@ Se ejecuta a fin de mes, con Claude como director y Gemini (vía `agy-bridge`) c
 | # | Paso | Quién | Herramienta | Control de calidad (puerta) |
 |---|------|-------|-------------|------------------------------|
 | 1 | Bajar el libro y recortar crucigramas y franjas de respuestas | script | `tools/extraer_mes.py` | cada página da un recorte; la fecha cuadra con la impresa |
-| 2 | Leer las **respuestas** de las franjas | modelo de visión | ver «Respuestas» | `tools/validar.py work` en **0** diferencias de longitud |
+| 2 | Leer las **respuestas** de las franjas | Gemini + pista en las dudas | `tools/prompts/respuestas.md`, `gem_a_work.py`, `respuestas_dudosas.py` | `tools/validar.py work` en **0** diferencias de longitud |
 | 3 | Construir imágenes, respuestas e índice | script | `tools/construir.py work .` | los archivos nuevos aparecen en `index.json` |
 | 4 | Leer las **pistas** de cada crucigrama | modelo de visión (Gemini) | `tools/transcripcion.py` + `tools/prompts/pistas.md` | 0 filas con conteo distinto (`validar`) |
 | 5 | Revisión a ojo | Claude | `tools/transcripcion.py muestra` | muestra aleatoria + todos los marcados, sin errores |
-| 6 | Generar lo que descarga la app | script | `python tools/datos.py - .` | revisar crucigramas con `conflictos` > 0 |
+| 6 | Generar lo que descarga la app | script | `python tools/datos.py - .` | código de salida 0; si es 2, **decide Lucas** |
 | 7 | Publicar | Claude | git push (cuenta `Lucasvelasquezauto`) | `git status` limpio y `raw.githubusercontent` responde 200 |
 
 ## 1. Extraer el libro
@@ -22,10 +22,14 @@ Se ejecuta a fin de mes, con Claude como director y Gemini (vía `agy-bridge`) c
 
 Cada página trae, abajo a la izquierda, las respuestas del crucigrama **anterior** (no del día calendario anterior). La primera página del libro trae las del último día del mes anterior; los últimos crucigramas del libro quedan **sin respuestas** hasta que sale el libro siguiente. La fecha de cada respuesta se decide por la cuadrícula, no por el calendario.
 
-- **Lectura:** se transcribe la franja a `work/LIBRO.txt` (`sNN|horizontales|verticales`). Método actual: un modelo pequeño (Haiku) lee y Claude repasa lo que no cuadra; acierto de primera pasada ≈ 75 %.
-- **Mejora propuesta, sin probar todavía:** que la lectura la haga el mismo modelo de visión que las pistas (Gemini), con el mismo esquema de lotes y avisos. **El primer mes se hace en paralelo**: Gemini lee todas las franjas y Claude lee 10 al azar; si hay más de un 5 % de palabras distintas en esas 10, se vuelve al método actual. Esta prueba no se ha hecho aún; hasta entonces el método vigente es el actual.
-- **Puerta:** `python tools/validar.py work` debe quedar en **0** (cantidad y longitud de palabras iguales a las de la cuadrícula). Eso no detecta una letra cambiada por otra: por eso existe también el paso 6.
-- Una palabra cuya longitud no coincide por una errata de la edición se deja con `verificado: false` y una `nota` (como 2026-01-29 y 2026-05-15).
+**Lector: Gemini** (modelo de visión, vía `agy-bridge`). Prueba hecha con el libro de diciembre de 2026 contra las respuestas ya verificadas: **462 de 462 palabras idénticas**, frente a ≈ 75 % de acierto de la primera pasada de Haiku. Por eso sustituye al método anterior (Haiku + repaso de Claude).
+
+1. `extraer_mes.py` deja en la carpeta del libro las hojas `lectura_pNN-pMM.png` (fecha + franja de respuestas de 5 páginas por hoja).
+2. `tools/prompts/respuestas.md` (con las rutas sustituidas) se envía con `delegate`. Gemini escribe un `pNN.json` por página, con las palabras y una lista `dudas` de las que no lee con seguridad.
+3. `python tools/gem_a_work.py CARPETA_GEM work/LIBRO.txt` lo convierte al formato de `work/` y lista las dudas.
+4. **Dudas: se resuelven solo las dudosas y con la pista.** Para cada palabra marcada como dudosa por el modelo, o cuya longitud no coincide con la cuadrícula, se consulta la pista de esa fila o columna y las letras que ya fijan las palabras que la cruzan (`python tools/respuestas_dudosas.py FECHA` imprime esa ficha). Las palabras sin duda no se tocan.
+5. **Puerta:** `python tools/validar.py work` en **0** diferencias de longitud. Eso no detecta una letra cambiada por otra: por eso existe también el paso 6.
+6. Si tras consultar la pista una palabra sigue sin cuadrar, no se inventa: se informa a Lucas (ver paso 6).
 
 ## 3. Construir
 
@@ -46,7 +50,8 @@ Cada página trae, abajo a la izquierda, las respuestas del crucigrama **anterio
 
 `python tools/datos.py - .` une cuadrícula, pistas y respuestas en `datos/AAAA/*.json` y completa `index.json` (versión 2, con `conRespuestas`). Es también el segundo control de las respuestas: cruza cada fila con cada columna.
 - Las respuestas de pistas «al revés» están publicadas al derecho y en la cuadrícula van invertidas; el script las voltea según los cruces.
-- `conflictos` = casillas donde una fila y una columna discrepan. Con 0 se da por bueno. Con 1–4 se guarda la letra más fiable y la otra como `alternativas` (la app acepta cualquiera de las dos). Con más, o con palabras de longitud distinta, **se revisa la franja a mano** y, si no se resuelve, el crucigrama se publica sin respuestas (`solucion: null`): es preferible a una respuesta equivocada.
+- `conflictos` = casillas donde una fila y una columna discrepan. Con 0 se da por bueno. Con 1–4 se guarda la letra más fiable y la otra como `alternativas` (la app acepta cualquiera de las dos).
+- **Más de 4 conflictos, o una palabra de longitud distinta a la cuadrícula: Claude NO decide.** El script termina con código de salida 2 y un bloque «REQUIEREN DECISIÓN DE LUCAS». Claude entonces (a) prepara la ficha de cada caso con `tools/respuestas_dudosas.py`, (b) le cuenta a Lucas qué pasa, qué dicen la pista y los cruces y qué propone, y (c) espera su decisión. Nada se publica como definitivo para ese crucigrama hasta entonces.
 - El script avisa «FALTA transcripción de pistas» si alguna fecha no tiene.
 
 ## 7. Publicar
